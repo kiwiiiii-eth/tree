@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Gesture Tree｜掌心聖誕</title>
+    <meta
+      name="description"
+      content="結合 Google 開發者社群四色美學、聖誕氛圍與手勢互動概念的 3D 粒子聖誕樹網站。"
+    />
+    <meta property="og:title" content="Gesture Tree｜掌心聖誕" />
+    <meta
+      property="og:description"
+      content="結合 Google 開發者社群四色美學、聖誕氛圍與手勢互動概念的 3D 粒子聖誕樹網站。"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three/three.module.min.js",
+          "three/addons/": "./vendor/three/addons/",
+          "@mediapipe/tasks-vision": "./vendor/mediapipe/vision_bundle.mjs"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app-shell" class="app-shell">
+      <div class="backdrop" aria-hidden="true">
+        <div class="center-glow"></div>
+
+        <svg class="string-lights" viewBox="0 0 1440 56" preserveAspectRatio="none">
+          <path id="string-wire" d="M0,12 Q236,52 500,15 Q780,50 1060,17 Q1270,48 1440,14" fill="none" stroke="var(--wire-color)" stroke-width="1.6" />
+          <g id="string-bulbs-group"></g>
+        </svg>
+
+        <span class="bracket bracket-1">&lt; /&gt;</span>
+        <span class="bracket bracket-2">{ }</span>
+        <span class="bracket bracket-3">( )</span>
+        <span class="bracket bracket-4">[ ]</span>
+        <div id="ui-snow-layer"></div>
+      </div>
+
+      <main id="scene-container" class="scene-stage" aria-label="可拖曳旋轉的 3D 粒子聖誕樹場景"></main>
+
+      <header class="hero-header">
+        <div class="brand-kicker">
+          <svg viewBox="0 0 36 20" class="brand-mark" aria-hidden="true">
+            <path d="M12 4 L5 10 L12 16" fill="none" stroke="#4285F4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 16 L16 10" fill="none" stroke="#EA4335" stroke-width="2.8" stroke-linecap="round" />
+            <path d="M24 4 L20 10" fill="none" stroke="#FBBC04" stroke-width="2.8" stroke-linecap="round" />
+            <path d="M24 4 L31 10 L24 16" fill="none" stroke="#34A853" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="brand-sub-zh">掌心聖誕</span>
+        </div>
+        <h1 class="hero-title">Gesture Tree</h1>
+        <p id="hero-subtitle" class="hero-subtitle">打造你的互動聖誕樹</p>
+        <div id="wish-match-row" class="wish-match-row" role="group" aria-label="已辨識的願望圖示" hidden></div>
+      </header>
+
+      <div id="toast-notice" class="toast-notice" role="status" aria-live="polite" hidden></div>
+
+      <aside id="panel-decor" class="side-panel side-panel-left" aria-label="裝飾盤">
+        <div class="panel-header">
+          <h2 class="panel-title">裝飾盤</h2>
+          <span class="panel-tag">6 款</span>
+        </div>
+        <div data-decor-content></div>
+      </aside>
+
+      <aside id="panel-gesture" class="side-panel side-panel-right" aria-label="願望與手勢預覽">
+        <div data-wish-gesture-content></div>
+      </aside>
+
+      <!-- 統一底部場景控制列 -->
+      <nav id="bottom-bar" class="bottom-bar" aria-label="場景控制列">
+        <div id="control-dock" class="control-dock">
+          <button type="button" class="ctrl-btn is-active" id="btn-snow" aria-pressed="true">下雪：開</button>
+          <button type="button" class="ctrl-btn is-soft" id="btn-light" aria-pressed="true">點燈：標準</button>
+          <span class="dock-sep" aria-hidden="true"></span>
+          <button type="button" class="ctrl-btn" id="btn-galaxy" aria-pressed="false">星河</button>
+          <button type="button" class="ctrl-btn is-active" id="btn-gather" aria-pressed="true">聚攏</button>
+          <span class="dock-sep" aria-hidden="true"></span>
+          <button type="button" class="ctrl-btn is-active" data-theme-btn="classic" aria-pressed="true"><span class="dot" style="background:linear-gradient(135deg,#4285F4,#FBBC04)"></span>經典聖誕</button>
+          <button type="button" class="ctrl-btn" data-theme-btn="champagne" aria-pressed="false"><span class="dot" style="background:linear-gradient(135deg,#F7D070,#E6A85C)"></span>香檳星光</button>
+          <button type="button" class="ctrl-btn" data-theme-btn="aurora" aria-pressed="false"><span class="dot" style="background:linear-gradient(135deg,#38BDF8,#34D399)"></span>極光雪夜</button>
+          <span class="dock-sep" aria-hidden="true"></span>
+          <button type="button" class="ctrl-btn is-blindbox" id="btn-blindbox">盲盒 0/7</button>
+          <button type="button" class="ctrl-btn" id="btn-sound" aria-pressed="false">音效：關</button>
+          <button type="button" class="ctrl-btn is-soft" id="btn-export-card">保存聖誕卡</button>
+          <button type="button" class="ctrl-btn" id="btn-reset">重設</button>
+        </div>
+
+        <div class="sub-row">
+          <button type="button" class="sub-pill mobile-only" id="btn-mobile-decor">裝飾盤 (0)</button>
+          <button type="button" class="sub-pill mobile-only" id="btn-mobile-wish">願望與手勢</button>
+          <button type="button" class="sub-pill mobile-only is-accent" id="btn-mobile-howto">怎麼玩</button>
+          <div class="desktop-only">
+            <span id="desktop-hint">拖曳左右旋轉 · 滾輪縮放 · 雙擊置中</span>
+            <span aria-hidden="true" style="opacity:0.4">|</span>
+            <button type="button" class="text-btn" id="btn-howto">怎麼玩</button>
+            <span aria-hidden="true" style="opacity:0.4">|</span>
+            <button type="button" class="text-btn" id="btn-toggle-panels">收合側欄</button>
+          </div>
+        </div>
+      </nav>
+
+      <div id="mobile-backdrop" class="sheet-backdrop" hidden>
+        <div class="sheet-panel" id="mobile-sheet" role="dialog" aria-modal="true">
+          <div class="sheet-head">
+            <h2 id="mobile-sheet-title" class="panel-title">裝飾盤</h2>
+            <button type="button" id="btn-close-sheet" class="close-btn" aria-label="關閉面板">✕</button>
+          </div>
+          <div id="mobile-sheet-body"></div>
+        </div>
+      </div>
+
+      <!-- 聖誕卡預覽與下載視窗 -->
+      <div id="card-modal" class="card-modal-backdrop" role="dialog" aria-modal="true" aria-label="聖誕卡預覽" hidden>
+        <div class="card-modal-panel">
+          <div class="card-modal-head">
+            <div>
+              <h2 class="panel-title">聖誕卡預覽</h2>
+              <span class="panel-tag">1200 × 1500 PNG · 不含工具列</span>
+            </div>
+            <button type="button" id="btn-close-card" class="close-btn" aria-label="關閉預覽">✕</button>
+          </div>
+          <div class="card-preview-frame">
+            <img id="card-preview-img" class="card-preview-img" alt="產生的直式聖誕卡預覽" />
+          </div>
+          <div class="card-modal-actions">
+            <button type="button" id="btn-download-card" class="action-btn primary flex-1">下載 PNG 聖誕卡</button>
+            <button type="button" id="btn-back-card" class="action-btn">返回</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 怎麼玩指南視窗 -->
+      <div id="howto-modal" class="card-modal-backdrop" role="dialog" aria-modal="true" aria-label="怎麼玩" hidden>
+        <div class="card-modal-panel howto-modal-panel">
+          <div class="card-modal-head">
+            <div>
+              <h2 class="panel-title">怎麼玩｜手勢與按鈕指南</h2>
+              <span class="panel-tag">所有手勢皆以相對手掌大小辨識，避免誤判</span>
+            </div>
+            <button type="button" id="btn-close-howto" class="close-btn" aria-label="關閉說明">✕</button>
+          </div>
+          <div class="howto-list">
+            <div class="howto-item"><span class="howto-badge" style="background:rgba(52,168,83,0.16)">☝️</span><div><h3>食指旋鈕轉樹</h3><p>豎起食指、收起其餘三指，輕轉手腕即可連續正反轉動聖誕樹。轉動期間暫停其他觸發避免誤按。</p></div></div>
+            <div class="howto-item"><span class="howto-badge" style="background:rgba(251,188,4,0.2)">🤏</span><div><h3>拇指＋食指捏合掛飾</h3><p>捏合拿起目前選取的裝飾（未選會自動輪替），移動到樹旁顯示金色吸附圈；放開一次只掛一個。掛飾期間暫停旋轉與切燈。</p></div></div>
+            <div class="howto-item"><span class="howto-badge" style="background:rgba(66,133,244,0.18)">🖐️</span><div><h3>張掌控制風雪</h3><p>張開手掌，手舉越高雪量越大，左右揮動帶動風向；手離開後平滑回到原本設定。</p></div></div>
+            <div class="howto-item"><span class="howto-badge" style="background:rgba(245,158,11,0.18)">✊</span><div><h3>短暫握拳切燈</h3><p>握拳切換「微光 → 標準 → 璀璨」，放開保持狀態；需重新張手並冷卻後才能再切，剛入鏡的初始握拳不會誤觸。</p></div></div>
+            <div class="howto-item"><span class="howto-badge" style="background:rgba(234,67,53,0.18)">❌</span><div><h3>拇指＋中指捏合（X 動畫）</h3><p>快速捏合中指與拇指，樹前會彈出發光紅色 X 動畫特效。</p></div></div>
+            <div class="howto-item"><span class="howto-badge" style="background:rgba(99,102,241,0.18)">🎨</span><div><h3>拇指＋無名指捏合（自動換色）</h3><p>開啟或關閉自動輪換環境主題與燈光亮度；再捏一次、點選主題或重設即可停止。</p></div></div>
+            <div class="howto-item"><span class="howto-badge" style="background:rgba(255,59,48,0.18)">💢</span><div><h3>比中指（生氣彩蛋）</h3><p>切換紅色銀河背景並出現生氣 3D 手勢，放下手約 3.6 秒後恢復，也可點「消消氣」。</p></div></div>
+            <div class="howto-item"><span class="howto-badge" style="background:rgba(16,185,129,0.18)">🐑</span><div><h3>比三（數羊彩蛋）</h3><p>跳出三隻小羊依序數「一隻羊、兩隻羊、三隻羊！」。</p></div></div>
+            <div class="howto-safe-note">
+              <strong>防誤判保護：</strong>握拳不會誤判成捏合；掛飾期間暫停旋轉與切燈；食指旋鈕期間鎖定不觸發其他動作。<br />
+              <strong>無攝影機替代：</strong>可隨時用滑鼠拖曳旋轉、點選裝飾盤掛飾，或按下方工具列與右側「試玩」按鈕體驗所有功能。
+            </div>
+          </div>
+          <button type="button" id="btn-ok-howto" class="action-btn primary">知道了，開始互動！</button>
+        </div>
+      </div>
+
+      <!-- 聖誕驚喜盲盒視窗 -->
+      <div id="blindbox-modal" class="card-modal-backdrop" role="dialog" aria-modal="true" aria-label="聖誕驚喜盲盒" hidden>
+        <div class="card-modal-panel blindbox-modal-panel">
+          <div class="card-modal-head">
+            <div>
+              <h2 class="panel-title">聖誕驚喜盲盒</h2>
+              <span id="blindbox-subtitle" class="panel-tag">收藏進度 0/7 · 集滿前不重複</span>
+            </div>
+            <button type="button" id="btn-close-blindbox" class="close-btn" aria-label="關閉盲盒">✕</button>
+          </div>
+          <div class="bb-tabs">
+            <button type="button" id="bb-tab-open" class="bb-tab active">拆盲盒</button>
+            <button type="button" id="bb-tab-col" class="bb-tab">我的收藏 (0/7)</button>
+          </div>
+          <div id="blindbox-body" class="bb-body"></div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8673 @@
+[
+ {
+  "id": "Aatrox",
+  "key": 266,
+  "name": "Aatrox",
+  "name_zh": "厄薩斯",
+  "title_zh": "冥血劍魔",
+  "classes": [
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Blood Well",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "heal"
+  ],
+  "spells": {
+   "Q": "The Darkin Blade",
+   "W": "Infernal Chains",
+   "E": "Umbral Dash",
+   "R": "World Ender"
+  }
+ },
+ {
+  "id": "Ahri",
+  "key": 103,
+  "name": "Ahri",
+  "name_zh": "阿璃",
+  "title_zh": "九尾妖狐",
+  "classes": [
+   "Mage",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 0.9,
+   "dmg_dealt": 1,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Orb of Deception",
+   "W": "Fox-Fire",
+   "E": "Charm",
+   "R": "Spirit Rush"
+  }
+ },
+ {
+  "id": "Akali",
+  "key": 84,
+  "name": "Akali",
+  "name_zh": "阿卡莉",
+  "title_zh": "隻影刺客",
+  "classes": [
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Energy",
+  "style": 65,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "energyregen_mod": 1.2,
+   "dmg_dealt": 1,
+   "tenacity": 1.2,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Five Point Strike",
+   "W": "Twilight Shroud",
+   "E": "Shuriken Flip",
+   "R": "Perfect Execution"
+  }
+ },
+ {
+  "id": "Akshan",
+  "key": 166,
+  "name": "Akshan",
+  "name_zh": "埃可尚",
+  "title_zh": "俠盜哨兵",
+  "classes": [
+   "Marksman",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 1,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Avengerang",
+   "W": "Going Rogue",
+   "E": "Heroic Swing",
+   "R": "Comeuppance"
+  }
+ },
+ {
+  "id": "Alistar",
+  "key": 12,
+  "name": "Alistar",
+  "name_zh": "亞歷斯塔",
+  "title_zh": "牛頭酋長",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 1,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "healing": 0.8,
+   "dmg_dealt": 0.95,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Pulverize",
+   "W": "Headbutt",
+   "E": "Trample",
+   "R": "Unbreakable Will"
+  }
+ },
+ {
+  "id": "Ambessa",
+  "key": 799,
+  "name": "Ambessa",
+  "name_zh": "安比薩",
+  "title_zh": "鐵血狼母",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Energy",
+  "style": 55,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc",
+   "heal"
+  ],
+  "spells": {
+   "Q": "Cunning Sweep / Sundering Slam",
+   "W": "Repudiation",
+   "E": "Lacerate",
+   "R": "Public Execution"
+  }
+ },
+ {
+  "id": "Amumu",
+  "key": 32,
+  "name": "Amumu",
+  "name_zh": "阿姆姆",
+  "title_zh": "殤之木乃伊",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Bandage Toss",
+   "W": "Despair",
+   "E": "Tantrum",
+   "R": "Curse of the Sad Mummy"
+  }
+ },
+ {
+  "id": "Anivia",
+  "key": 34,
+  "name": "Anivia",
+  "name_zh": "艾妮維亞",
+  "title_zh": "冰晶鳳凰",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 600,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": true,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "pet",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Flash Frost",
+   "W": "Crystallize",
+   "E": "Frostbite",
+   "R": "Glacial Storm"
+  }
+ },
+ {
+  "id": "Annie",
+  "key": 1,
+  "name": "Annie",
+  "name_zh": "安妮",
+  "title_zh": "黑暗之女",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 625,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.95,
+   "shielding": 0.9,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "pet"
+  ],
+  "spells": {
+   "Q": "Disintegrate",
+   "W": "Incinerate",
+   "E": "Molten Shield",
+   "R": "Summon: Tibbers"
+  }
+ },
+ {
+  "id": "Aphelios",
+  "key": 523,
+  "name": "Aphelios",
+  "name_zh": "亞菲利歐",
+  "title_zh": "信仰銳武",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Weapon Abilites",
+   "W": "Phase",
+   "E": "Weapon Queue System",
+   "R": "Moonlight Vigil"
+  }
+ },
+ {
+  "id": "Ashe",
+  "key": 22,
+  "name": "Ashe",
+  "name_zh": "艾希",
+  "title_zh": "冰霜射手",
+  "classes": [
+   "Marksman",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 600,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Ranger's Focus",
+   "W": "Volley",
+   "E": "Hawkshot",
+   "R": "Enchanted Crystal Arrow"
+  }
+ },
+ {
+  "id": "AurelionSol",
+  "key": 136,
+  "name": "Aurelion Sol",
+  "name_zh": "翱銳龍獸",
+  "title_zh": "星際漫遊者",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Breath of Light",
+   "W": "Astral Flight",
+   "E": "Singularity",
+   "R": "Falling Star / The Skies Descend"
+  }
+ },
+ {
+  "id": "Aurora",
+  "key": 893,
+  "name": "Aurora",
+  "name_zh": "歐羅拉",
+  "title_zh": "跨界靈使",
+  "classes": [
+   "Mage",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "ability_haste": 10
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "dash",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Twofold Hex",
+   "W": "Across the Veil",
+   "E": "The Weirding",
+   "R": "Between Worlds"
+  }
+ },
+ {
+  "id": "Azir",
+  "key": 268,
+  "name": "Azir",
+  "name_zh": "阿祈爾",
+  "title_zh": "蘇瑞瑪砂皇",
+  "classes": [
+   "Mage",
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 45,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "total_as": 1.025,
+   "dmg_dealt": 1,
+   "ability_haste": 20,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc",
+   "pet"
+  ],
+  "spells": {
+   "Q": "Conquering Sands",
+   "W": "Arise!",
+   "E": "Shifting Sands",
+   "R": "Emperor's Divide"
+  }
+ },
+ {
+  "id": "Bard",
+  "key": 432,
+  "name": "Bard",
+  "name_zh": "巴德",
+  "title_zh": "漂泊守望者",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 1,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 2,
+   "utility": 3
+  },
+  "aram_balance": {
+   "healing": 1.2,
+   "dmg_dealt": 1.15,
+   "dmg_taken": 0.85
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Cosmic Binding",
+   "W": "Caretaker's Shrine",
+   "E": "Magical Journey",
+   "R": "Tempered Fate"
+  }
+ },
+ {
+  "id": "Belveth",
+  "key": 200,
+  "name": "Bel'Veth",
+  "name_zh": "貝爾薇斯",
+  "title_zh": "虛空女皇",
+  "classes": [
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "",
+  "style": 0,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "pet",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Void Surge",
+   "W": "Above and Below",
+   "E": "Royal Maelstrom",
+   "R": "Endless Banquet"
+  }
+ },
+ {
+  "id": "Blitzcrank",
+  "key": 53,
+  "name": "Blitzcrank",
+  "name_zh": "布里茨",
+  "title_zh": "蒸汽巨神兵",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 1,
+   "toughness": 2,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "shield"
+  ],
+  "spells": {
+   "Q": "Rocket Grab",
+   "W": "Overdrive",
+   "E": "Power Fist",
+   "R": "Static Field"
+  }
+ },
+ {
+  "id": "Brand",
+  "key": 63,
+  "name": "Brand",
+  "name_zh": "布蘭德",
+  "title_zh": "復仇業火",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.95,
+   "ability_haste": -10,
+   "dmg_taken": 1.1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Sear",
+   "W": "Pillar of Flame",
+   "E": "Conflagration",
+   "R": "Pyroclasm"
+  }
+ },
+ {
+  "id": "Braum",
+  "key": 201,
+  "name": "Braum",
+  "name_zh": "布郎姆",
+  "title_zh": "弗雷爾卓德豪腕",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 1,
+   "toughness": 2,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Winter's Bite",
+   "W": "Stand Behind Me",
+   "E": "Unbreakable",
+   "R": "Glacial Fissure"
+  }
+ },
+ {
+  "id": "Briar",
+  "key": 233,
+  "name": "Briar",
+  "name_zh": "布蕾爾",
+  "title_zh": "披枷饞鬼",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Fury",
+  "style": 10,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 3,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1.1,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Head Rush",
+   "W": "Blood Frenzy / Snack Attack",
+   "E": "Chilling Scream",
+   "R": "Certain Death"
+  }
+ },
+ {
+  "id": "Caitlyn",
+  "key": 51,
+  "name": "Caitlyn",
+  "name_zh": "凱特琳",
+  "title_zh": "執法者",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 650,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "channel"
+  ],
+  "spells": {
+   "Q": "Piltover Peacemaker",
+   "W": "Yordle Snap Trap",
+   "E": "90 Caliber Net",
+   "R": "Ace in the Hole"
+  }
+ },
+ {
+  "id": "Camille",
+  "key": 164,
+  "name": "Camille",
+  "name_zh": "卡蜜兒",
+  "title_zh": "鋼鐵殘影",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 40,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1.2,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.95,
+   "ability_haste": 10,
+   "shielding": 1.1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "dash"
+  ],
+  "spells": {
+   "Q": "Precision Protocol",
+   "W": "Tactical Sweep",
+   "E": "Hookshot",
+   "R": "The Hextech Ultimatum"
+  }
+ },
+ {
+  "id": "Cassiopeia",
+  "key": 69,
+  "name": "Cassiopeia",
+  "name_zh": "卡莎碧雅",
+  "title_zh": "蛇之擁抱",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Noxious Blast",
+   "W": "Miasma",
+   "E": "Twin Fang",
+   "R": "Petrifying Gaze"
+  }
+ },
+ {
+  "id": "Chogath",
+  "key": 31,
+  "name": "Cho'Gath",
+  "name_zh": "科加斯",
+  "title_zh": "虛空恐懼",
+  "classes": [
+   "Tank",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Rupture",
+   "W": "Feral Scream",
+   "E": "Vorpal Spikes",
+   "R": "Feast"
+  }
+ },
+ {
+  "id": "Corki",
+  "key": 42,
+  "name": "Corki",
+  "name_zh": "庫奇",
+  "title_zh": "英勇投彈手",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 45,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "ability_haste": -20,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Phosphorus Bomb",
+   "W": "Valkyrie",
+   "E": "Gatling Gun",
+   "R": "Missile Barrage"
+  }
+ },
+ {
+  "id": "Darius",
+  "key": 122,
+  "name": "Darius",
+  "name_zh": "達瑞斯",
+  "title_zh": "諾克薩斯之力",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 55,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Decimate",
+   "W": "Crippling Strike",
+   "E": "Apprehend",
+   "R": "Noxian Guillotine"
+  }
+ },
+ {
+  "id": "Diana",
+  "key": 131,
+  "name": "Diana",
+  "name_zh": "黛安娜",
+  "title_zh": "輕藐之月",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Crescent Strike",
+   "W": "Pale Cascade",
+   "E": "Lunar Rush",
+   "R": "Moonfall"
+  }
+ },
+ {
+  "id": "DrMundo",
+  "key": 36,
+  "name": "Dr. Mundo",
+  "name_zh": "蒙多醫生",
+  "title_zh": "佐恩狂人",
+  "classes": [
+   "Tank",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "None",
+  "style": 55,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 1,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 0.9,
+   "dmg_dealt": 0.9,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "heal"
+  ],
+  "spells": {
+   "Q": "Infected Bonesaw",
+   "W": "Heart Zapper",
+   "E": "Blunt Force Trauma",
+   "R": "Maximum Dosage"
+  }
+ },
+ {
+  "id": "Draven",
+  "key": 119,
+  "name": "Draven",
+  "name_zh": "達瑞文",
+  "title_zh": "處刑娛樂大師",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": true,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Spinning Axe",
+   "W": "Blood Rush",
+   "E": "Stand Aside",
+   "R": "Whirling Death"
+  }
+ },
+ {
+  "id": "Ekko",
+  "key": 245,
+  "name": "Ekko",
+  "name_zh": "艾克",
+  "title_zh": "時空少年",
+  "classes": [
+   "Assassin",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.1,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "heal"
+  ],
+  "spells": {
+   "Q": "Timewinder",
+   "W": "Parallel Convergence",
+   "E": "Phase Dive",
+   "R": "Chronobreak"
+  }
+ },
+ {
+  "id": "Elise",
+  "key": 60,
+  "name": "Elise",
+  "name_zh": "伊莉絲",
+  "title_zh": "蜘蛛女王",
+  "classes": [
+   "Assassin",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.1,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": true
+  },
+  "ult_caps": [
+   "pet"
+  ],
+  "spells": {
+   "Q": "Neurotoxin / Venomous Bite",
+   "W": "Volatile Spiderling / Skittering Frenzy",
+   "E": "Cocoon / Rappel",
+   "R": "Spider Form"
+  }
+ },
+ {
+  "id": "Evelynn",
+  "key": 28,
+  "name": "Evelynn",
+  "name_zh": "伊芙琳",
+  "title_zh": "臨終擁抱",
+  "classes": [
+   "Assassin",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.1,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Hate Spike",
+   "W": "Allure",
+   "E": "Whiplash",
+   "R": "Last Caress"
+  }
+ },
+ {
+  "id": "Ezreal",
+  "key": 81,
+  "name": "Ezreal",
+  "name_zh": "伊澤瑞爾",
+  "title_zh": "探險家",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 45,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Mystic Shot",
+   "W": "Essence Flux",
+   "E": "Arcane Shift",
+   "R": "Trueshot Barrage"
+  }
+ },
+ {
+  "id": "Fiddlesticks",
+  "key": 9,
+  "name": "Fiddlesticks",
+  "name_zh": "費德提克",
+  "title_zh": "亙古之懼",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 480,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "dash"
+  ],
+  "spells": {
+   "Q": "Terrify",
+   "W": "Bountiful Harvest",
+   "E": "Reap",
+   "R": "Crowstorm"
+  }
+ },
+ {
+  "id": "Fiora",
+  "key": 114,
+  "name": "Fiora",
+  "name_zh": "菲歐拉",
+  "title_zh": "孤高劍客",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "heal"
+  ],
+  "spells": {
+   "Q": "Lunge",
+   "W": "Riposte",
+   "E": "Bladework",
+   "R": "Grand Challenge"
+  }
+ },
+ {
+  "id": "Fizz",
+  "key": 105,
+  "name": "Fizz",
+  "name_zh": "飛斯",
+  "title_zh": "深海頑童",
+  "classes": [
+   "Assassin",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.1,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Urchin Strike",
+   "W": "Seastone Trident",
+   "E": "Playful / Trickster",
+   "R": "Chum the Waters"
+  }
+ },
+ {
+  "id": "Galio",
+  "key": 3,
+  "name": "Galio",
+  "name_zh": "加里歐",
+  "title_zh": "禦國巨像",
+  "classes": [
+   "Tank",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc",
+   "shield"
+  ],
+  "spells": {
+   "Q": "Winds of War",
+   "W": "Shield of Durand",
+   "E": "Justice Punch",
+   "R": "Hero's Entrance"
+  }
+ },
+ {
+  "id": "Gangplank",
+  "key": 41,
+  "name": "Gangplank",
+  "name_zh": "剛普朗克",
+  "title_zh": "海洋之災",
+  "classes": [
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Parrrley",
+   "W": "Remove Scurvy",
+   "E": "Powder Keg",
+   "R": "Cannon Barrage"
+  }
+ },
+ {
+  "id": "Garen",
+  "key": 86,
+  "name": "Garen",
+  "name_zh": "蓋倫",
+  "title_zh": "蒂瑪西亞之力",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "None",
+  "style": 75,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 1,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": true,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Decisive Strike",
+   "W": "Courage",
+   "E": "Judgment",
+   "R": "Demacian Justice"
+  }
+ },
+ {
+  "id": "Gnar",
+  "key": 150,
+  "name": "Gnar",
+  "name_zh": "吶兒",
+  "title_zh": "失落之子",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Rage",
+  "style": 45,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.95,
+   "total_as": 1.025
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Boomerang Throw / Boulder Toss",
+   "W": "Hyper / Wallop",
+   "E": "Hop / Crunch",
+   "R": "GNAR!"
+  }
+ },
+ {
+  "id": "Gragas",
+  "key": 79,
+  "name": "Gragas",
+  "name_zh": "古拉格斯",
+  "title_zh": "酒桶之王",
+  "classes": [
+   "Fighter",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Barrel Roll",
+   "W": "Drunken Rage",
+   "E": "Body Slam",
+   "R": "Explosive Cask"
+  }
+ },
+ {
+  "id": "Graves",
+  "key": 104,
+  "name": "Graves",
+  "name_zh": "葛雷夫",
+  "title_zh": "亡命之徒",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 425,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "End of the Line",
+   "W": "Smoke Screen",
+   "E": "Quickdraw",
+   "R": "Collateral Damage"
+  }
+ },
+ {
+  "id": "Gwen",
+  "key": 887,
+  "name": "Gwen",
+  "name_zh": "關",
+  "title_zh": "聖啟織偶",
+  "classes": [
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 50,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.02
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Snip Snip!",
+   "W": "Hallowed Mist",
+   "E": "Skip 'n Slash",
+   "R": "Needlework"
+  }
+ },
+ {
+  "id": "Hecarim",
+  "key": 120,
+  "name": "Hecarim",
+  "name_zh": "赫克林",
+  "title_zh": "戰爭之影",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1.2,
+   "dmg_dealt": 1.05,
+   "ability_haste": 10,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc",
+   "pet"
+  ],
+  "spells": {
+   "Q": "Rampage",
+   "W": "Spirit of Dread",
+   "E": "Devastating Charge",
+   "R": "Onslaught of Shadows"
+  }
+ },
+ {
+  "id": "Heimerdinger",
+  "key": 74,
+  "name": "Heimerdinger",
+  "name_zh": "漢默丁格",
+  "title_zh": "大發明家",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 0.9
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "H-28 G Evolution Turret",
+   "W": "Hextech Micro-Rockets",
+   "E": "CH-2 Electron Storm Grenade",
+   "R": "UPGRADE!!!"
+  }
+ },
+ {
+  "id": "Hwei",
+  "key": 910,
+  "name": "Hwei",
+  "name_zh": "赫威",
+  "title_zh": "奇想繪師",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Subject: Disaster",
+   "W": "Subject: Serenity",
+   "E": "Subject: Torment",
+   "R": "Spiraling Despair"
+  }
+ },
+ {
+  "id": "Illaoi",
+  "key": 420,
+  "name": "Illaoi",
+  "name_zh": "伊羅旖",
+  "title_zh": "海妖祭司",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 0.8,
+   "dmg_dealt": 0.95,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Tentacle Smash",
+   "W": "Harsh Lesson",
+   "E": "Test of Spirit",
+   "R": "Leap of Faith"
+  }
+ },
+ {
+  "id": "Irelia",
+  "key": 39,
+  "name": "Irelia",
+  "name_zh": "伊瑞莉雅",
+  "title_zh": "舞劍靈使",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 200,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 3,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05,
+   "ability_haste": 20,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Bladesurge",
+   "W": "Defiant Dance",
+   "E": "Flawless Duet",
+   "R": "Vanguard's Edge"
+  }
+ },
+ {
+  "id": "Ivern",
+  "key": 427,
+  "name": "Ivern",
+  "name_zh": "埃爾文",
+  "title_zh": "綠林之父",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 475,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 1,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 2,
+   "utility": 3
+  },
+  "aram_balance": {
+   "shielding": 0.9,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc",
+   "pet"
+  ],
+  "spells": {
+   "Q": "Rootcaller",
+   "W": "Brushmaker",
+   "E": "Triggerseed",
+   "R": "Daisy!"
+  }
+ },
+ {
+  "id": "Janna",
+  "key": 40,
+  "name": "Janna",
+  "name_zh": "珍娜",
+  "title_zh": "風暴女神",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 1,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "healing": 0.9,
+   "dmg_dealt": 0.95,
+   "shielding": 1,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc",
+   "heal",
+   "pet"
+  ],
+  "spells": {
+   "Q": "Howling Gale",
+   "W": "Zephyr",
+   "E": "Eye Of The Storm",
+   "R": "Monsoon"
+  }
+ },
+ {
+  "id": "JarvanIV",
+  "key": 59,
+  "name": "Jarvan IV",
+  "name_zh": "嘉文四世",
+  "title_zh": "蒂瑪西亞楷模",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 55,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": true,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "terrain"
+  ],
+  "spells": {
+   "Q": "Dragon Strike",
+   "W": "Golden Aegis",
+   "E": "Demacian Standard",
+   "R": "Cataclysm"
+  }
+ },
+ {
+  "id": "Jax",
+  "key": 24,
+  "name": "Jax",
+  "name_zh": "賈克斯",
+  "title_zh": "武器達人",
+  "classes": [
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.97,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Leap Strike",
+   "W": "Empower",
+   "E": "Counter Strike",
+   "R": "Grandmaster-at-Arms"
+  }
+ },
+ {
+  "id": "Jayce",
+  "key": 126,
+  "name": "Jayce",
+  "name_zh": "杰西",
+  "title_zh": "明日守護者",
+  "classes": [
+   "Fighter",
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 45,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "empowered_auto"
+  ],
+  "spells": {
+   "Q": "To the Skies! / Shock Blast",
+   "W": "Lightning Field / Hyper Charge",
+   "E": "Thundering Blow / Acceleration Gate",
+   "R": "Mercury Cannon / Mercury Hammer"
+  }
+ },
+ {
+  "id": "Jhin",
+  "key": 202,
+  "name": "Jhin",
+  "name_zh": "燼",
+  "title_zh": "炫技大師",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "channel",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Dancing Grenade",
+   "W": "Deadly Flourish",
+   "E": "Captive Audience",
+   "R": "Curtain Call"
+  }
+ },
+ {
+  "id": "Jinx",
+  "key": 222,
+  "name": "Jinx",
+  "name_zh": "吉茵珂絲",
+  "title_zh": "暴走重砲",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.9
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Switcheroo!",
+   "W": "Zap!",
+   "E": "Flame Chompers!",
+   "R": "Super Mega Death Rocket!"
+  }
+ },
+ {
+  "id": "KSante",
+  "key": 897,
+  "name": "K'Sante",
+  "name_zh": "卡桑帝",
+  "title_zh": "納祖瑪之傲",
+  "classes": [
+   "Tank",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc",
+   "heal"
+  ],
+  "spells": {
+   "Q": "Ntofo Strikes",
+   "W": "Path Maker",
+   "E": "Footwork",
+   "R": "All Out"
+  }
+ },
+ {
+  "id": "Kaisa",
+  "key": 145,
+  "name": "Kai'Sa",
+  "name_zh": "凱莎",
+  "title_zh": "虛空之女",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1,
+   "dmg_taken": 0.9,
+   "total_as": 1.025
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": false,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "dash",
+   "shield"
+  ],
+  "spells": {
+   "Q": "Icathian Rain",
+   "W": "Void Seeker",
+   "E": "Supercharge",
+   "R": "Killer Instinct"
+  }
+ },
+ {
+  "id": "Kalista",
+  "key": 429,
+  "name": "Kalista",
+  "name_zh": "克黎思妲",
+  "title_zh": "復仇之矛",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 0.9,
+   "dmg_dealt": 1.1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "dash",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Pierce",
+   "W": "Sentinel",
+   "E": "Rend",
+   "R": "Fate's Call"
+  }
+ },
+ {
+  "id": "Karma",
+  "key": 43,
+  "name": "Karma",
+  "name_zh": "卡瑪",
+  "title_zh": "魂之啟者",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc",
+   "shield",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Inner Flame",
+   "W": "Focused Resolve",
+   "E": "Inspire",
+   "R": "Mantra"
+  }
+ },
+ {
+  "id": "Karthus",
+  "key": 30,
+  "name": "Karthus",
+  "name_zh": "卡爾瑟斯",
+  "title_zh": "死亡頌唱者",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 450,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.93
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": true,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel"
+  ],
+  "spells": {
+   "Q": "Lay Waste",
+   "W": "Wall of Pain",
+   "E": "Defile",
+   "R": "Requiem"
+  }
+ },
+ {
+  "id": "Kassadin",
+  "key": 38,
+  "name": "Kassadin",
+  "name_zh": "卡薩丁",
+  "title_zh": "虛空行者",
+  "classes": [
+   "Assassin",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Null Sphere",
+   "W": "Nether Blade",
+   "E": "Force Pulse",
+   "R": "Riftwalk"
+  }
+ },
+ {
+  "id": "Katarina",
+  "key": 55,
+  "name": "Katarina",
+  "name_zh": "卡特蓮娜",
+  "title_zh": "不祥之刃",
+  "classes": [
+   "Assassin",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "None",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1,
+   "ability_haste": 10,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel"
+  ],
+  "spells": {
+   "Q": "Bouncing Blade",
+   "W": "Preparation",
+   "E": "Shunpo",
+   "R": "Death Lotus"
+  }
+ },
+ {
+  "id": "Kayle",
+  "key": 10,
+  "name": "Kayle",
+  "name_zh": "凱爾",
+  "title_zh": "正義天使",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally"
+  ],
+  "spells": {
+   "Q": "Radiant Blast",
+   "W": "Celestial Blessing",
+   "E": "Starfire Spellblade",
+   "R": "Divine Judgment"
+  }
+ },
+ {
+  "id": "Kayn",
+  "key": 141,
+  "name": "Kayn",
+  "name_zh": "慨影",
+  "title_zh": "闇魂收割者",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 0,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 0.8,
+   "dmg_dealt": 1,
+   "tenacity": 1.2
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": true,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Reaping Slash",
+   "W": "Blade's Reach",
+   "E": "Shadow Step",
+   "R": "Umbral Trespass"
+  }
+ },
+ {
+  "id": "Kennen",
+  "key": 85,
+  "name": "Kennen",
+  "name_zh": "凱能",
+  "title_zh": "狂暴之心",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Energy",
+  "style": 65,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "energyregen_mod": 1.2,
+   "dmg_dealt": 1,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "pet"
+  ],
+  "spells": {
+   "Q": "Thundering Shuriken",
+   "W": "Electrical Surge",
+   "E": "Lightning Rush",
+   "R": "Slicing Maelstrom"
+  }
+ },
+ {
+  "id": "Khazix",
+  "key": 121,
+  "name": "Kha'Zix",
+  "name_zh": "卡力斯",
+  "title_zh": "虛空掠食者",
+  "classes": [
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 55,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1.2,
+   "dmg_dealt": 1.1,
+   "tenacity": 1.2,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc",
+   "slow",
+   "stealth"
+  ],
+  "spells": {
+   "Q": "Taste Their Fear",
+   "W": "Void Spike",
+   "E": "Leap",
+   "R": "Void Assault"
+  }
+ },
+ {
+  "id": "Kindred",
+  "key": 203,
+  "name": "Kindred",
+  "name_zh": "鏡爪",
+  "title_zh": "永恆獵手",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.1,
+   "dmg_taken": 0.9,
+   "total_as": 1.025
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc",
+   "heal"
+  ],
+  "spells": {
+   "Q": "Dance of Arrows",
+   "W": "Wolf's Frenzy",
+   "E": "Mounting Dread",
+   "R": "Lamb's Respite"
+  }
+ },
+ {
+  "id": "Kled",
+  "key": 240,
+  "name": "Kled",
+  "name_zh": "克雷德",
+  "title_zh": "暴躁騎士",
+  "classes": [
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Courage",
+  "style": 30,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "dash",
+   "hard_cc",
+   "shield"
+  ],
+  "spells": {
+   "Q": "Bear Trap on a Rope",
+   "W": "Violent Tendencies",
+   "E": "Jousting",
+   "R": "Chaaaaaaaarge!!!"
+  }
+ },
+ {
+  "id": "KogMaw",
+  "key": 96,
+  "name": "Kog'Maw",
+  "name_zh": "寇格魔",
+  "title_zh": "深淵巨口",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 0.92
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "stealth"
+  ],
+  "spells": {
+   "Q": "Caustic Spittle",
+   "W": "Bio-Arcane Barrage",
+   "E": "Void Ooze",
+   "R": "Living Artillery"
+  }
+ },
+ {
+  "id": "Leblanc",
+  "key": 7,
+  "name": "LeBlanc",
+  "name_zh": "勒布朗",
+  "title_zh": "詐欺師",
+  "classes": [
+   "Assassin",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.1,
+   "ability_haste": 20,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Sigil of Malice",
+   "W": "Distortion",
+   "E": "Ethereal Chains",
+   "R": "Mimic"
+  }
+ },
+ {
+  "id": "LeeSin",
+  "key": 64,
+  "name": "Lee Sin",
+  "name_zh": "李星",
+  "title_zh": "盲眼武僧",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Energy",
+  "style": 55,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1.1,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.95,
+   "energyregen_mod": 1.2,
+   "shielding": 1.2
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Sonic Wave / Resonating Strike",
+   "W": "Safeguard / Iron Will",
+   "E": "Tempest / Cripple",
+   "R": "Dragon's Rage"
+  }
+ },
+ {
+  "id": "Leona",
+  "key": 89,
+  "name": "Leona",
+  "name_zh": "雷歐娜",
+  "title_zh": "黎明之光",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 1,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Shield of Daybreak",
+   "W": "Eclipse",
+   "E": "Zenith Blade",
+   "R": "Solar Flare"
+  }
+ },
+ {
+  "id": "Lillia",
+  "key": 876,
+  "name": "Lillia",
+  "name_zh": "莉莉亞",
+  "title_zh": "羞赧綻華",
+  "classes": [
+   "Fighter",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 325,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 80,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Blooming Blows",
+   "W": "Watch Out! Eep!",
+   "E": "Swirlseed",
+   "R": "Lilting Lullaby"
+  }
+ },
+ {
+  "id": "Lissandra",
+  "key": 127,
+  "name": "Lissandra",
+  "name_zh": "麗珊卓",
+  "title_zh": "傲雪巫女",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "heal",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Ice Shard",
+   "W": "Ring of Frost",
+   "E": "Glacial Path",
+   "R": "Frozen Tomb"
+  }
+ },
+ {
+  "id": "Locke",
+  "key": 805,
+  "name": "Locke",
+  "name_zh": "洛克",
+  "title_zh": "死灰驅魔師",
+  "classes": [
+   "Assassin",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Ritual Nails",
+   "W": "Soul Ignition",
+   "E": "Ashen Pursuit",
+   "R": "Purgatory"
+  }
+ },
+ {
+  "id": "Lucian",
+  "key": 236,
+  "name": "Lucian",
+  "name_zh": "路西恩",
+  "title_zh": "驅魔聖槍",
+  "classes": [
+   "Marksman",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.05,
+   "ability_haste": 10,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Piercing Light",
+   "W": "Ardent Blaze",
+   "E": "Relentless Pursuit",
+   "R": "The Culling"
+  }
+ },
+ {
+  "id": "Lulu",
+  "key": 117,
+  "name": "Lulu",
+  "name_zh": "露璐",
+  "title_zh": "精靈魔法使",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 80,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "shielding": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Glitterlance",
+   "W": "Whimsy",
+   "E": "Help, Pix!",
+   "R": "Wild Growth"
+  }
+ },
+ {
+  "id": "Lux",
+  "key": 99,
+  "name": "Lux",
+  "name_zh": "拉克絲",
+  "title_zh": "光之少女",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.9,
+   "shielding": 0.9,
+   "dmg_taken": 1.1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Light Binding",
+   "W": "Prismatic Barrier",
+   "E": "Lucent Singularity",
+   "R": "Final Spark"
+  }
+ },
+ {
+  "id": "Malphite",
+  "key": 54,
+  "name": "Malphite",
+  "name_zh": "墨菲特",
+  "title_zh": "幻石碎片",
+  "classes": [
+   "Tank",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 1,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Seismic Shard",
+   "W": "Thunderclap",
+   "E": "Ground Slam",
+   "R": "Unstoppable Force"
+  }
+ },
+ {
+  "id": "Malzahar",
+  "key": 90,
+  "name": "Malzahar",
+  "name_zh": "馬爾札哈",
+  "title_zh": "虛空先知",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 0.9
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Call of the Void",
+   "W": "Void Swarm",
+   "E": "Malefic Visions",
+   "R": "Nether Grasp"
+  }
+ },
+ {
+  "id": "Maokai",
+  "key": 57,
+  "name": "Maokai",
+  "name_zh": "茂凱",
+  "title_zh": "扭曲樹人",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 1,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "healing": 1,
+   "dmg_dealt": 0.85,
+   "dmg_taken": 1.1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "pet",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Bramble Smash",
+   "W": "Twisted Advance",
+   "E": "Sapling Toss",
+   "R": "Nature's Grasp"
+  }
+ },
+ {
+  "id": "MasterYi",
+  "key": 11,
+  "name": "Master Yi",
+  "name_zh": "易大師",
+  "title_zh": "無極劍聖",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Alpha Strike",
+   "W": "Meditate",
+   "E": "Wuju Style",
+   "R": "Highlander"
+  }
+ },
+ {
+  "id": "Mel",
+  "key": 800,
+  "name": "Mel",
+  "name_zh": "梅爾",
+  "title_zh": "映魂祕使",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "ability_haste": -10
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Radiant Volley",
+   "W": "Rebuttal",
+   "E": "Solar Snare",
+   "R": "Golden Eclipse"
+  }
+ },
+ {
+  "id": "Milio",
+  "key": 902,
+  "name": "Milio",
+  "name_zh": "米里歐",
+  "title_zh": "溫煦良焰",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 80,
+  "ratings": {
+   "damage": 1,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "healing": 0.95,
+   "ability_haste": -10,
+   "shielding": 0.9
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc",
+   "heal"
+  ],
+  "spells": {
+   "Q": "Ultra Mega Fire Kick",
+   "W": "Cozy Campfire",
+   "E": "Warm Hugs",
+   "R": "Breath of Life"
+  }
+ },
+ {
+  "id": "MissFortune",
+  "key": 21,
+  "name": "Miss Fortune",
+  "name_zh": "好運姐",
+  "title_zh": "賞金獵人",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel"
+  ],
+  "spells": {
+   "Q": "Double Up",
+   "W": "Strut",
+   "E": "Make It Rain",
+   "R": "Bullet Time"
+  }
+ },
+ {
+  "id": "MonkeyKing",
+  "key": 62,
+  "name": "Wukong",
+  "name_zh": "悟空",
+  "title_zh": "齊天大聖",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 55,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": true,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "hard_cc",
+   "spin"
+  ],
+  "spells": {
+   "Q": "Crushing Blow",
+   "W": "Warrior Trickster",
+   "E": "Nimbus Strike",
+   "R": "Cyclone"
+  }
+ },
+ {
+  "id": "Mordekaiser",
+  "key": 82,
+  "name": "Mordekaiser",
+  "name_zh": "魔鬥凱薩",
+  "title_zh": " 金屬亡靈",
+  "classes": [
+   "Fighter",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Magic",
+  "resource": "Shield",
+  "style": 80,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Obliterate",
+   "W": "Indestructible",
+   "E": "Death's Grasp",
+   "R": "Realm of Death"
+  }
+ },
+ {
+  "id": "Morgana",
+  "key": 25,
+  "name": "Morgana",
+  "name_zh": "魔甘娜",
+  "title_zh": "墮落天使",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 450,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Dark Binding",
+   "W": "Tormented Shadow",
+   "E": "Black Shield",
+   "R": "Soul Shackles"
+  }
+ },
+ {
+  "id": "Naafiri",
+  "key": 950,
+  "name": "Naafiri",
+  "name_zh": "娜菲芮",
+  "title_zh": "百犬之牙",
+  "classes": [
+   "Assassin",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 70,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "ability_haste": 10,
+   "dmg_dealt": 1.1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "shield",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Darkin Daggers",
+   "W": "The Call of the Pack",
+   "E": "Eviscerate",
+   "R": "Hounds' Pursuit"
+  }
+ },
+ {
+  "id": "Nami",
+  "key": 267,
+  "name": "Nami",
+  "name_zh": "娜米",
+  "title_zh": "海潮之音",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 1,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "healing": 1,
+   "dmg_dealt": 0.95,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc",
+   "pet",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Aqua Prison",
+   "W": "Ebb and Flow",
+   "E": "Tidecaller's Blessing",
+   "R": "Tidal Wave"
+  }
+ },
+ {
+  "id": "Nasus",
+  "key": 75,
+  "name": "Nasus",
+  "name_zh": "納瑟斯",
+  "title_zh": "沙漠死神",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.9
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Siphoning Strike",
+   "W": "Wither",
+   "E": "Spirit Fire",
+   "R": "Fury of the Sands"
+  }
+ },
+ {
+  "id": "Nautilus",
+  "key": 111,
+  "name": "Nautilus",
+  "name_zh": "納帝魯斯",
+  "title_zh": "深淵巨人",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 80,
+  "ratings": {
+   "damage": 1,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Dredge Line",
+   "W": "Titan's Wrath",
+   "E": "Riptide",
+   "R": "Depth Charge"
+  }
+ },
+ {
+  "id": "Neeko",
+  "key": 518,
+  "name": "Neeko",
+  "name_zh": "妮可",
+  "title_zh": "好奇變色龍",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 80,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Blooming Burst",
+   "W": "Shapesplitter",
+   "E": "Tangle-Barbs",
+   "R": "Pop Blossom"
+  }
+ },
+ {
+  "id": "Nidalee",
+  "key": 76,
+  "name": "Nidalee",
+  "name_zh": "奈德麗",
+  "title_zh": "狂野獵手",
+  "classes": [
+   "Assassin",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": false,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Javelin Toss / Takedown",
+   "W": "Bushwhack / Pounce",
+   "E": "Primal Surge / Swipe",
+   "R": "Aspect Of The Cougar"
+  }
+ },
+ {
+  "id": "Nilah",
+  "key": 895,
+  "name": "Nilah",
+  "name_zh": "淣菈",
+  "title_zh": "奔放笑顏",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 225,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 25,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 2
+  },
+  "aram_balance": {
+   "healing": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc",
+   "heal",
+   "shield"
+  ],
+  "spells": {
+   "Q": "Formless Blade",
+   "W": "Jubilant Veil",
+   "E": "Slipstream",
+   "R": "Apotheosis"
+  }
+ },
+ {
+  "id": "Nocturne",
+  "key": 56,
+  "name": "Nocturne",
+  "name_zh": "夜曲",
+  "title_zh": "永恆夢魘",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "healing": 1.2,
+   "dmg_dealt": 1.1,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally"
+  ],
+  "spells": {
+   "Q": "Duskbringer",
+   "W": "Shroud of Darkness",
+   "E": "Unspeakable Horror",
+   "R": "Paranoia"
+  }
+ },
+ {
+  "id": "Nunu",
+  "key": 20,
+  "name": "Nunu & Willump",
+  "name_zh": "努努和威朗普",
+  "title_zh": "冰原拍檔",
+  "classes": [
+   "Tank",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 80,
+  "ratings": {
+   "damage": 1,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "healing": 1.1,
+   "dmg_dealt": 1.1,
+   "dmg_taken": 0.9,
+   "tenacity": 1.2,
+   "shielding": 1.2
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "shield",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Consume",
+   "W": "Biggest Snowball Ever!",
+   "E": "Snowball Barrage",
+   "R": "Absolute Zero"
+  }
+ },
+ {
+  "id": "Olaf",
+  "key": 2,
+  "name": "Olaf",
+  "name_zh": "歐拉夫",
+  "title_zh": "狂戰士",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Undertow",
+   "W": "Tough It Out",
+   "E": "Reckless Swing",
+   "R": "Ragnarok"
+  }
+ },
+ {
+  "id": "Orianna",
+  "key": 61,
+  "name": "Orianna",
+  "name_zh": "奧莉安娜",
+  "title_zh": "發條少女",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "pet"
+  ],
+  "spells": {
+   "Q": "Command: Attack",
+   "W": "Command: Dissonance",
+   "E": "Command: Protect",
+   "R": "Command: Shockwave"
+  }
+ },
+ {
+  "id": "Ornn",
+  "key": 516,
+  "name": "Ornn",
+  "name_zh": "鄂爾",
+  "title_zh": "爐心山神",
+  "classes": [
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 60,
+  "ratings": {
+   "damage": 1,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc",
+   "pet",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Volcanic Rupture",
+   "W": "Bellows Breath",
+   "E": "Searing Charge",
+   "R": "Call of the Forge God"
+  }
+ },
+ {
+  "id": "Pantheon",
+  "key": 80,
+  "name": "Pantheon",
+  "name_zh": "潘森",
+  "title_zh": "不屈之矛",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Comet Spear",
+   "W": "Shield Vault",
+   "E": "Aegis Assault",
+   "R": "Grand Starfall"
+  }
+ },
+ {
+  "id": "Poppy",
+  "key": 78,
+  "name": "Poppy",
+  "name_zh": "波比",
+  "title_zh": "聖鎚守護者",
+  "classes": [
+   "Tank",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Hammer Shock",
+   "W": "Steadfast Presence",
+   "E": "Heroic Charge",
+   "R": "Keeper's Verdict"
+  }
+ },
+ {
+  "id": "Pyke",
+  "key": 555,
+  "name": "Pyke",
+  "name_zh": "派克",
+  "title_zh": "血港開膛手",
+  "classes": [
+   "Support",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 50,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.1,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "ally",
+   "dash"
+  ],
+  "spells": {
+   "Q": "Bone Skewer",
+   "W": "Ghostwater Dive",
+   "E": "Phantom Undertow",
+   "R": "Death From Below"
+  }
+ },
+ {
+  "id": "Qiyana",
+  "key": 246,
+  "name": "Qiyana",
+  "name_zh": "姬亞娜",
+  "title_zh": "元素女帝",
+  "classes": [
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 70,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.15,
+   "ability_haste": 20,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Elemental Wrath / Edge of Ixtal",
+   "W": "Terrashape",
+   "E": "Audacity",
+   "R": "Supreme Display of Talent"
+  }
+ },
+ {
+  "id": "Quinn",
+  "key": 133,
+  "name": "Quinn",
+  "name_zh": "葵恩",
+  "title_zh": "蒂瑪西亞之翼",
+  "classes": [
+   "Marksman",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.1,
+   "dmg_taken": 0.9,
+   "total_as": 1.025
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "dash"
+  ],
+  "spells": {
+   "Q": "Blinding Assault",
+   "W": "Heightened Senses",
+   "E": "Vault",
+   "R": "Behind Enemy Lines"
+  }
+ },
+ {
+  "id": "Rakan",
+  "key": 497,
+  "name": "Rakan",
+  "name_zh": "銳空",
+  "title_zh": "惑羽",
+  "classes": [
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 300,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 1,
+   "toughness": 2,
+   "control": 3,
+   "mobility": 3,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_dealt": 1,
+   "ability_haste": 10,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Gleaming Quill",
+   "W": "Grand Entrance",
+   "E": "Battle Dance",
+   "R": "The Quickness"
+  }
+ },
+ {
+  "id": "Rammus",
+  "key": 33,
+  "name": "Rammus",
+  "name_zh": "拉姆斯",
+  "title_zh": "披甲龍龜",
+  "classes": [
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Powerball",
+   "W": "Defensive Ball Curl",
+   "E": "Frenzying Taunt",
+   "R": "Soaring Slam"
+  }
+ },
+ {
+  "id": "RekSai",
+  "key": 421,
+  "name": "Rek'Sai",
+  "name_zh": "雷珂煞",
+  "title_zh": "虛空穿梭者",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Rage",
+  "style": 30,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 0.9,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Queen's Wrath / Prey Seeker",
+   "W": "Burrow / Un-burrow",
+   "E": "Furious Bite / Tunnel",
+   "R": "Void Rush"
+  }
+ },
+ {
+  "id": "Rell",
+  "key": 526,
+  "name": "Rell",
+  "name_zh": "銳兒",
+  "title_zh": "鋼鐵少女",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 85,
+  "ratings": {
+   "damage": 1,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.95,
+   "shielding": 0.9,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Shattering Strike",
+   "W": "Ferromancy: Crash Down",
+   "E": "Full Tilt",
+   "R": "Magnet Storm"
+  }
+ },
+ {
+  "id": "Renata",
+  "key": 888,
+  "name": "Renata Glasc",
+  "name_zh": "睿娜妲‧格萊斯克",
+  "title_zh": "化學女爵",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 80,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.95,
+   "shielding": 1,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally"
+  ],
+  "spells": {
+   "Q": "Handshake",
+   "W": "Bailout",
+   "E": "Loyalty Program",
+   "R": "Hostile Takeover"
+  }
+ },
+ {
+  "id": "Renekton",
+  "key": 58,
+  "name": "Renekton",
+  "name_zh": "雷尼克頓",
+  "title_zh": "沙漠屠夫",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Fury",
+  "style": 45,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1.1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Cull the Meek",
+   "W": "Ruthless Predator",
+   "E": "Slice and Dice",
+   "R": "Dominus"
+  }
+ },
+ {
+  "id": "Rengar",
+  "key": 107,
+  "name": "Rengar",
+  "name_zh": "雷葛爾",
+  "title_zh": "傲慢伏擊者",
+  "classes": [
+   "Assassin",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Ferocity",
+  "style": 30,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.92
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "dash",
+   "stealth"
+  ],
+  "spells": {
+   "Q": "Savagery",
+   "W": "Battle Roar",
+   "E": "Bola Strike",
+   "R": "Thrill of the Hunt"
+  }
+ },
+ {
+  "id": "Riven",
+  "key": 92,
+  "name": "Riven",
+  "name_zh": "雷玟",
+  "title_zh": "破刃放逐者",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "None",
+  "style": 75,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05,
+   "shielding": 1,
+   "dmg_taken": 0.92
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Broken Wings",
+   "W": "Ki Burst",
+   "E": "Valor",
+   "R": "Blade of the Exile"
+  }
+ },
+ {
+  "id": "Rumble",
+  "key": 68,
+  "name": "Rumble",
+  "name_zh": "藍寶",
+  "title_zh": "武裝機兵",
+  "classes": [
+   "Fighter",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Heat",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Flamespitter",
+   "W": "Scrap Shield",
+   "E": "Electro Harpoon",
+   "R": "The Equalizer"
+  }
+ },
+ {
+  "id": "Ryze",
+  "key": 13,
+  "name": "Ryze",
+  "name_zh": "雷茲",
+  "title_zh": "符文法師",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "dash"
+  ],
+  "spells": {
+   "Q": "Overload",
+   "W": "Rune Prison",
+   "E": "Spell Flux",
+   "R": "Realm Warp"
+  }
+ },
+ {
+  "id": "Samira",
+  "key": 360,
+  "name": "Samira",
+  "name_zh": "煞蜜拉",
+  "title_zh": "荒漠薔薇",
+  "classes": [
+   "Marksman",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 0,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Flair",
+   "W": "Blade Whirl",
+   "E": "Wild Rush",
+   "R": "Inferno Trigger"
+  }
+ },
+ {
+  "id": "Sejuani",
+  "key": 113,
+  "name": "Sejuani",
+  "name_zh": "史瓦妮",
+  "title_zh": "北境之怒",
+  "classes": [
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Arctic Assault",
+   "W": "Winter's Wrath",
+   "E": "Permafrost",
+   "R": "Glacial Prison"
+  }
+ },
+ {
+  "id": "Senna",
+  "key": 235,
+  "name": "Senna",
+  "name_zh": "姍娜",
+  "title_zh": "贖魂聖槍",
+  "classes": [
+   "Support",
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 600,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.92
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "ally",
+   "shield"
+  ],
+  "spells": {
+   "Q": "Piercing Darkness",
+   "W": "Last Embrace",
+   "E": "Curse of the Black Mist",
+   "R": "Dawning Shadow"
+  }
+ },
+ {
+  "id": "Seraphine",
+  "key": 147,
+  "name": "Seraphine",
+  "name_zh": "瑟菈紛",
+  "title_zh": "燦眸歌姬",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "healing": 0.8,
+   "dmg_dealt": 1,
+   "dmg_taken": 1.2,
+   "ability_haste": -20,
+   "shielding": 0.8
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "High Note",
+   "W": "Surround Sound",
+   "E": "Beat Drop",
+   "R": "Encore"
+  }
+ },
+ {
+  "id": "Sett",
+  "key": 875,
+  "name": "Sett",
+  "name_zh": "賽特",
+  "title_zh": "獸血拳皇",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Grit",
+  "style": 40,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Knuckle Down",
+   "W": "Haymaker",
+   "E": "Facebreaker",
+   "R": "The Show Stopper"
+  }
+ },
+ {
+  "id": "Shaco",
+  "key": 35,
+  "name": "Shaco",
+  "name_zh": "薩科",
+  "title_zh": "惡魔小丑",
+  "classes": [
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 45,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Deceive",
+   "W": "Jack In The Box",
+   "E": "Two-Shiv Poison",
+   "R": "Hallucinate"
+  }
+ },
+ {
+  "id": "Shen",
+  "key": 98,
+  "name": "Shen",
+  "name_zh": "慎",
+  "title_zh": "暮光之眼",
+  "classes": [
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Energy",
+  "style": 45,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 2,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "channel",
+   "dash",
+   "shield"
+  ],
+  "spells": {
+   "Q": "Twilight Assault",
+   "W": "Spirit's Refuge",
+   "E": "Shadow Dash",
+   "R": "Stand United"
+  }
+ },
+ {
+  "id": "Shyvana",
+  "key": 102,
+  "name": "Shyvana",
+  "name_zh": "希瓦娜",
+  "title_zh": "半龍少女",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "Fury",
+  "style": 55,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Emberstrike",
+   "W": "Inferno Aegis",
+   "E": "Molten Burst",
+   "R": "Dragon's Descent"
+  }
+ },
+ {
+  "id": "Singed",
+  "key": 27,
+  "name": "Singed",
+  "name_zh": "辛吉德",
+  "title_zh": "瘋狂煉金師",
+  "classes": [
+   "Tank",
+   "Mage"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.08,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Poison Trail",
+   "W": "Mega Adhesive",
+   "E": "Fling",
+   "R": "Insanity Potion"
+  }
+ },
+ {
+  "id": "Sion",
+  "key": 14,
+  "name": "Sion",
+  "name_zh": "賽恩",
+  "title_zh": "亡靈勇士",
+  "classes": [
+   "Tank",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.9,
+   "ability_haste": -10,
+   "dmg_taken": 1.1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Decimating Smash",
+   "W": "Soul Furnace",
+   "E": "Roar of the Slayer",
+   "R": "Unstoppable Onslaught"
+  }
+ },
+ {
+  "id": "Sivir",
+  "key": 15,
+  "name": "Sivir",
+  "name_zh": "希維爾",
+  "title_zh": "戰爭女神",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.93
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally"
+  ],
+  "spells": {
+   "Q": "Boomerang Blade",
+   "W": "Ricochet",
+   "E": "Spell Shield",
+   "R": "On The Hunt"
+  }
+ },
+ {
+  "id": "Skarner",
+  "key": 72,
+  "name": "Skarner",
+  "name_zh": "史加納",
+  "title_zh": "遠古強者",
+  "classes": [
+   "Tank",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 45,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Shattered Earth / Upheaval",
+   "W": "Seismic Bastion",
+   "E": "Ixtal's Impact",
+   "R": "Impale"
+  }
+ },
+ {
+  "id": "Smolder",
+  "key": 901,
+  "name": "Smolder",
+  "name_zh": "史矛德",
+  "title_zh": "帝煌雛龍",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "ability_haste": -10,
+   "dmg_taken": 1.02
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "heal",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Super Scorcher Breath",
+   "W": "Achooo!",
+   "E": "Flap, Flap, Flap",
+   "R": "MMOOOMMMM!"
+  }
+ },
+ {
+  "id": "Sona",
+  "key": 37,
+  "name": "Sona",
+  "name_zh": "索娜",
+  "title_zh": "琴仙",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Hymn of Valor",
+   "W": "Aria of Perseverance",
+   "E": "Song of Celerity",
+   "R": "Crescendo"
+  }
+ },
+ {
+  "id": "Soraka",
+  "key": 16,
+  "name": "Soraka",
+  "name_zh": "索拉卡",
+  "title_zh": "眾星之子",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 1,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "healing": 1,
+   "dmg_dealt": 1,
+   "ability_haste": 10,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "heal"
+  ],
+  "spells": {
+   "Q": "Starcall",
+   "W": "Astral Infusion",
+   "E": "Equinox",
+   "R": "Wish"
+  }
+ },
+ {
+  "id": "Swain",
+  "key": 50,
+  "name": "Swain",
+  "name_zh": "斯溫",
+  "title_zh": "諾克薩斯總帥",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 0.8,
+   "dmg_dealt": 0.95,
+   "dmg_taken": 1.15
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Death's Hand",
+   "W": "Vision of Empire",
+   "E": "Nevermove",
+   "R": "Demonic Ascension"
+  }
+ },
+ {
+  "id": "Sylas",
+  "key": 517,
+  "name": "Sylas",
+  "name_zh": "賽勒斯",
+  "title_zh": "罪鍊術士",
+  "classes": [
+   "Mage",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 70,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Chain Lash",
+   "W": "Kingslayer",
+   "E": "Abscond / Abduct",
+   "R": "Hijack"
+  }
+ },
+ {
+  "id": "Syndra",
+  "key": 134,
+  "name": "Syndra",
+  "name_zh": "星朵拉",
+  "title_zh": "黑暗領主",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "ability_haste": 5,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Dark Sphere",
+   "W": "Force of Will",
+   "E": "Scatter the Weak",
+   "R": "Unleashed Power"
+  }
+ },
+ {
+  "id": "TahmKench",
+  "key": 223,
+  "name": "Tahm Kench",
+  "name_zh": "貪啃奇",
+  "title_zh": "河中巨怪",
+  "classes": [
+   "Tank",
+   "Support"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "shield",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Tongue Lash",
+   "W": "Abyssal Dive",
+   "E": "Thick Skin",
+   "R": "Devour"
+  }
+ },
+ {
+  "id": "Taliyah",
+  "key": 163,
+  "name": "Taliyah",
+  "name_zh": "塔莉雅",
+  "title_zh": "岩石編織者",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Threaded Volley",
+   "W": "Seismic Shove",
+   "E": "Unraveled Earth",
+   "R": "Weaver's Wall"
+  }
+ },
+ {
+  "id": "Talon",
+  "key": 91,
+  "name": "Talon",
+  "name_zh": "塔隆",
+  "title_zh": "神影刺客",
+  "classes": [
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "tenacity": 1.2,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "stealth"
+  ],
+  "spells": {
+   "Q": "Noxian Diplomacy",
+   "W": "Rake",
+   "E": "Assassin's Path",
+   "R": "Shadow Assault"
+  }
+ },
+ {
+  "id": "Taric",
+  "key": 44,
+  "name": "Taric",
+  "name_zh": "塔里克",
+  "title_zh": "瓦羅然之盾",
+  "classes": [
+   "Support",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 1,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally"
+  ],
+  "spells": {
+   "Q": "Starlight's Touch",
+   "W": "Bastion",
+   "E": "Dazzle",
+   "R": "Cosmic Radiance"
+  }
+ },
+ {
+  "id": "Teemo",
+  "key": 17,
+  "name": "Teemo",
+  "name_zh": "提摩",
+  "title_zh": "迅捷斥候",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 500,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.95,
+   "ability_haste": -15,
+   "dmg_taken": 1.1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "slow",
+   "stealth"
+  ],
+  "spells": {
+   "Q": "Blinding Dart",
+   "W": "Move Quick",
+   "E": "Toxic Shot",
+   "R": "Noxious Trap"
+  }
+ },
+ {
+  "id": "Thresh",
+  "key": 412,
+  "name": "Thresh",
+  "name_zh": "瑟雷西",
+  "title_zh": "鍊魂獄長",
+  "classes": [
+   "Support",
+   "Tank"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 450,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 75,
+  "ratings": {
+   "damage": 1,
+   "toughness": 2,
+   "control": 3,
+   "mobility": 1,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Death Sentence",
+   "W": "Dark Passage",
+   "E": "Flay",
+   "R": "The Box"
+  }
+ },
+ {
+  "id": "Tristana",
+  "key": 18,
+  "name": "Tristana",
+  "name_zh": "崔絲塔娜",
+  "title_zh": "約德爾炮手",
+  "classes": [
+   "Marksman",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Rapid Fire",
+   "W": "Rocket Jump",
+   "E": "Explosive Charge",
+   "R": "Buster Shot"
+  }
+ },
+ {
+  "id": "Trundle",
+  "key": 48,
+  "name": "Trundle",
+  "name_zh": "特朗德",
+  "title_zh": "巨魔王",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 1,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {
+   "healing": 1,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": true,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Chomp",
+   "W": "Frozen Domain",
+   "E": "Pillar of Ice",
+   "R": "Subjugate"
+  }
+ },
+ {
+  "id": "Tryndamere",
+  "key": 23,
+  "name": "Tryndamere",
+  "name_zh": "泰達米爾",
+  "title_zh": "蠻族之王",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Fury",
+  "style": 10,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1.2,
+   "dmg_dealt": 1.1,
+   "dmg_taken": 0.9
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": true,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Bloodlust",
+   "W": "Mocking Shout",
+   "E": "Spinning Slash",
+   "R": "Undying Rage"
+  }
+ },
+ {
+  "id": "TwistedFate",
+  "key": 4,
+  "name": "Twisted Fate",
+  "name_zh": "逆命",
+  "title_zh": "卡牌大師",
+  "classes": [
+   "Mage",
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 65,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 2
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Wild Cards",
+   "W": "Pick a Card",
+   "E": "Stacked Deck",
+   "R": "Destiny"
+  }
+ },
+ {
+  "id": "Twitch",
+  "key": 29,
+  "name": "Twitch",
+  "name_zh": "圖奇",
+  "title_zh": "瘟疫之源",
+  "classes": [
+   "Marksman",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 0,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Ambush",
+   "W": "Venom Cask",
+   "E": "Contaminate",
+   "R": "Spray and Pray"
+  }
+ },
+ {
+  "id": "Udyr",
+  "key": 77,
+  "name": "Udyr",
+  "name_zh": "烏迪爾",
+  "title_zh": "神靈行者",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 35,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "slow"
+  ],
+  "spells": {
+   "Q": "Wilding Claw",
+   "W": "Iron Mantle",
+   "E": "Blazing Stampede",
+   "R": "Wingborne Storm"
+  }
+ },
+ {
+  "id": "Urgot",
+  "key": 6,
+  "name": "Urgot",
+  "name_zh": "烏爾加特",
+  "title_zh": "重裝無畏",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 350,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 55,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Corrosive Charge",
+   "W": "Purge",
+   "E": "Disdain",
+   "R": "Fear Beyond Death"
+  }
+ },
+ {
+  "id": "Varus",
+  "key": 110,
+  "name": "Varus",
+  "name_zh": "法洛士",
+  "title_zh": "懲戒之箭",
+  "classes": [
+   "Marksman",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 575,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Piercing Arrow",
+   "W": "Blighted Quiver",
+   "E": "Hail of Arrows",
+   "R": "Chain of Corruption"
+  }
+ },
+ {
+  "id": "Vayne",
+  "key": 67,
+  "name": "Vayne",
+  "name_zh": "汎",
+  "title_zh": "暗夜獵人",
+  "classes": [
+   "Marksman",
+   "Assassin"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 0,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "stealth"
+  ],
+  "spells": {
+   "Q": "Tumble",
+   "W": "Silver Bolts",
+   "E": "Condemn",
+   "R": "Final Hour"
+  }
+ },
+ {
+  "id": "Veigar",
+  "key": 45,
+  "name": "Veigar",
+  "name_zh": "維迦",
+  "title_zh": "邪惡小法師",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.1,
+   "dmg_dealt": 0.93
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Baleful Strike",
+   "W": "Dark Matter",
+   "E": "Event Horizon",
+   "R": "Primordial Burst"
+  }
+ },
+ {
+  "id": "Velkoz",
+  "key": 161,
+  "name": "Vel'Koz",
+  "name_zh": "威寇茲",
+  "title_zh": "虛空魔眼",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Plasma Fission",
+   "W": "Void Rift",
+   "E": "Tectonic Disruption",
+   "R": "Life Form Disintegration Ray"
+  }
+ },
+ {
+  "id": "Vex",
+  "key": 711,
+  "name": "Vex",
+  "name_zh": "薇可絲",
+  "title_zh": "愁霧影巫",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Mistral Bolt",
+   "W": "Personal Space",
+   "E": "Looming Darkness",
+   "R": "Shadow Surge"
+  }
+ },
+ {
+  "id": "Vi",
+  "key": 254,
+  "name": "Vi",
+  "name_zh": "菲艾",
+  "title_zh": "鐵腕特警",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 55,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Vault Breaker",
+   "W": "Denting Blows",
+   "E": "Relentless Force",
+   "R": "Cease and Desist"
+  }
+ },
+ {
+  "id": "Viego",
+  "key": 234,
+  "name": "Viego",
+  "name_zh": "維爾戈",
+  "title_zh": "殞落王者",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 200,
+  "adaptive": "Physical",
+  "resource": "None",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": true
+  },
+  "ult_caps": [
+   "ally",
+   "dash",
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Blade of the Ruined King",
+   "W": "Spectral Maw",
+   "E": "Harrowed Path",
+   "R": "Heartbreaker"
+  }
+ },
+ {
+  "id": "Viktor",
+  "key": 112,
+  "name": "Viktor",
+  "name_zh": "維克特",
+  "title_zh": "奧術預示者",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1,
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel"
+  ],
+  "spells": {
+   "Q": "Siphon Power",
+   "W": "Gravity Field",
+   "E": "Hextech Ray",
+   "R": "Arcane Storm"
+  }
+ },
+ {
+  "id": "Vladimir",
+  "key": 8,
+  "name": "Vladimir",
+  "name_zh": "弗拉迪米爾",
+  "title_zh": "血色收割者",
+  "classes": [
+   "Mage",
+   "Fighter"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 450,
+  "adaptive": "Magic",
+  "resource": "Crimson Rush",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 1,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1,
+   "dmg_dealt": 1,
+   "dmg_taken": 1
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "heal"
+  ],
+  "spells": {
+   "Q": "Transfusion",
+   "W": "Sanguine Pool",
+   "E": "Tides of Blood",
+   "R": "Hemoplague"
+  }
+ },
+ {
+  "id": "Volibear",
+  "key": 106,
+  "name": "Volibear",
+  "name_zh": "弗力貝爾",
+  "title_zh": "無情風暴",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 150,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Thundering Smash",
+   "W": "Frenzied Maul",
+   "E": "Sky Splitter",
+   "R": "Stormbringer"
+  }
+ },
+ {
+  "id": "Warwick",
+  "key": 19,
+  "name": "Warwick",
+  "name_zh": "沃維克",
+  "title_zh": "嗜血狂怒",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1,
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "dash",
+   "hard_cc",
+   "heal"
+  ],
+  "spells": {
+   "Q": "Jaws of the Beast",
+   "W": "Blood Hunt",
+   "E": "Primal Howl",
+   "R": "Infinite Duress"
+  }
+ },
+ {
+  "id": "Xayah",
+  "key": 498,
+  "name": "Xayah",
+  "name_zh": "剎雅",
+  "title_zh": "逆羽",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 3,
+   "toughness": 2,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05,
+   "dmg_taken": 1,
+   "total_as": 1.03
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Double Daggers",
+   "W": "Deadly Plumage",
+   "E": "Bladecaller",
+   "R": "Featherstorm"
+  }
+ },
+ {
+  "id": "Xerath",
+  "key": 101,
+  "name": "Xerath",
+  "name_zh": "齊勒斯",
+  "title_zh": "遠古魔導",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 525,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.93
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "channel",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Arcanopulse",
+   "W": "Eye of Destruction",
+   "E": "Shocking Orb",
+   "R": "Rite of the Arcane"
+  }
+ },
+ {
+  "id": "XinZhao",
+  "key": 5,
+  "name": "Xin Zhao",
+  "name_zh": "趙信",
+  "title_zh": "蒂瑪西亞總管",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 35,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": true
+  },
+  "ult_caps": [
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Three Talon Strike",
+   "W": "Wind Becomes Lightning",
+   "E": "Audacious Charge",
+   "R": "Crescent Guard"
+  }
+ },
+ {
+  "id": "Yasuo",
+  "key": 157,
+  "name": "Yasuo",
+  "name_zh": "犽宿",
+  "title_zh": "放逐浪人",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Flow",
+  "style": 20,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 2
+  },
+  "aram_balance": {
+   "total_as": 1.025
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Steel Tempest",
+   "W": "Wind Wall",
+   "E": "Sweeping Blade",
+   "R": "Last Breath"
+  }
+ },
+ {
+  "id": "Yone",
+  "key": 777,
+  "name": "Yone",
+  "name_zh": "犽凝",
+  "title_zh": "不滅劍豪",
+  "classes": [
+   "Fighter",
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Flow",
+  "style": 45,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 1.05,
+   "dmg_taken": 0.97,
+   "total_as": 1.025
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": true,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash",
+   "hard_cc"
+  ],
+  "spells": {
+   "Q": "Mortal Steel",
+   "W": "Spirit Cleave",
+   "E": "Soul Unbound",
+   "R": "Fate Sealed"
+  }
+ },
+ {
+  "id": "Yorick",
+  "key": 83,
+  "name": "Yorick",
+  "name_zh": "約瑞科",
+  "title_zh": "亡魂牧人",
+  "classes": [
+   "Fighter",
+   "Tank"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 55,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 1,
+   "utility": 2
+  },
+  "aram_balance": {},
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": true,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "pet"
+  ],
+  "spells": {
+   "Q": "Last Rites",
+   "W": "Dark Procession",
+   "E": "Mourning Mist",
+   "R": "Eulogy of the Isles"
+  }
+ },
+ {
+  "id": "Yunara",
+  "key": 804,
+  "name": "Yunara",
+  "name_zh": "尤娜拉",
+  "title_zh": "千年巫女",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 575,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 35,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 2,
+   "utility": 0
+  },
+  "aram_balance": {
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": true,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Cultivation of Spirit",
+   "W": "Arc of Judgment | Arc of Ruin",
+   "E": "Kanmei's Steps | Untouchable Shadow",
+   "R": "Transcend One's Self"
+  }
+ },
+ {
+  "id": "Yuumi",
+  "key": 350,
+  "name": "Yuumi",
+  "name_zh": "悠咪",
+  "title_zh": "魔法靈貓",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 425,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 1,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_dealt": 1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": true,
+   "heal": true,
+   "ally": true,
+   "channel": true,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "channel",
+   "heal",
+   "shield",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Prowling Projectile",
+   "W": "You and Me!",
+   "E": "Zoomies",
+   "R": "Final Chapter"
+  }
+ },
+ {
+  "id": "Zaahen",
+  "key": 904,
+  "name": "Zaahen",
+  "name_zh": "薩亨",
+  "title_zh": "不滅冥聖",
+  "classes": [
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 30,
+  "ratings": {
+   "damage": 2,
+   "toughness": 2,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 1.05,
+   "dmg_dealt": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": true,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "heal"
+  ],
+  "spells": {
+   "Q": "The Darkin Glaive",
+   "W": "Dreaded Return",
+   "E": "Aureate Rush",
+   "R": "Grim Deliverance"
+  }
+ },
+ {
+  "id": "Zac",
+  "key": 154,
+  "name": "Zac",
+  "name_zh": "札克",
+  "title_zh": "魔人",
+  "classes": [
+   "Tank",
+   "Fighter"
+  ],
+  "range_type": "Melee",
+  "attack_range": 175,
+  "adaptive": "Magic",
+  "resource": "None",
+  "style": 100,
+  "ratings": {
+   "damage": 2,
+   "toughness": 3,
+   "control": 3,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "healing": 1.1,
+   "dmg_taken": 0.96
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": true,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "slow"
+  ],
+  "spells": {
+   "Q": "Stretching Strikes",
+   "W": "Unstable Matter",
+   "E": "Elastic Slingshot",
+   "R": "Let's Bounce!"
+  }
+ },
+ {
+  "id": "Zed",
+  "key": 238,
+  "name": "Zed",
+  "name_zh": "劫",
+  "title_zh": "影忍至尊",
+  "classes": [
+   "Assassin"
+  ],
+  "range_type": "Melee",
+  "attack_range": 125,
+  "adaptive": "Physical",
+  "resource": "Energy",
+  "style": 55,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 1,
+   "mobility": 3,
+   "utility": 1
+  },
+  "aram_balance": {
+   "energyregen_mod": 1.2,
+   "dmg_dealt": 1.05,
+   "tenacity": 1.2,
+   "dmg_taken": 0.95
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Razor Shuriken",
+   "W": "Living Shadow",
+   "E": "Shadow Slash",
+   "R": "Death Mark"
+  }
+ },
+ {
+  "id": "Zeri",
+  "key": 221,
+  "name": "Zeri",
+  "name_zh": "婕莉",
+  "title_zh": "佐恩電光",
+  "classes": [
+   "Marksman"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Physical",
+  "resource": "Mana",
+  "style": 35,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 3,
+   "utility": 0
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1.1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Burst Fire",
+   "W": "Ultrashock Laser",
+   "E": "Spark Surge",
+   "R": "Lightning Crash"
+  }
+ },
+ {
+  "id": "Ziggs",
+  "key": 115,
+  "name": "Ziggs",
+  "name_zh": "希格斯",
+  "title_zh": "魔法爆破專家",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 90,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.92,
+   "ability_haste": -20,
+   "dmg_taken": 1.2
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": false,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [],
+  "spells": {
+   "Q": "Bouncing Bomb",
+   "W": "Satchel Charge",
+   "E": "Hexplosive Minefield",
+   "R": "Mega Inferno Bomb"
+  }
+ },
+ {
+  "id": "Zilean",
+  "key": 26,
+  "name": "Zilean",
+  "name_zh": "極靈",
+  "title_zh": "時光守護者",
+  "classes": [
+   "Support",
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 2,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 3
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1.05
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "ally",
+   "dash"
+  ],
+  "spells": {
+   "Q": "Time Bomb",
+   "W": "Rewind",
+   "E": "Time Warp",
+   "R": "Chronoshift"
+  }
+ },
+ {
+  "id": "Zoe",
+  "key": 142,
+  "name": "Zoe",
+  "name_zh": "柔依",
+  "title_zh": "暮光星靈",
+  "classes": [
+   "Mage"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 550,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 2,
+   "mobility": 2,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_taken": 0.95,
+   "dmg_dealt": 1.1
+  },
+  "caps": {
+   "dash": true,
+   "hard_cc": true,
+   "slow": false,
+   "shield": false,
+   "heal": false,
+   "ally": true,
+   "channel": false,
+   "spin": false,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": false,
+   "stealth": false
+  },
+  "ult_caps": [
+   "dash"
+  ],
+  "spells": {
+   "Q": "Paddle Star!",
+   "W": "Spell Thief",
+   "E": "Sleepy Trouble Bubble",
+   "R": "Portal Jump"
+  }
+ },
+ {
+  "id": "Zyra",
+  "key": 143,
+  "name": "Zyra",
+  "name_zh": "枷蘿",
+  "title_zh": "荊棘漫遊者",
+  "classes": [
+   "Mage",
+   "Support"
+  ],
+  "range_type": "Ranged",
+  "attack_range": 575,
+  "adaptive": "Magic",
+  "resource": "Mana",
+  "style": 100,
+  "ratings": {
+   "damage": 3,
+   "toughness": 1,
+   "control": 3,
+   "mobility": 1,
+   "utility": 1
+  },
+  "aram_balance": {
+   "dmg_dealt": 0.9,
+   "ability_haste": -10,
+   "dmg_taken": 1.05
+  },
+  "caps": {
+   "dash": false,
+   "hard_cc": true,
+   "slow": true,
+   "shield": false,
+   "heal": false,
+   "ally": false,
+   "channel": false,
+   "spin": true,
+   "empowered_auto": false,
+   "terrain": false,
+   "pet": true,
+   "stealth": false
+  },
+  "ult_caps": [
+   "hard_cc",
+   "pet"
+  ],
+  "spells": {
+   "Q": "Deadly Spines",
+   "W": "Rampant Growth",
+   "E": "Grasping Roots",
+   "R": "Stranglethorns"
+  }
+ }
+]

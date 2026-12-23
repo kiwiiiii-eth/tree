@@ -1,0 +1,2947 @@
+[
+ {
+  "id": 1205,
+  "key": "ARAM_ADAPt",
+  "name": "ADAPt",
+  "name_zh": "靈活轉換",
+  "tier": "Silver",
+  "description": "Convert all of your bonus attack damage into ability power at a rate of 1 ability power per 0.6 bonus attack damage. Additionally, increase your ability power by 15%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ADAPt_small.png",
+  "tags": [
+   "ap"
+  ]
+ },
+ {
+  "id": 1327,
+  "key": "Adamant",
+  "name": "Adamant",
+  "name_zh": "意志堅定",
+  "tier": "Silver",
+  "description": "Immobilizing or grounding an enemy champion grants 10 bonus armor and bonus magic resistance for 10 seconds, stacking up to 10 times for a total of 100 bonus resistances, and refreshing on subsequent triggers (5 second cooldown per cast instance).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Adamant_small.png",
+  "wiki_disabled": true,
+  "tags": [
+   "tank",
+   "needs_cc"
+  ]
+ },
+ {
+  "id": 2138,
+  "key": "WardingWeapon",
+  "name": "Adaptive Ward",
+  "name_zh": "適性之護",
+  "tier": "Silver",
+  "description": "Upgrades one of your champion's abilities, empowering the ability to grant you 7–12（依等級） bonus armor or bonus magic resistance for 6 seconds when it hits an enemy champion (4 second cooldown). This effect can stack up to a number of times.\nThe resistance type granted is based on the target's 20px|link= adaptive type: bonus armor for physical and bonus magic resistance for magic.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Silver.png",
+  "tags": [
+   "tank",
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 1007,
+  "key": "ARAM_BluntForce",
+  "name": "Blunt Force",
+  "name_zh": "蠻力重擊",
+  "tier": "Silver",
+  "description": "Increases attack damage by 20%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/BluntForce_small.png",
+  "tags": [
+   "ad"
+  ]
+ },
+ {
+  "id": 2144,
+  "key": "DoubleDefense",
+  "name": "Bolstered",
+  "name_zh": "能力強化",
+  "tier": "Silver",
+  "description": "Upgrades one of your champion's abilities that has a shield effect, increasing the strength of the ability's shield by 0–60 for 11（依等級）.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Silver.png",
+  "tags": [
+   "heal_shield",
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 2024,
+  "key": "CritNCast",
+  "name": "Crit 'n Cast",
+  "name_zh": "暴擊和施法",
+  "tier": "Silver",
+  "description": "Gain ability haste equal to 40% of your critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/CritnCast_small.png",
+  "tags": [
+   "crit",
+   "haste"
+  ]
+ },
+ {
+  "id": 1022,
+  "key": "ARAM_Deft",
+  "name": "Deft",
+  "name_zh": "手腳麻利",
+  "tier": "Silver",
+  "description": "Grants 60% bonus attack speed.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Deft_small.png",
+  "tags": [
+   "attack_speed"
+  ]
+ },
+ {
+  "id": 1025,
+  "key": "ARAM_DiveBomber",
+  "name": "Dive Bomber",
+  "name_zh": "自爆炸彈客",
+  "tier": "Silver",
+  "description": "Upon death, you explode to deal true damage equal to 20% of the target's maximum health to enemies within 500 units.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DiveBomber_small.png",
+  "tags": [
+   "death",
+   "percent_hp",
+   "true_damage"
+  ]
+ },
+ {
+  "id": 1026,
+  "key": "ARAM_DontBlink",
+  "name": "Don't Blink",
+  "name_zh": "別眨眼",
+  "tier": "Silver",
+  "description": "Deal 1% increased damage per 10 movement speed you have more than the target.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DontBlink_small.png",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "id": 2131,
+  "key": "DontChangeTheChannel",
+  "name": "Don't Change the Channel",
+  "name_zh": "別轉台",
+  "tier": "Silver",
+  "description": "For every second that you channel an ability, you gain a 50–200（依等級） (+ 50% AD) (+ 25% AP) (+ 10% bonus health) shield. The shield quickly decays once you stop channeling.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/DontChangeTheChannel_small.png",
+  "tags": [
+   "heal_shield",
+   "needs_channel"
+  ]
+ },
+ {
+  "id": 2148,
+  "key": "DoubleStrike",
+  "name": "Double Strike",
+  "name_zh": "雙重打擊",
+  "tier": "Silver",
+  "description": "Upgrades one of your champion's abilities that has an empowered basic attack effect, further enhancing the attack to apply on-hit effects to targets it hits a second time.\nThis augment exists in the internal augment data but appears to be disabled.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Adamant_small.png",
+  "tags": [
+   "on_hit",
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 1028,
+  "key": "ARAM_Erosion",
+  "name": "Erosion",
+  "name_zh": "侵蝕裝甲",
+  "tier": "Silver",
+  "description": "Each instance of damage dealt to an enemy reduces their armor and magic resistance by 1.5% for 4 seconds, stacking up to 20 times for a total of 30% resistances reduction.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Erosion_small.png",
+  "tags": [
+   "shred",
+   "universal"
+  ]
+ },
+ {
+  "id": 1333,
+  "key": "EscapePlan",
+  "name": "Escape Plan",
+  "name_zh": "逃跑計畫",
+  "tier": "Silver",
+  "description": "Upon dropping below 35% of your maximum health, gain a shield for 65% of your maximum health, 150% bonus movement speed, and reduced size (75 second cooldown). These effects all decay over 5.5 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/EscapePlan_small.png",
+  "tags": [
+   "heal_shield",
+   "mobility",
+   "tank"
+  ]
+ },
+ {
+  "id": 1308,
+  "key": "ARAM_Firefox",
+  "name": "FireFox",
+  "name_zh": "火狐",
+  "tier": "Silver",
+  "description": "Automatically cast a modified version of Fox-Fire, gaining 25% bonus movement speed that decays over 2 seconds and conjuring 3 flames that orbit you clockwise for up to 2.5 seconds at a radius of cr 150 units. The flames will fly toward the nearest visible enemies within cr 550 units, dealing 35–160（依等級） (+ 25% bonus AD (+ 25% AP) adaptive damage, reduced to 10.5–48（依等級） (+ 7.5% bonus AD (+ 7.5% AP) for enemies hit by subsequent flames from the same cast (7 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Firfox_small.png",
+  "tags": [
+   "auto_cast",
+   "mobility",
+   "universal"
+  ]
+ },
+ {
+  "id": 1037,
+  "key": "ARAM_FirstAidKit",
+  "name": "First-Aid Kit",
+  "name_zh": "急救箱",
+  "tier": "Silver",
+  "description": "Grants 20% heal and shield power.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/FirstAidKit_small.png",
+  "tags": [
+   "heal_shield",
+   "enchanter"
+  ]
+ },
+ {
+  "id": 1348,
+  "key": "Flash2",
+  "name": "Flash 2",
+  "name_zh": "二次閃現",
+  "tier": "Silver",
+  "description": "Replace a summoner spell with Flash. Additionally, gain 70 summoner spell haste.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Flash2_small.png",
+  "tags": [
+   "summoner",
+   "flash"
+  ]
+ },
+ {
+  "id": 1187,
+  "key": "ARAM_Flashbang",
+  "name": "Flashbang",
+  "name_zh": "閃光彈",
+  "tier": "Silver",
+  "description": "Using Flash creates an explosion around the blink location that deals 70–240（依等級） (+ 70% AD) (+ 60% AP) magic damage to nearby enemies and slows them by 35% for 1.25 seconds. Additionally, the cooldown of your Flash resets upon your death.\nIf Flash is not equipped, you will be prompted to replace one of your summoner spells with Flash.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Flashbang_small.png",
+  "tags": [
+   "summoner",
+   "flash"
+  ]
+ },
+ {
+  "id": 2127,
+  "key": "ForgedByTheMaster",
+  "name": "Forged By The Master",
+  "name_zh": "大師鑄造",
+  "tier": "Silver",
+  "description": "Increases the damage dealt by your item effects and augments by 45%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/ForgedByTheMaster_small.png",
+  "tags": [
+   "item_effects"
+  ]
+ },
+ {
+  "id": 1138,
+  "key": "ARAM_Goredrink",
+  "name": "Goredrink",
+  "name_zh": "飲血",
+  "tier": "Silver",
+  "description": "Gain 15% omnivamp.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/GoreDrink_small.png",
+  "tags": [
+   "heal_shield",
+   "universal"
+  ]
+ },
+ {
+  "id": 1181,
+  "key": "ARAM_HeavyHitter",
+  "name": "Heavy Hitter",
+  "name_zh": "重型打手",
+  "tier": "Silver",
+  "description": "Basic attacks deal bonus physical damage equal to 3.5% of your maximum health.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/HeavyHitter_small.png",
+  "tags": [
+   "tank",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 1416,
+  "key": "HextechSoul",
+  "name": "Hextech Soul",
+  "name_zh": "海克斯科技龍魂",
+  "tier": "Silver",
+  "description": "Grants the Hextech Dragon Soul, or a different Dragon Soul if you aleady have it.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/InfernalSoul_small.png",
+  "tags": [
+   "dragon_soul",
+   "universal"
+  ]
+ },
+ {
+  "id": 1105,
+  "key": "ARAM_Homeguard",
+  "name": "Homeguard",
+  "name_zh": "溫泉加速",
+  "tier": "Silver",
+  "description": "Gain 100% bonus movement speed. This bonus is lost for 6 seconds after taking damage.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Homeguard_small.png",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "id": 1044,
+  "key": "ARAM_IceCold",
+  "name": "Ice Cold",
+  "name_zh": "雪地踱步",
+  "tier": "Silver",
+  "description": "Your slowing effects reduce the movement speed of targets by an additional 75.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/IceCold_small.png",
+  "tags": [
+   "needs_cc"
+  ]
+ },
+ {
+  "id": 1046,
+  "key": "ARAM_InfernalSoul",
+  "name": "Infernal Soul",
+  "name_zh": "煉獄惡靈",
+  "tier": "Silver",
+  "description": "Grants the Infernal Dragon Soul, or a different Dragon Soul if you aleady have it.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/InfernalSoul_small.png",
+  "tags": [
+   "dragon_soul",
+   "universal"
+  ]
+ },
+ {
+  "id": 2125,
+  "key": "ItsGoTime",
+  "name": "It's Go Time",
+  "name_zh": "該出手了",
+  "tier": "Silver",
+  "description": "Upgrades one of your champion's abilities that has a duration-based effect, empowering the ability to grant 25–45（依等級） bonus movement speed for the effect's duration.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Silver.png",
+  "tags": [
+   "mobility",
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 2016,
+  "key": "ARAM_Juiced",
+  "name": "Juiced",
+  "name_zh": "強化攻擊",
+  "tier": "Silver",
+  "description": "Basic attacks on-hit against enemy champions consume 2.5% of your maximum mana to deal bonus magic damage equal to 4.5% of your maximum mana. This damage can critically strike for 100 bonus damage.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Juiced_small.png",
+  "tags": [
+   "mana",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 2026,
+  "key": "KillSecured",
+  "name": "Kill Secured",
+  "name_zh": "收頭好手",
+  "tier": "Silver",
+  "description": "Gain 60% bonus movement speed towards enemy champions below 40% of their maximum health.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/KillSecure_small.png",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "id": 1305,
+  "key": "ARAM_LegDay",
+  "name": "Leg Day",
+  "name_zh": "腿部訓練日",
+  "tier": "Silver",
+  "description": "Gain 50 bonus movement speed and 40% slow resist.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/LegDay_small.png",
+  "tags": [
+   "mobility"
+  ]
+ },
+ {
+  "id": 1051,
+  "key": "ARAM_LightemUp",
+  "name": "Light 'Em Up!",
+  "name_zh": "亮起來！",
+  "tier": "Silver",
+  "description": "Basic attacks generate a stack, up to 4. The fourth stack consumes them all to quickly launch 4 missiles at the target that each deal 11–80（依等級） (+ 35% bonus AD) (+ 19% AP) bonus magic damage on-hit, for a total of 44–320（依等級） (+ 140% bonus AD) (+ 76% AP).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/LightEmUp_small.png",
+  "tags": [
+   "on_hit",
+   "attack_speed"
+  ]
+ },
+ {
+  "id": 1314,
+  "key": "MightyShield",
+  "name": "Mighty Shield",
+  "name_zh": "巨大盾牌",
+  "tier": "Silver",
+  "description": "Gain 40–100（依等級） adaptive force for 3 seconds upon gaining a shield (5 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/MightyShield_small.png",
+  "tags": [
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1056,
+  "key": "ARAM_MindtoMatter",
+  "name": "Mind to Matter",
+  "name_zh": "因心成體",
+  "tier": "Silver",
+  "description": "Grants bonus health equal to 50% maximum mana.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MindToMatter_small.png",
+  "notes": "* Maximum bonus health granted by this effect is capped at 99,999 bonus health.",
+  "tags": [
+   "mana",
+   "tank"
+  ]
+ },
+ {
+  "id": 1057,
+  "key": "ARAM_MountainSoul",
+  "name": "Mountain Soul",
+  "name_zh": "裂地龍魂",
+  "tier": "Silver",
+  "description": "Grants the Mountain Dragon Soul, or a different Dragon Soul if you aleady have it.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MountainSoul_small.png",
+  "tags": [
+   "dragon_soul",
+   "tank",
+   "universal"
+  ]
+ },
+ {
+  "id": 1060,
+  "key": "ARAM_OceanSoul",
+  "name": "Ocean Soul",
+  "name_zh": "海洋之魂",
+  "tier": "Silver",
+  "description": "Grants the Ocean Dragon Soul, which has a modified base heal value of 100, or a different Dragon Soul if you aleady have it.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/OceanSoul_small.png",
+  "tags": [
+   "dragon_soul",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1347,
+  "key": "Poltergeist",
+  "name": "Poltergeist",
+  "name_zh": "搗蛋鬼",
+  "tier": "Silver",
+  "description": "Replace a summoner spell with Poltergeist.\n20px|link= Poltergeist: geteffect",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Poltergeist_small.png",
+  "tags": [
+   "summoner",
+   "unknown"
+  ]
+ },
+ {
+  "id": 2018,
+  "key": "ARAM_Purist_Caster",
+  "name": "Purist - Caster",
+  "name_zh": "純粹 - 法師",
+  "tier": "Silver",
+  "description": "Convert all of your bonus attack speed into ability haste at a rate of 0.65 ability haste per 1% bonus attack speed. Additionally, your abilities' total cooldowns are reduced by 10%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/PuristCaster_small.png",
+  "tags": [
+   "haste"
+  ]
+ },
+ {
+  "id": 1170,
+  "key": "ARAM_ScopedWeapons",
+  "name": "Scoped Weapons",
+  "name_zh": "射程強化改造",
+  "tier": "Silver",
+  "description": "Gain 75 bonus attack range.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ScopedWeapons_small.png",
+  "tags": [
+   "attack_range",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 1073,
+  "key": "ARAM_ShadowRunner",
+  "name": "Shadow Runner",
+  "name_zh": "飛影跑法",
+  "tier": "Silver",
+  "description": "After dashing, blinking, or exiting stealth, gain 300 bonus movement speed for 2 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ShadowRunner_small.png",
+  "tags": [
+   "mobility",
+   "needs_dash"
+  ]
+ },
+ {
+  "id": 2073,
+  "key": "ARAM_SustainingStrike",
+  "name": "Siphon",
+  "name_zh": "虹吸",
+  "tier": "Silver",
+  "description": "Upgrades one of your champion's abilities, empowering the ability to heal you for 30% of its post-mitigation damage dealt to enemy champions.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Silver.png",
+  "tags": [
+   "heal_shield",
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 1136,
+  "key": "ARAM_SlapAround",
+  "name": "Slap Around",
+  "name_zh": "痛打一頓",
+  "tier": "Silver",
+  "description": "Immobilizing or grounding an enemy champion grants you 10, stacking infinitely (5 second cooldown per cast instance). Lose 50% of stacks on death.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SlapAround_small.png",
+  "notes": "If the bonus attack damage and the ability power of the unit are equal, the stat granted is always bonus AD.",
+  "tags": [
+   "needs_cc",
+   "scaling"
+  ]
+ },
+ {
+  "id": 2088,
+  "key": "ARAM_Snowday",
+  "name": "Snowday",
+  "name_zh": "降雪之日",
+  "tier": "Silver",
+  "description": "Your Mark deals 100% increased damage and has its cooldown reduced equivalent to 100 ability haste.\nIf Mark is not equipped, you will be prompted to replace one of your summoner spells with Mark.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Snowday_small.png",
+  "tags": [
+   "summoner_mark"
+  ]
+ },
+ {
+  "id": 1076,
+  "key": "ARAM_SonicBoom",
+  "name": "Sonic Boom",
+  "name_zh": "餘音震盪",
+  "tier": "Silver",
+  "description": "Granting a buff, heal, or shield to your ally deals 30–150（依等級） true damage to enemies within 450 units of them and slows targets by 30% for 2 seconds (2 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SonicBoom_small.png",
+  "tags": [
+   "enchanter"
+  ]
+ },
+ {
+  "id": 1386,
+  "key": "YouSpinMeRightRound",
+  "name": "Spin Me Right Round",
+  "name_zh": "把我耍得團團轉",
+  "tier": "Silver",
+  "description": "Replace a summoner spell with Heroic Swing (10 second cooldown, starts post-effect).\nHeroic Swing - Active: You can activate Heroic Swing three times before the ability goes on cooldown, and you can use the third cast only after 0.5 seconds of the second cast. An attack or movement command may be inputted to use the second and third casts.\n20px|link= First Cast: Fire a hook in the target direction that embeds in the first terrain hit for 2 seconds. Heroic Swing's second cast can be used while the hook is attached. If the hook fails to attach or you become immobilized, grounded, or polymorphed within the duration, Heroic Swing is cancelled and placed on full cooldown.\n20px|link= Second Cast: Swing around the terrain in either a clockwise or counterclockwise direction based on the position of the cursor relative to your facing direction, stopping upon colliding with an enemy champion or terrain. While swinging, fire at the nearest visible enemy within your attack range (minimum 400 units) every 0.2 to deal them 15–75（依等級） (+ 15% AD) (1 + 0.3 per 100% bonus attack speed) physical damage and apply on-hit effects for each shot, with on-hit damage reduced to 25% effectiveness. The dash will be interrupted if you are affected by any immobilizing or polymorphing crowd control during the dash.\nThird Cast: End the swing by jumping to the target location and fire one last shot at a nearby visible enemy.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/YouSpinMeRightRound_small.png",
+  "tags": [
+   "summoner",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1214,
+  "key": "ARAM_SpinToWin",
+  "name": "Spin To Win",
+  "name_zh": "一轉就贏",
+  "tier": "Silver",
+  "description": "Your spinning abilities deal 30% increased damage and have their cooldown reduced equivalent to 30 ability haste. The damage amplifier is increased to 50% for ultimate abilities.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SpinToWin_small.png",
+  "notes": "This note is not fully complete. If you wish to contribute, please do so on [ Discussion page]\n * Eligible Abilities: Fox-Fire and Spirit Rush, Tantrum, Lacerate, Decimate, Spinning Axe, Stand Aside, and Whirling Death, Judgment, Rampage, Counter Strike, Voracity and Death Lotus, Reaping Slash, Blooming Blows, Umbra Blades, Powerball, Cull the Meek and Slice and Dice, Queen's Wrath, Broken Wings, Blade Whirl and Inferno Trigger, Petricite Burst, Cyclone, Spinning Slash, Crescent Guard, Shadow Slash\n * : Avengerang and Heroic Swing, Watch Out! Eep! and Swirlseed, Keeper's Verdict, etc.",
+  "tags": [
+   "champion_specific",
+   "haste"
+  ]
+ },
+ {
+  "id": 1204,
+  "key": "ARAM_StackosaurusRex",
+  "name": "Stackosaurus Rex",
+  "name_zh": "堆層暴龍",
+  "tier": "Silver",
+  "description": "Increase the number of permanent stacks you gain from abilities by 100%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/StackosaurusRex_small.png",
+  "tags": [
+   "champion_specific",
+   "scaling"
+  ]
+ },
+ {
+  "id": 1404,
+  "key": "ARAM_Stats",
+  "name": "Stats!",
+  "name_zh": "能力值！",
+  "tier": "Silver",
+  "description": "Gain 2 Stat Bonus.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Stats_small.png",
+  "tags": [
+   "stats",
+   "universal"
+  ]
+ },
+ {
+  "id": 2076,
+  "key": "TitansPulse",
+  "name": "Stay Resolute",
+  "name_zh": "果斷",
+  "tier": "Silver",
+  "description": "Upgrades one of your champion's abilities, empowering the ability to grant you 1–3 for 3（依等級） bonus armor or bonus magic resistance permanently when it damages an enemy champion, stacking infinitely (5 second cooldown per target per cast instance).\nThe resistance type granted is based on the target's 20px|link= adaptive type: bonus armor for physical and bonus magic resistance for magic.\nIf this is not your first augment, gain 20 bonus armor and bonus magic resistance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Silver.png",
+  "tags": [
+   "tank",
+   "scaling",
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 2108,
+  "key": "SupportMain",
+  "name": "Support Main",
+  "name_zh": "專精輔助",
+  "tier": "Silver",
+  "description": null,
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/QuestSupportMain_small.png",
+  "tags": [
+   "enchanter",
+   "unknown"
+  ]
+ },
+ {
+  "id": 1315,
+  "key": "SwiftAndSafe",
+  "name": "Swift and Safe",
+  "name_zh": "又快又穩",
+  "tier": "Silver",
+  "description": "After dashing or blinking, gain a shield that lasts for 2 seconds and absorbs 65–290（依等級） (+ 65% AD) (+ 26% AP) damage (5 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SwiftandSafe_small.png",
+  "tags": [
+   "needs_dash",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1080,
+  "key": "ARAM_TankItOrLeaveIt",
+  "name": "Tank It Or Leave It",
+  "name_zh": "毫髮無傷",
+  "tier": "Silver",
+  "description": "Gain Critical Defend Chance equal to 100% critical strike chance, up to 50%. Additionally, gain 25% critical strike chance.\nCritical Defend Chance: Grants you a chance to reduce an instance of damage taken by 20% (5 second cooldown per enemy spell cast instance).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TankItOrLeaveIt_small.png",
+  "tags": [
+   "crit",
+   "tank"
+  ]
+ },
+ {
+  "id": 1237,
+  "key": "ARAM_TransmuteGold",
+  "name": "Transmute: Gold",
+  "name_zh": "質變：金級",
+  "tier": "Silver",
+  "description": "Gain one random Gold-tier augment.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TransmuteGold_small.png",
+  "tags": [
+   "random"
+  ]
+ },
+ {
+  "id": 2136,
+  "key": "TrustyWeapon",
+  "name": "Trusty Weapon",
+  "name_zh": "可靠武器",
+  "tier": "Silver",
+  "description": "Upgrades one of your champion's abilities, empowering the ability to generate a Friendship stack for 6 seconds when it hits an enemy champion. For each Friendship stack you have, the ability deals 5% increased damage. This effect can stack up to a number of times.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Silver.png",
+  "tags": [
+   "ability_upgrade",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 1415,
+  "key": "Twinfire",
+  "name": "Twin Fire",
+  "name_zh": "雙響炮",
+  "tier": "Silver",
+  "description": "Damaging abilities against enemy champions launch 1 (+ 1 per 33.33% critical strike chance) missiles at the target that each deal 10–30（依等級） (+ 7% bonus AD) (+ 7% AP) magic damage (5 second cooldown). Additionally, gain 25% critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/TwinFire_small.png",
+  "tags": [
+   "crit",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 1087,
+  "key": "ARAM_Typhoon",
+  "name": "Typhoon",
+  "name_zh": "颱風",
+  "tier": "Silver",
+  "description": "Basic attacks launch a missile at a nearby enemy, prioritizing champions, that deals 30% AD physical damage and applies on-hit effects.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Typhoon_small.png",
+  "tags": [
+   "on_hit",
+   "ad"
+  ]
+ },
+ {
+  "id": 1112,
+  "key": "ARAM_UltimateUnstoppable",
+  "name": "Ultimate Unstoppable",
+  "name_zh": "無敵大絕",
+  "tier": "Silver",
+  "description": "Casting your ultimate ability grants you crowd control immunity for 3 seconds (8 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/UltimateUnstoppable_small.png",
+  "tags": [
+   "needs_ult",
+   "tank"
+  ]
+ },
+ {
+  "id": 1320,
+  "key": "ARAM_Upgrade_Collector",
+  "name": "Upgrade Collector",
+  "name_zh": "升級收藏家",
+  "tier": "Silver",
+  "description": "Upgrades The Collector, empowering Death to have its execution threshold increased by 0.5% each time you kill an enemy champion, capped at a threshold of 12.5% of the target's maximum health, and Taxes to generate a further 25 gold (total 50 gold) from kills. Additionally, gain 250 gold.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeCollector_small.png",
+  "tags": [
+   "item_upgrade",
+   "ad",
+   "gold",
+   "execute"
+  ]
+ },
+ {
+  "id": 2157,
+  "key": "Upgrade_DeathDance",
+  "name": "Upgrade Death's Dance",
+  "name_zh": "升級死亡之舞",
+  "tier": "Silver",
+  "description": "Upgrades Death's Dance, empowering Ignore Pain with an increased damage reduction of 40% and Defy with an increased heal AD ratio of 125% bonus AD. Defy's healing is also granted instantly upon the passive effect being triggered rather than over 2 seconds. Additionally, gain 250 gold.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeDeathDance_small.png",
+  "tags": [
+   "item_upgrade",
+   "ad",
+   "tank"
+  ]
+ },
+ {
+  "id": 1319,
+  "key": "ARAM_Upgrade_Immolate",
+  "name": "Upgrade Immolate",
+  "name_zh": "升級獻祭",
+  "tier": "Silver",
+  "description": "Upgrades Bami's Cinder, Hollow Radiance, Sunfire Aegis, and Void Immolation, empowering Immolate to additionally grant you 12 gold per tick for each enemy champion afflicted by its effect. Additionally, gain 250 gold.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeImmolate_small.png",
+  "notes": "* Clones do not count as valid targets for the effect.",
+  "tags": [
+   "item_upgrade",
+   "tank",
+   "gold"
+  ]
+ },
+ {
+  "id": 1318,
+  "key": "ARAM_Upgrade_ZH",
+  "name": "Upgrade Zhonya's",
+  "name_zh": "升級中婭沙漏",
+  "tier": "Silver",
+  "description": "Upgrades Seeker's Armguard, Wooglet's Witchcap, and Zhonya's Hourglass, empowering Stasis to cleanse you of all crowd control and allow you to move during its active effect, during which time you also gain 50% bonus movement speed. Additionally, the cooldown of Zhonya's Hourglass Stasis is reduced to 45 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeZH_small.png",
+  "notes": "* The active cannot be used while affected by cast-inhibiting crowd control despite cleansing the user.",
+  "tags": [
+   "item_upgrade",
+   "ap"
+  ]
+ },
+ {
+  "id": 1034,
+  "key": "VeilOfWarding",
+  "name": "Veil of Warding",
+  "name_zh": "守護面紗",
+  "tier": "Silver",
+  "description": "Grants a spell shield that blocks the next hostile ability (30 second cooldown, timer does not restart from champion damage taken).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Poltergeist_small.png",
+  "tags": [
+   "tank",
+   "universal"
+  ]
+ },
+ {
+  "id": 1097,
+  "key": "ARAM_WitchfulThinking",
+  "name": "Witchful Thinking",
+  "name_zh": "女巫思維",
+  "tier": "Silver",
+  "description": "Grants 20–80（依等級） ability power.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/WitchfulThinking_small.png",
+  "tags": [
+   "ap"
+  ]
+ },
+ {
+  "id": 2009,
+  "key": "ARAM_Zealot",
+  "name": "Zealot",
+  "name_zh": "狂戰士",
+  "tier": "Silver",
+  "description": "Gain 35% (+ 5% per 100 AP) bonus attack speed and 25% (+ 5% per 100 AP) critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Zealot_small.png",
+  "tags": [
+   "attack_speed",
+   "crit"
+  ]
+ },
+ {
+  "id": 1206,
+  "key": "ARAM_escAPADe",
+  "name": "escAPADe",
+  "name_zh": "轉換惡作劇",
+  "tier": "Silver",
+  "description": "Convert all of your ability power into bonus attack damage at a rate of 1 bonus attack damage per 1.66 ability power. Additionally, increase your total attack damage by 15%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Escapade_small.png",
+  "notes": "* Does not convert the Ability Power obtained from Riftmaker's Void Infusion, nor from Archangel's Staff or Seraph's Embrace's Awe.",
+  "tags": [
+   "ad"
+  ]
+ },
+ {
+  "id": 1141,
+  "key": "ARAM_AllForYou",
+  "name": "All For You",
+  "name_zh": "全部都給你",
+  "tier": "Gold",
+  "description": "Your heals and shields on allied champions are increased in effectiveness by 30%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/AllForYou_small.png",
+  "tags": [
+   "enchanter"
+  ]
+ },
+ {
+  "id": 1002,
+  "key": "ARAM_ApexInventor",
+  "name": "Apex Inventor",
+  "name_zh": "頂尖發明家",
+  "tier": "Gold",
+  "description": "Grants 100 item haste, which is equivalent to 50% cooldown reduction for items.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ApexInventor_small.png",
+  "notes": "{| class=\"article-table article-table-selected\" style=\"width: 750px;\n! rowspan=\"1\" colspan=\"11\" style=\"width:150px; text-align:center;\" | Item Cooldowns\n|-100\n! style=\"text-align:center;\" |Items\n! style=\"text-align:center;\" |Base Cooldown\n! style=\"text-align:center;\" |Reduced Cooldown with 35px Apex Inventor\n|-\n! style=\"text-align:center;\" | Diadem of Songs\n| style=\"text-align:center;\" |1 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | SheenIceborn GauntletLich BaneTrinity ForceDusk and Dawn\n| style=\"text-align:center;\" |1.5 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Malignance\n| style=\"text-align:center;\" |3\n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Unending Despair\n| style=\"text-align:center;\" |4\n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Eclipse\n| style=\"text-align:center;\" |6\n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Tear of the GoddessArchangel's StaffFimbulwinterManamuneWinter's ApproachWhispering Circlet\n| style=\"text-align:center;\" |8\n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | TiamatProfane HydraRavenous HydraTitanic HydraSundered Sky\n| style=\"text-align:center;\" |10 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Luden's Echo\n| style=\"text-align:center;\" |12\n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Blade of the Ruined KingStridebreakerKaenic Rookern\n| style=\"text-align:center;\" |15 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Banshee's VeilExperimental HexplateHeartsteelHorizon FocusStormsurgeYun Tal Wildarrows\n| style=\"text-align:center;\" |30 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Hextech AlternatorScout's SlingshotEdge of NightHextech Rocketbelt\n| style=\"text-align:center;\" |40 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Youmuu's GhostbladeZeke's ConvergenceFiendhunter BoltsLifelineSpectral Cutlass\n| style=\"text-align:center;\" |45 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Verdant BarrierCryptbloomKnight's VowHextech GunbladeActualizerShurelya's BattlesongImmortal ShieldbowMaw of MalmortiusSterak's GageProtoplasm HarnessRanduin's Omen\n| style=\"text-align:center;\" |60 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" |HexdrinkerLocket of the Iron SolariSeraph's Embrace\n| style=\"text-align:center;\" |75 \n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" |Quicksilver SashMercurial ScimitarRedemption\nUmbral Glaive\n| style=\"text-align:center;\" |90\n| style=\"text-align:center;\" |\n|-\n! style=\"text-align:center;\" | Mikael's BlessingZhonya's Hourglass\n| style=\"text-align:center;\" |120\n| style=\"text-align:center;\" |",
+  "tags": [
+   "item_effects",
+   "haste"
+  ]
+ },
+ {
+  "id": 2111,
+  "key": "Bonk",
+  "name": "BONK!",
+  "name_zh": "當頭棒喝！",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities that has an empowered basic attack effect, further enhancing the attack to deal 30% increased damage to the target and 30% of its damage to nearby enemies.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Bonk_large.png",
+  "tags": [
+   "on_hit",
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 1180,
+  "key": "ARAM_BigBrain",
+  "name": "Big Brain",
+  "name_zh": "超強大腦",
+  "tier": "Gold",
+  "description": "Gain a shield that absorbs damage equal to 300% AP and lasts until destroyed. Shield is replenished upon respawn and every 70 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/BigBrain_small.png",
+  "tags": [
+   "ap",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1103,
+  "key": "ARAM_BreadAndButter",
+  "name": "Bread And Butter",
+  "name_zh": "土司和奶油",
+  "tier": "Gold",
+  "description": "Your champion's first basic ability (Q) gains 100 ability haste.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "haste"
+  ]
+ },
+ {
+  "id": 1150,
+  "key": "ARAM_BreadAndJam",
+  "name": "Bread And Jam",
+  "name_zh": "土司和果醬",
+  "tier": "Gold",
+  "description": "Your champion's second basic ability (W) gains 100 ability haste.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "haste"
+  ]
+ },
+ {
+  "id": 1151,
+  "key": "ARAM_BreadAndCheese",
+  "name": "Bread and Cheese",
+  "name_zh": "土司和起司",
+  "tier": "Gold",
+  "description": "Your champion's third basic ability (E) gains 100 ability haste.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "haste"
+  ]
+ },
+ {
+  "id": 1013,
+  "key": "ARAM_CelestialBody",
+  "name": "Celestial Body",
+  "name_zh": "天界之身",
+  "tier": "Gold",
+  "description": "Gain 1500 bonus health, but reduce your damage output by 10%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/CelestialBody_small.png",
+  "tags": [
+   "tank"
+  ]
+ },
+ {
+  "id": 2078,
+  "key": "ChainReaction",
+  "name": "Chain Reaction",
+  "name_zh": "連鎖反應",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities that has a knock back effect, empowering the ability to trigger a chain reaction effect when displaced champions hit other champions or terrain within 200 units. If a knocked back champion collides with another enemy champion during their displacement, the champions they collided with are dealt 100–400（依等級） magic damage and knocked up for 0.5 seconds. If they collide with terrain during their displacement, they will rebound to take 150–800（依等級） magic damage and become knocked up for 0.75 seconds and stunned for 0.5 seconds. The knock up duration is increased to up to 1.1 seconds based on how long the ability's cooldown is.\nIf the upgraded ability is an ultimate, this effect deals 250% damage, increasing the champion collision damage to 250–1000（依等級） and the terrain collision damage to 375–2000（依等級）.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "ability_upgrade",
+   "needs_cc"
+  ]
+ },
+ {
+  "id": 2128,
+  "key": "BloodMoneyBurn",
+  "name": "Combusting Interest",
+  "name_zh": "燃燒利息",
+  "tier": "Gold",
+  "description": "Gain 1–3（依等級） (+ 0.75% of damage dealt) gold gold for each tick of damage dealt to enemy champions with damage over time effects.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/BloodMoney2_small.png",
+  "tags": [
+   "gold",
+   "dot"
+  ]
+ },
+ {
+  "id": 1118,
+  "key": "ARAM_CriticalHealing",
+  "name": "Critical Healing",
+  "name_zh": "暴擊治療",
+  "tier": "Gold",
+  "description": "Your heals and shields now have a chance equal to your critical strike chance to increase in effectiveness by 40% (5 second cooldown per cast instance). Additionally, gain 25% critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/CriticalHealing_small.png",
+  "tags": [
+   "crit",
+   "enchanter",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1356,
+  "key": "CriticalMissile",
+  "name": "Critical Missile",
+  "name_zh": "暴擊沖天炮",
+  "tier": "Gold",
+  "description": "Critical strikes against enemy champions launch 1 (+ 1 per 50% critical strike chance) missiles at the target that each deal 15–65（依等級） magic damage. Additionally, gain 25% critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/CriticalMissile_small.png",
+  "notes": "* Maximum total missile count is 3 at 100% critical strike chance.\n ** Critical strike chance in excess of 100% does not count.\n * Critical strikes from 24px|link= Jeweled Gauntlet and 24px|link= Vulnerability will launch missiles.",
+  "tags": [
+   "crit"
+  ]
+ },
+ {
+  "id": 1328,
+  "key": "CriticalRhythm",
+  "name": "Critical Rhythm",
+  "name_zh": "暴擊節奏",
+  "tier": "Gold",
+  "description": "Your critical strikes grant you 6% bonus attack speed for 6 seconds, stacking up to 10 times for a total of 60%. Additionally, gain 25% critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/CriticalRhythm_small.png",
+  "tags": [
+   "crit",
+   "attack_speed"
+  ]
+ },
+ {
+  "id": 1020,
+  "key": "ARAM_DawnbringersResolve",
+  "name": "Dawnbringer's Resolve",
+  "name_zh": "黎明使者之決意",
+  "tier": "Gold",
+  "description": "Upon dropping below 50% maximum health, you are healed for 30% of your maximum health over 3 seconds (45 second cooldown, reset upon death).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DawnbringersResolve_small.png",
+  "tags": [
+   "heal_shield",
+   "tank"
+  ]
+ },
+ {
+  "id": 1301,
+  "key": "ARAM_DivineIntervention",
+  "name": "Divine Intervention",
+  "name_zh": "聖光顯靈",
+  "tier": "Gold",
+  "description": "Automatically cast Cosmic Radiance, calling down a protective star upon you that descends over 2.5 seconds. Afterwards, you and all allied champions within cr 400 units become invulnerable for 2.5 seconds (35 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SlowActingPainkillers_small.png",
+  "tags": [
+   "enchanter",
+   "universal"
+  ]
+ },
+ {
+  "id": 1384,
+  "key": "Donation",
+  "name": "Donation",
+  "name_zh": "斗內",
+  "tier": "Gold",
+  "description": "Gain 1750 gold upon acquiring this augment.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Donation_small.png",
+  "tags": [
+   "gold",
+   "universal"
+  ]
+ },
+ {
+  "id": 2091,
+  "key": "EndlessDecimation",
+  "name": "Endless Decimation",
+  "name_zh": "無盡屠滅",
+  "tier": "Gold",
+  "description": "While in combat, automatically cast an improved version of Q, winding up over 1.25 seconds to slash in a cr 460 radius around you. The slash deals 100–400（依等級） (+ 60% AD) (+ 40% AP) physical damage to enemies within the area (8 second cooldown). Enemies within the cr 240 inner radius of the slash take 50% damage. Additionally, for each enemy champion hit along the outer edge, you heal for 18% of your missing health and the cooldown of this effect is reduced by 10%, down to a minimum of 3 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/EndlessDecimate_small.png",
+  "tags": [
+   "auto_cast",
+   "universal"
+  ]
+ },
+ {
+  "id": 1029,
+  "key": "ARAM_EtherealWeapon",
+  "name": "Ethereal Weapon",
+  "name_zh": "幻影武器",
+  "tier": "Gold",
+  "description": "Your abilities apply on-hit effects (1 second cooldown per target).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/EtherealWeapon_small.png",
+  "tags": [
+   "on_hit",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 1036,
+  "key": "ARAM_Firebrand",
+  "name": "Firebrand",
+  "name_zh": "煽風點火",
+  "tier": "Gold",
+  "description": "Basic attacks apply a Burn for 5 seconds that deals bonus magic damage equal to 0.4% of the target's maximum health per second. This Burn stacks infinitely and refreshes with each application.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Firebrand_small.png",
+  "tags": [
+   "on_hit",
+   "percent_hp",
+   "dot"
+  ]
+ },
+ {
+  "id": 1116,
+  "key": "ARAM_Flashy",
+  "name": "Flashy",
+  "name_zh": "閃光俠",
+  "tier": "Gold",
+  "description": "Your Flash now has 3 charges with a 2-second cooldown between casts (120 seconds recharge time for all 3 charges).\nIf Flash is not equipped, you will be prompted to replace one of your summoner spells with Flash.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Flashy_small.png",
+  "tags": [
+   "summoner",
+   "flash",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1038,
+  "key": "ARAM_FromBeginningToEnd",
+  "name": "From Beginning To End",
+  "name_zh": "自始至終",
+  "tier": "Gold",
+  "description": "Gain the Dark Harvest and First Strike keystone runes.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/FromBeginningToEnd_small.png",
+  "notes": "* Dark Harvest\n ** Base damage changed to 50–100（依等級）.\n ** Damage per soul changed to 20.\n ** Bonus AD ratio changed to 35% bonus AD.\n ** AP ratio changed to 25% AP.\n ** Gain 8 bonus souls for selecting this augment as not your first augment.\n * First Strike\n ** Base gold increased to 20 gold from 15 gold (ARAM override value).\n ** Bonus damage increased to 10% from 7%.",
+  "tags": [
+   "runes",
+   "universal"
+  ]
+ },
+ {
+  "id": 2103,
+  "key": "ARAM_BangBang",
+  "name": "From Downtown",
+  "name_zh": "超遠射擊",
+  "tier": "Gold",
+  "description": "Quest: Hit enemy champions with abilities while located at least er 600 units away from them (at the time of the hit) 15 times (counts up to 1 hit per champion per cast instance).\nReward: Upon completing your Quest, hitting enemy champions with abilities while located at least er 600 units away from them at the time of the hit fires a meteor to their current location, which upon landing deals 75–200（依等級） (+ 50% bonus AD) (+ 20% AP) magic damage to enemies within the area (8 second cooldown per target per cast instance). The meteor's damage and radius are increased based on your distance to the target at the time of the ability hit, increasing its damage by 0–230 for 11（依等級） and setting its radius to 150;225;337.5;506.3;759.4;1139.1;1708.6 units.\nMaximum meteor damage is 172.5–460（依等級） (+ 115% bonus AD) (+ 46% AP).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/QuestBangBang_small.png",
+  "tags": [
+   "quest",
+   "poke",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 1322,
+  "key": "ARAM_GetExcited",
+  "name": "Get Excited!",
+  "name_zh": "狂躁！",
+  "tier": "Gold",
+  "description": "Scoring a champion takedown grants you 100% bonus movement speed and 15% total attack speed for 4 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GetExcited_small.png",
+  "tags": [
+   "takedown",
+   "mobility",
+   "attack_speed"
+  ]
+ },
+ {
+  "id": 1401,
+  "key": "GrowthSpurt",
+  "name": "Growth Spurt",
+  "name_zh": "急遽成長",
+  "tier": "Gold",
+  "description": "Replace a summoner spell with Growth Spurt.\n20px|link= Growth Spurt: geteffect",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GrowthSpurt_small.png",
+  "tags": [
+   "summoner",
+   "unknown"
+  ]
+ },
+ {
+  "id": 2042,
+  "key": "BrushPower",
+  "name": "Hide on Bush",
+  "name_zh": "躲草叢",
+  "tier": "Gold",
+  "description": "While in brush, you deal 20% increased damage. This effect lingers for 2 seconds after leaving brush.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/BrushPower_small.png",
+  "tags": [
+   "universal"
+  ]
+ },
+ {
+  "id": 1149,
+  "key": "ARAM_Impassable",
+  "name": "Impassable",
+  "name_zh": "不可通行",
+  "tier": "Gold",
+  "description": "Gain the Aftershock and Glacial Augment keystone runes.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Impassable_small.png",
+  "notes": "* Aftershock\n ** Cooldown reduced to 15 seconds from 20.\n * Glacial Augment\n ** Cooldown reduced to 15 seconds from 25.",
+  "tags": [
+   "runes",
+   "tank",
+   "needs_cc"
+  ]
+ },
+ {
+  "id": 1047,
+  "key": "ARAM_ItsCritical",
+  "name": "It's Critical",
+  "name_zh": "痛恨一擊",
+  "tier": "Gold",
+  "description": "Grants 50% critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ItsCritical_small.png",
+  "tags": [
+   "crit"
+  ]
+ },
+ {
+  "id": 1211,
+  "key": "ARAM_ItsKillingTime",
+  "name": "It's Killing Time",
+  "name_zh": "殺戮時間",
+  "tier": "Gold",
+  "description": "Upon casting your ultimate ability, you apply Death Mark to all enemy champions (8 second cooldown). The mark stores 40% of all post-mitigation damage you deal to the affected target, detonating after 5 seconds to deal true damage equal to the damage stored against them.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ItsKillingTime_small.png",
+  "tags": [
+   "needs_ult",
+   "true_damage"
+  ]
+ },
+ {
+  "id": 2096,
+  "key": "LittleExtraHelp",
+  "name": "Lil' Extra Help",
+  "name_zh": "小小助力",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities that has an effect which empowers your basic attacks for a duration, further enhancing the attacks by granting you 150 bonus attack range and 75% bonus attack speed while the effect is active.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "ability_upgrade",
+   "attack_speed",
+   "on_hit",
+   "attack_range"
+  ]
+ },
+ {
+  "id": 1133,
+  "key": "ARAM_MagicMissile",
+  "name": "Magic Missile",
+  "name_zh": "魔法導彈",
+  "tier": "Gold",
+  "description": "Dealing damage to an enemy champion with an ability fires 3 missiles at them that each deal true damage equal to 0.3% of the target's maximum health, increased to up to 1% based on distance travelled (maximum damage reached at 1000 units). This effect can only trigger once every 6 seconds from the same cast.",
+  "icon": "/lol-game-data/assets/ASSETS/Maps/Particles/Kiwi/MagicMissile_small.png",
+  "tags": [
+   "ability_spam",
+   "true_damage",
+   "percent_hp",
+   "poke"
+  ]
+ },
+ {
+  "id": 1129,
+  "key": "ARAM_Marksmage",
+  "name": "Marksmage",
+  "name_zh": "射手法師",
+  "tier": "Gold",
+  "description": "Basic attacks deal bonus physical damage equal to 75% AP.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Marksmage_small.png",
+  "tags": [
+   "ap",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 2133,
+  "key": "MercysStrike",
+  "name": "Mercy's Strike",
+  "name_zh": "慈悲之擊",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities, empowering the ability's cast to enhance your next basic attack. The enhanced attack has 300 bonus range, gains 75% bonus attack speed, and deals bonus magic damage equal to 3% (+ 2% per 10% heal and shield power) of the target's maximum health. If the target is a turret, the damage is modified to 2.5% of the target's maximum health bonus magic damage.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "ability_upgrade",
+   "on_hit",
+   "percent_hp"
+  ]
+ },
+ {
+  "id": 1104,
+  "key": "ARAM_Minionmancer",
+  "name": "Minionmancer",
+  "name_zh": "士兵術師",
+  "tier": "Gold",
+  "description": "Your pets deal 40% increased damage as well as gain 40% bonus health and size.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Minionmancer_small.png",
+  "tags": [
+   "champion_specific"
+  ]
+ },
+ {
+  "id": 2043,
+  "key": "NatureIsHealing",
+  "name": "Nature is Healing",
+  "name_zh": "自然治療",
+  "tier": "Gold",
+  "description": "Upon entering a patch of brush, you are healed for 40–300（依等級） (+ 15% of your missing health) over 1.5 seconds (20 second cooldown per brush patch).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/NatureIsHealing_small.png",
+  "tags": [
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1326,
+  "key": "Nightstalking",
+  "name": "Nightstalking",
+  "name_zh": "暗夜潛行",
+  "tier": "Gold",
+  "description": "Scoring a takedown against an enemy champion within 3 seconds of damaging them renders you invisible for 1.5 seconds, during which you also gain 40% bonus movement speed. Attacking or casting abilites ends the stealth immediately.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Nightstalking_small.png",
+  "tags": [
+   "takedown",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1061,
+  "key": "ARAM_OkBoomerang",
+  "name": "Ok Boomerang",
+  "name_zh": "棒棒回力鏢",
+  "tier": "Gold",
+  "description": "Automatically cast an improved version of Boomerang Blade at the closest nearby enemy champion within 1250 units, dealing 40–200（依等級） (+ 30% bonus AD) (+ 20% AP) adaptive damage to enemies hit (10 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/OKBoomerang_small.png",
+  "tags": [
+   "auto_cast",
+   "universal"
+  ]
+ },
+ {
+  "id": 2082,
+  "key": "Equilibrium",
+  "name": "Our Healing",
+  "name_zh": "共享治療",
+  "tier": "Gold",
+  "description": "Whenever a nearby unit is healed (excluding yourself), you heal yourself equal to 15% of the amount they healed, doubled to 30% from the heals of enemies.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Equillibrium_small.png",
+  "tags": [
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1063,
+  "key": "ARAM_OutlawsGrit",
+  "name": "Outlaw's Grit",
+  "name_zh": "俠盜恆毅",
+  "tier": "Gold",
+  "description": "Dashing or blinking grants 12 bonus armor and bonus magic resistance for 15 seconds, stacking up to 5 times for a total of 60 bonus resistances, and refreshing on subsequent triggers.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/OutlawsGrit_small.png",
+  "tags": [
+   "needs_dash",
+   "tank"
+  ]
+ },
+ {
+  "id": 2119,
+  "key": "Overextender",
+  "name": "Overextender",
+  "name_zh": "過度延伸",
+  "tier": "Gold",
+  "description": "Your launch with the Cannon Launcher is now empowered, increasing the launch range by 12,000 units and the impact damage by 50%, as well as the travel speed by a significant amount. Additionally, your Recall is now functional and is upgraded to Empowered Recall.\nThis augment is only available on the 20px|link= Butcher's Bridge map.\nTotal launch range is 18,500 units, reduced to 16,500 after your team's Outer turret is destroyed. Increased impact damage is 180–690（依等級） magic damage.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Overextender_small.png",
+  "tags": [
+   "map_specific"
+  ]
+ },
+ {
+  "id": 1311,
+  "key": "ARAM_Overflow",
+  "name": "Overflow",
+  "name_zh": "溢流",
+  "tier": "Gold",
+  "description": "Your abilities' mana costs are doubled, but you also gain 10% (+ 0.5% per 100 maximum mana) increased damage as well as self and outgoing healing and shielding.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Overflow_small.png",
+  "tags": [
+   "mana",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 2137,
+  "key": "PatOnTheBack",
+  "name": "Pat On The Back",
+  "name_zh": "拍拍鼓勵",
+  "tier": "Gold",
+  "description": "Whenever you are within 200 units of an allied champion, they pat you on the back, granting you a 50–150（依等級） (+ 25% bonus movement speed) shield and 30% bonus movement speed for 3 seconds (9 second cooldown). Subsequent passes only refresh the duration of the effects.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/PatOnTheBack_small.png",
+  "tags": [
+   "heal_shield",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1064,
+  "key": "ARAM_Perseverance",
+  "name": "Perseverance",
+  "name_zh": "剛毅",
+  "tier": "Gold",
+  "description": "Grants 1000% base health regeneration, increased to 2000% while below 25% maximum health.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Perseverance_small.png",
+  "notes": "* This augment prevents the user from being offered the 24px|link= Vampirism augment.",
+  "wiki_disabled": true,
+  "tags": [
+   "heal_shield",
+   "tank"
+  ]
+ },
+ {
+  "id": 1390,
+  "key": "ARAM_PhenomenalEvil",
+  "name": "Phenomenal Evil",
+  "name_zh": "極度邪惡",
+  "tier": "Gold",
+  "description": "Gain Phenomenal Evil Power.\nPhenomenal Evil Power: Generate a permanent stack of Phenomenal Evil each time you damage an enemy champion with ability damage. This effect cannot trigger more than once every second globally and once every 3 seconds from the same cast instance. For each stack, gain 1 ability power.\nIf this is not your first augment, start with 40 Phenomenal Evil stacks, granting you 40 ability power.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/ARAM_PhenomenalEvil_small.png",
+  "notes": "* The 40 bonus stacks for selecting this augment as not your first augment are given once the first stack is earned.",
+  "tags": [
+   "ap",
+   "scaling",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 1358,
+  "key": "PinballSnowball",
+  "name": "Pinball",
+  "name_zh": "彈珠台",
+  "tier": "Gold",
+  "description": "Your Mark is empowered to instead throw a pinball, which deals 100–500（依等級） bonus true damage and ricochets off of terrain that it collides with. Each time the pinball ricochets, its remaining travel distance is reset, it increases in radius by 25%, deals 20% increased damage, and reduces Mark remaining cooldown by 30%. The pinball can ricochet up to 4 times, for a maximum radius increase of 100% and a damage increase of 80%. Additionally, your Mark cooldown is reduced equivalent to 50 ability haste.\nIf Mark is not equipped, you will be prompted to replace one of your summoner spells with Mark.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/PinballSnowball_small.png",
+  "tags": [
+   "summoner_mark",
+   "true_damage"
+  ]
+ },
+ {
+  "id": 2139,
+  "key": "PinCushion",
+  "name": "Porcupine",
+  "name_zh": "豪豬",
+  "tier": "Gold",
+  "description": "You build up a burst of needles from within you when taking damage from enemy champions, storing up to 400–3900（依等級） pre-mitigation damage taken. After reaching the maximum damage stored, you consume the stored damage to burst the needles outward in a 400 radius, dealing 75–200（依等級） (+ 125% bonus armor) (+ 125% bonus magic resistance) physical damage to enemies hit and slowing them by 30% for 2 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/PinCushion_small.png",
+  "tags": [
+   "tank"
+  ]
+ },
+ {
+  "id": 2102,
+  "key": "PressureCooker",
+  "name": "Pressure Cooker",
+  "name_zh": "壓力鍋",
+  "tier": "Gold",
+  "description": "Surrounds you in flames, causing you to apply a Burn every second to enemy champions within 300 units for 3 seconds that deals magic damage equal to 0.5% of your maximum health per second. This Burn stacks infinitely and refreshes with each application.\nAdditionally, you are assigned with quests that require you to deal a certain amount of damage with the Burn effect against enemy champions. There are three quest tiers, and each completed tier grants you a reward that improves Pressure Cooker's effect.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/QuestPressureCooker_small.png",
+  "tags": [
+   "tank",
+   "dot",
+   "quest"
+  ]
+ },
+ {
+  "id": 2100,
+  "key": "ARAM_SpecializedRecursion",
+  "name": "Pursuit of Haste",
+  "name_zh": "疾速追擊",
+  "tier": "Gold",
+  "description": "Assigns quests that require you to hit enemy champions with a specific ability a number of times (counts up to 1 hit per champion per cast instance). There are two quest tiers, and each completed tier rewards you with ability haste on the ability.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "quest",
+   "haste",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 2116,
+  "key": "SpecializedEmpowerment",
+  "name": "Pursuit of Power",
+  "name_zh": "追求力量",
+  "tier": "Gold",
+  "description": "Quest: Hit an enemy champion with a specific ability 10 times (counts up to 1 hit per champion per cast instance).\nReward: Upon completing your Quest, increase the damage of the ability by 30%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Marksmage_small.png",
+  "tags": [
+   "quest",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 2064,
+  "key": "ARAM_Quickstep",
+  "name": "Quickstep",
+  "name_zh": "快步移動",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities, empowering the ability's cast to cause you to dash up to 350 units towards your cursor.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "ability_upgrade",
+   "mobility"
+  ]
+ },
+ {
+  "id": 2077,
+  "key": "DarkWind",
+  "name": "Ravenous Bind",
+  "name_zh": "貪婪束縛",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities that has a immobilizing or grounding effect, empowering the ability to deal 15–90（依等級） (+ 10% AP) (+ 0.5% of your maximum health) magic damage to affected targets and heal you for 50–200（依等級） (+ 5% AP) (+ 10% bonus health). The heal is increased by up to 50% based on how long the ability's cooldown is.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeHubris_small.png",
+  "tags": [
+   "ability_upgrade",
+   "needs_cc",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1068,
+  "key": "ARAM_Recursion",
+  "name": "Recursion",
+  "name_zh": "循環利用",
+  "tier": "Gold",
+  "description": "Grants 60 ability haste.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Recursion_small.png",
+  "tags": [
+   "haste",
+   "universal"
+  ]
+ },
+ {
+  "id": 1067,
+  "key": "ARAM_RabbleRousing",
+  "name": "Rejuvenation",
+  "name_zh": "回春",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities, empowering the ability's cast to heal you for 30–100（依等級） (+ 25% bonus AD) (+ 15% AP) (+ 5% bonus health). This is increased by up to 50% based on how long the ability's cooldown is, for a maximum heal of 45–150（依等級） (+ 37.5% bonus AD) (+ 22.5% AP) (+ 7.5% bonus health).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/RabbleRousing_small.png",
+  "tags": [
+   "ability_upgrade",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 2126,
+  "key": "KeepGoing",
+  "name": "Reload",
+  "name_zh": "重新載入",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities that has a duration-based effect, causing basic attacks on-hit during the ability to reduce its remaining cooldown by 0.15–0.35（依等級） seconds.\nThis augment exists in the internal augment data but appears to be disabled.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/LightningStrikes_small.png",
+  "tags": [
+   "ability_upgrade",
+   "on_hit",
+   "haste"
+  ]
+ },
+ {
+  "id": 1071,
+  "key": "ARAM_ScopierWeapons",
+  "name": "Scopier Weapons",
+  "name_zh": "超狙武器",
+  "tier": "Gold",
+  "description": "Gain 200 bonus attack range.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ScopierWeapons_small.png",
+  "tags": [
+   "attack_range",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 1072,
+  "key": "ARAM_SearingDawn",
+  "name": "Searing Dawn",
+  "name_zh": "灼熱黎明",
+  "tier": "Gold",
+  "description": "Gain Sunlight.\nSunlight: Your damaging abilities mark enemies, causing them to take 40–200（依等級） bonus magic damage from your ally's next basic attack or ability hit against them (0.75-second cooldown per target).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SearingDawn_small.png",
+  "tags": [
+   "ability_spam",
+   "ap"
+  ]
+ },
+ {
+  "id": 2032,
+  "key": "FishBait",
+  "name": "Shark Bait",
+  "name_zh": "鯊魚誘餌",
+  "tier": "Gold",
+  "description": "Upon taking fatal damage, you become a Shark Bait, causing you to enter a zombie state for 3.5 seconds, during which your movement speed is set to a static 400, you gain ghosting, and enemies within 400 units of you are slowed by 40%. At the end of the duration, a massive shark emerges from beneath you that lets out a powerful chomp (400 radius), dealing 120–350（依等級） (+ 30% of target's missing health) magic damage to all enemies within the area and knocking them up for 1 second.\nWhile under the zombie state, you are able to move and become invulnerable, untargetable, and immune to crowd control, but you are also rendered unable to declare basic attacks, cast abilities, use summoner spells, and activate items.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/FishBait_small.png",
+  "tags": [
+   "death",
+   "needs_cc"
+  ]
+ },
+ {
+  "id": 2034,
+  "key": "SharkTempest",
+  "name": "Shark Tempest",
+  "name_zh": "鯊魚風暴",
+  "tier": "Gold",
+  "description": "Your Mark is empowered to circle sharks around it in a 300 radius, dealing 50–100（依等級） magic damage to enemies it passes through as it travels and slowing targets hit by 30% for 1 second. If the missile hits an enemy champion, the sharks circle around their location in a 425 radius instead for 3 seconds, dealing 25–75（依等級） (+ 20% bonus AD) (+ 12% AP) magic damage every second to enemies within the area and slowing them by 30% for 3 seconds.\nIf Mark is not equipped, you will be prompted to replace one of your summoner spells with Mark.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SharkTempest_small.png",
+  "notes": "* The damage dealt by this augment counts as area damage, thus it is able to trigger spell effects.",
+  "tags": [
+   "summoner_mark"
+  ]
+ },
+ {
+  "id": 1373,
+  "key": "ShrinkEngine",
+  "name": "Shrink Engine",
+  "name_zh": "縮小引擎",
+  "tier": "Gold",
+  "description": "Scoring a champion takedown generates a stack, stacking infinitely. For each stack, gain 8 ability haste and 1% bonus movement speed, and reduce your size by 4%. Lose 65% of stacks on death.\nSize reduction is capped at 80% (20 stacks).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/ShrinkEngine_small.png",
+  "tags": [
+   "takedown",
+   "haste",
+   "mobility",
+   "scaling"
+  ]
+ },
+ {
+  "id": 1074,
+  "key": "ARAM_ShrinkRay",
+  "name": "Shrink Ray",
+  "name_zh": "縮小光線",
+  "tier": "Gold",
+  "description": "Basic attacks on-hit reduce the target's damage dealt by 15% for 3 seconds, refreshing with each hit. Their size is also reduced significantly for the duration.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ShrinkRay_small.png",
+  "tags": [
+   "on_hit",
+   "tank"
+  ]
+ },
+ {
+  "id": 1113,
+  "key": "ARAM_SkilledSniper",
+  "name": "Skilled Sniper",
+  "name_zh": "老練狙擊手",
+  "tier": "Gold",
+  "description": "Hitting an enemy champion with a basic ability while located at least er 600 units away from them at the time of the hit reduces its current cooldown by 80% of its total cooldown, modified to 65% for damage over time abilities.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SkilledSniper_small.png",
+  "tags": [
+   "poke",
+   "haste"
+  ]
+ },
+ {
+  "id": 2109,
+  "key": "SnapBack",
+  "name": "Snap Back",
+  "name_zh": "躍回",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities, empowering the ability with a recast. Using the recast causes you to blink back to your original casting position of the ability and explode to deal 100–300（依等級） (+ 20% AD) (+ 20% AP) magic damage to nearby enemies.\nThis augment exists in the internal augment data but appears to be disabled.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "tags": [
+   "ability_upgrade",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1334,
+  "key": "SnowballUpgrade",
+  "name": "Snowball Upgrade",
+  "name_zh": "雪球升級",
+  "tier": "Gold",
+  "description": "Your Mark is empowered to hail a snowstorm at the location where the target was hit for 2 seconds, granting sight of the area and dealing 200 (+ 200% bonus AD) (+ 120% AP) magic damage to enemies within over the duration, as well as slowing them by 50% (+ 6% per 100 AP). Additionally, your Mark cooldown is reduced equivalent to 50 ability haste.\nIf Mark is not equipped, you will be prompted to replace one of your summoner spells with Mark.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SnowballUpgrade_small.png",
+  "wiki_disabled": true,
+  "tags": [
+   "summoner_mark"
+  ]
+ },
+ {
+  "id": 2080,
+  "key": "Snowbomb",
+  "name": "Snowblast",
+  "name_zh": "雪爆",
+  "tier": "Gold",
+  "description": "Empowers the Dash spell from Mark to deal 100% increased damage and upon arrival cause you to knock up the target for 0.5 seconds and knock back nearby enemies. Additionally, your Mark cooldown is reduced equivalent to 100 ability haste. \nIf Mark is not equipped, you will be prompted to replace one of your summoner spells with Mark.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Snowbomb_small.png",
+  "tags": [
+   "summoner_mark"
+  ]
+ },
+ {
+  "id": 1420,
+  "key": "Sonata",
+  "name": "Sonata",
+  "name_zh": "奏鳴曲",
+  "tier": "Gold",
+  "description": "Alternate between automatically casting a modified version of Aria of Perseverance and modified Song of Celerity, with the former being cast first (10 second cooldown).\nAria of Perseverance: Heal yourself for 60 (+ 60% AP) and send out a tone to the most wounded allied champion within 1000 units that heals them for the same amount. Additionally, generate an aura that grants you and tagged allied champions a 80 (+ 40% AP) shield for 1.5 seconds.\nSong of Celerity: Gain 30% bonus movement speed for 7 seconds. If you take damage during this time, the duration ends prematurely once or if 3 seconds have elapsed. Additionally, generate an aura that grants tagged allied champions 20% bonus movement speed for 3 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Sonata_small.png",
+  "tags": [
+   "enchanter",
+   "auto_cast",
+   "ap"
+  ]
+ },
+ {
+  "id": 1375,
+  "key": "SoulEater",
+  "name": "Soul Eater",
+  "name_zh": "食魂者",
+  "tier": "Gold",
+  "description": "Immobilizing or grounding an enemy champion grants you 20 bonus health, stacking infinitely (5 second cooldown per cast instance).\nIf this is not your first augment, gain 300 bonus health.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SoulEater_small.png",
+  "tags": [
+   "needs_cc",
+   "tank",
+   "scaling"
+  ]
+ },
+ {
+  "id": 1077,
+  "key": "ARAM_SoulSiphon",
+  "name": "Soul Siphon",
+  "name_zh": "靈魂虹吸",
+  "tier": "Gold",
+  "description": "Heal for 12% of the post-mitigation damage dealt by your critical strikes. Additionally, gain 25% critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SoulSiphon_small.png",
+  "notes": "* Any damage from Critical strikes will heal, including those from non-basic attack sources (Noxian Diplomacy, Volley, etc).",
+  "tags": [
+   "crit",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1345,
+  "key": "ARAM_SpiritualPurification",
+  "name": "Spiritual Purification",
+  "name_zh": "靈魂淨化",
+  "tier": "Gold",
+  "description": "Scoring a champion takedown causes the area around the slain champion to explode in a 500 unit radius, dealing adaptive damage to enemies within equal to 15% of their current health and leaving behind a zone for 1.5 seconds that slows enemies within by 60%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SpiritualPurification_small.png",
+  "tags": [
+   "takedown",
+   "percent_hp"
+  ]
+ },
+ {
+  "id": 1403,
+  "key": "ARAM_StatsOnStats",
+  "name": "Stats on Stats!",
+  "name_zh": "能力值堆起來！",
+  "tier": "Gold",
+  "description": "Gain 3 Stat Bonus, with a higher chance of obtaining Gold- and Prismatic-tier anvils.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/StatsOnStats_small.png",
+  "tags": [
+   "stats",
+   "universal"
+  ]
+ },
+ {
+  "id": 1152,
+  "key": "ARAM_Quest_SteelYourHeart",
+  "name": "Steel Your Heart",
+  "name_zh": "心鋼起來",
+  "tier": "Gold",
+  "description": "Quest: Obtain Heartsteel and accumulate over 300 bonus health from Colossal Consumption.\nReward: Upon completing your Quest, increase the bonus health gained from Heartsteel Colossal Consumption by 200%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Quest_SteelYourHeart_small.png",
+  "tags": [
+   "quest",
+   "tank",
+   "item_upgrade"
+  ]
+ },
+ {
+  "id": 1353,
+  "key": "ARAM_TankEngine",
+  "name": "Tank Engine",
+  "name_zh": "坦克引擎",
+  "tier": "Gold",
+  "description": "Scoring a champion takedown generates a stack, stacking infinitely. For each stack, increase your maximum health and size by 5%. Lose 65% of stacks on death.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Tank_Engine_Small.png",
+  "tags": [
+   "takedown",
+   "tank",
+   "scaling"
+  ]
+ },
+ {
+  "id": 2129,
+  "key": "Terraind",
+  "name": "Terrain'd",
+  "name_zh": "劃地為王",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities that spawns terrain, empowering the ability to deal 20–180（依等級） (+ 20% AP) magic damage to enemies near the terrain. This damage is increased by 200% if the ability is an ultimate.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/LightningStrikes_small.png",
+  "notes": "* The damage dealt by this augment counts as area damage, thus it is able to trigger spell effects.",
+  "tags": [
+   "ability_upgrade",
+   "champion_specific"
+  ]
+ },
+ {
+  "id": 2065,
+  "key": "ARAM_Terror",
+  "name": "Terror",
+  "name_zh": "恐懼",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities, empowering the ability's cast to fear all enemies within 450 units of you for 1.75 seconds (30 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Desecrator_large.png",
+  "tags": [
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 1084,
+  "key": "ARAM_ThreadtheNeedle",
+  "name": "Thread the Needle",
+  "name_zh": "穿針引線",
+  "tier": "Gold",
+  "description": "Grants 18% armor penetration and magic penetration.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ThreadTheNeedle_small.png",
+  "tags": [
+   "shred",
+   "universal"
+  ]
+ },
+ {
+  "id": 2083,
+  "key": "BurstingTeeth",
+  "name": "Tooth Fairy",
+  "name_zh": "牙仙",
+  "tier": "Gold",
+  "description": "When you deal damage to an enemy champion equal to or more than 25% of their maximum health within 2.5 seconds, they drop a Tooth on the ground (4 second cooldown per target). You can pick up this Tooth by moving over it, granting you a Dental Records stack. For each stack, you gain 3 lethality and flat magic penetration.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/QuestBurstingTeeth_small.png",
+  "tags": [
+   "scaling",
+   "shred"
+  ]
+ },
+ {
+  "id": 1238,
+  "key": "ARAM_TransmutePrismatic",
+  "name": "Transmute: Prismatic",
+  "name_zh": "質變：稜鏡",
+  "tier": "Gold",
+  "description": "Gain one random Prismatic-tier augment.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TransmutePrismatic_small.png",
+  "tags": [
+   "random"
+  ]
+ },
+ {
+  "id": 1336,
+  "key": "ARAM_Upgrade_IE",
+  "name": "Upgrade Infinity Edge",
+  "name_zh": "升級無盡之刃",
+  "tier": "Gold",
+  "description": "Upgrades Infinity Edge, empowering it to gain Sword of the Divine Excoriate. Additionally, gain 500 gold.\nExcoriate: Gain a random amount of bonus critical strike damage that scales up to 50% of your critical strike chance, with the value of this amount changing every 0.25 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeIE_small.png",
+  "tags": [
+   "item_upgrade",
+   "crit",
+   "gold"
+  ]
+ },
+ {
+  "id": 2140,
+  "key": "Upgrade_Ravenous",
+  "name": "Upgrade Ravenous Hydra",
+  "name_zh": "升級狂怒九頭蛇",
+  "tier": "Gold",
+  "description": "Upgrades Ravenous Hydra, increasing its life steal stat to 20% and empowering Cleave to trigger its effect on ability hits against enemies (1 second cooldown per ability). Additionally, gain 500 gold.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeSheen_small.png",
+  "tags": [
+   "item_upgrade",
+   "ad",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1996,
+  "key": "ARAM_Upgrade_Sheen",
+  "name": "Upgrade Sheen",
+  "name_zh": "升級閃耀劍",
+  "tier": "Gold",
+  "description": "Upgrades all Spellblade items, empowering the passive effect to deal additional bonus physical damage equal to 4% of the target's maximum health and heal you for 3.5% of the target's maximum health. Additionally, gain 250 gold.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeSheen_small.png",
+  "tags": [
+   "item_upgrade",
+   "on_hit",
+   "percent_hp",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 2143,
+  "key": "Upgrade_SunderedSky",
+  "name": "Upgrade Sundered Sky",
+  "name_zh": "升級突破天際",
+  "tier": "Gold",
+  "description": "Upgrades Sundered Sky, empowering Lightshield Strike with an increased heal health ratio of 9% of your missing health and a reduced cooldown of 5 seconds. Additionally, gain 500 gold.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeIE_small.png",
+  "tags": [
+   "item_upgrade",
+   "ad",
+   "tank",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1346,
+  "key": "Vampirism",
+  "name": "Vampirism",
+  "name_zh": "吸血迷信",
+  "tier": "Gold",
+  "description": "You can no longer be healed by allies and your health regeneration is set to 0. Gain 25% omnivamp.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Vampired_small.png",
+  "notes": "* Diadem of Songs Consonance and Moonstone Renewer Starlit Grace will specifically not target champions with this augment.\n * This augment prevents the user from being offered the 24px|link= Perseverance augment.\n * This augment is not offered if the champion has built Warmog's Armor.",
+  "wiki_disabled": true,
+  "tags": [
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 2097,
+  "key": "VoidDash",
+  "name": "Void Dash",
+  "name_zh": "虛空衝刺",
+  "tier": "Gold",
+  "description": "Upgrades one of your champion's abilities that has a dash, empowering the ability to spawn a void zone (250 radius) at the dash's destination after a 0.3-second delay. Enemy champions within the zone are dealt 80–400（依等級） (+ 100% ability haste) magic damage and are slowed by 35% for 1 second.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Gold.png",
+  "wiki_disabled": true,
+  "tags": [
+   "ability_upgrade",
+   "needs_dash"
+  ]
+ },
+ {
+  "id": 1092,
+  "key": "ARAM_Vulnerability",
+  "name": "Vulnerability",
+  "name_zh": "見縫插針",
+  "tier": "Gold",
+  "description": "Damage dealt by items and damage over time effects can now critically strike for (145% + bonus critical damage) damage (5 second cooldown per cast instance). Additionally, gain 25% critical strike chance.\nIf both 20px|link=|An icon for the ARAM: Mayhem augment Jeweled Gauntlet Jeweled Gauntlet and Vulnerability are equipped, only rolls the critical strike chance of the augment that has the higher critical damage (or either if equal).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Vulnerability_small.png",
+  "notes": "* The interaction between Jeweled Gauntlet and Vulnerability may behave incorrectly with persistent area damage effects.",
+  "tags": [
+   "crit",
+   "dot",
+   "item_effects"
+  ]
+ },
+ {
+  "id": 2132,
+  "key": "WarlockJuicebox",
+  "name": "Warlock Juicebox",
+  "name_zh": "術士果汁盒",
+  "tier": "Gold",
+  "description": "Gain 10% (+ 3% per 100 AP) omnivamp.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/WarlockJuicebox_small.png",
+  "tags": [
+   "ap",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1005,
+  "key": "ARAM_WeeWooWeeWoo",
+  "name": "Wee Woo Wee Woo",
+  "name_zh": "嗚咿嗚咿",
+  "tier": "Gold",
+  "description": "Gain 0–50 for 11（依等級） (based on target ally's missing health) bonus movement speed while facing toward nearby allied champions, lingering for 2 seconds after no longer facing them. Your heals and shields are also increased by 0–50 for 11（依等級）.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/WeeWooWeeWoo_small.png",
+  "tags": [
+   "enchanter",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1098,
+  "key": "ARAM_WithHaste",
+  "name": "With Haste",
+  "name_zh": "腳程加速",
+  "tier": "Gold",
+  "description": "Grants bonus movement speed equal to 70% ability haste.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/WithHaste_small.png",
+  "tags": [
+   "haste",
+   "mobility"
+  ]
+ },
+ {
+  "id": 2089,
+  "key": "ARAM_YowchMyCoins",
+  "name": "Yowch, My Coins!",
+  "name_zh": "哎呀，我的金幣！",
+  "tier": "Gold",
+  "description": "Enemy champions that you score a takedown against drop 6–10（依等級） coins, with each coin landing 500 units away from the location of their death and lasting 10 seconds. You or allied champions can collect the coins by moving over them, granting 15 gold for each coin collected.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/YouchMyCoins_small.png",
+  "tags": [
+   "gold",
+   "takedown"
+  ]
+ },
+ {
+  "id": 2087,
+  "key": "ARAM_Archmage",
+  "name": "Archmage",
+  "name_zh": "大法師",
+  "tier": "Prismatic",
+  "description": "Whenever you cast an ability, refund the cooldown of another, randomly selected ability by 30% of the casted ability's cooldown.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Eureka_small.png",
+  "tags": [
+   "haste"
+  ]
+ },
+ {
+  "id": 1004,
+  "key": "ARAM_BacktoBasics",
+  "name": "Back To Basics",
+  "name_zh": "基本功夫",
+  "tier": "Prismatic",
+  "description": "Your champion abilities deal 35% increased damage and you gain 70 ability haste and 35% increased healing and shielding from all sources, but your ultimate ability is permanently sealed.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/BackToBasics_small.png",
+  "tags": [
+   "ability_spam",
+   "haste",
+   "heal_shield",
+   "no_ult"
+  ]
+ },
+ {
+  "id": 1329,
+  "key": "BiggestSnowballEver",
+  "name": "Biggest Snowball Ever",
+  "name_zh": "巨無霸雪球",
+  "tier": "Prismatic",
+  "description": "Upgrades your Mark into a massive snowball, empowering it with an increased size radius and the ability to pass through non-champions. The snowball additionally explodes upon impact of the target hit to deal 200–350（依等級） (+ 100% bonus AD) (+ 60% AP) magic damage to all nearby enemies, knock them up for 0.75 seconds, and slow them by 20% for 2 seconds. Additionally, your Mark cooldown is reduced equivalent to 100 ability haste.\nIf Mark is not equipped, you will be prompted to replace one of your summoner spells with Mark. Non-champions hit by the snowball are stunned for 1.25 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/BiggestSnowballEver_small.png",
+  "tags": [
+   "summoner_mark"
+  ]
+ },
+ {
+  "id": 1006,
+  "key": "ARAM_BladeWaltz",
+  "name": "Blade Waltz",
+  "name_zh": "劍舞之心",
+  "tier": "Prismatic",
+  "description": "Replace a summoner spell with 20px|link= Blade Waltz.\nBlade Waltz: Blink to the target enemy champion. You then blink to the nearest other enemy champion every 0.25 seconds over the next 1.75 seconds, blinking up to 7 additional times. The last blink targets the primary target. Each time you blink to an enemy, deal 30–150（依等級） (+ 10% bonus AD) (+ 6% AP) physical damage to them and apply on-hit effects at 50% effectiveness, up to a total of 180–900（依等級） (+ 60% bonus AD) (+ 36% AP) (45 second cooldown).\nWhile Blade Waltz is active, you are untargetable and unable to act. This effect will end prematurely if there are no longer any nearby valid targets to blink to. An enemy can be blinked to more than once if there are no other valid targets in range.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/BladeWaltz_small.png",
+  "tags": [
+   "summoner",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1011,
+  "key": "ARAM_CantTouchThis",
+  "name": "Can't Touch This",
+  "name_zh": "無法掌握",
+  "tier": "Prismatic",
+  "description": "Casting your ultimate grants you invulnerability for 2 seconds (8 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/CantTouchThis_small.png",
+  "tags": [
+   "needs_ult",
+   "tank"
+  ]
+ },
+ {
+  "id": 1015,
+  "key": "ARAM_CircleofDeath",
+  "name": "Circle of Death",
+  "name_zh": "死亡循環",
+  "tier": "Prismatic",
+  "description": "Healing and health regeneration you do causes you to deal 70% of that value in magic damage to the nearest enemy champion within 1000 units.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/CircleOfDeath_small.png",
+  "tags": [
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1310,
+  "key": "ARAM_ClownCollege",
+  "name": "Clown College",
+  "name_zh": "小丑學院",
+  "tier": "Prismatic",
+  "description": "Gain Shaco Backstab, Deceive and Hallucinate explosion. Replace a summoner spell with Deceive.\n20px|link= Passive - Backstab: Your basic attacks deal 20–35（依等級） (+ 50% bonus AD) (+ 35% AP) bonus physical damage on-hit when hitting an enemy from behind.\n20px|link= Active - Deceive: Become invisible for up to 3 seconds and blink to the target location within 400 units after a 0.125-second delay. Your next basic attack while in stealth deals 100 (+ 150% bonus AD) (+ 55% AP) bonus physical damage, increased to 155 (+ 232.5% bonus AD) (+ 85.25% AP) bonus physical damage if 20px|link= Backstab was applied (45 second cooldown).\n20px|link= Passive - Hallucinate Death: Upon your death, release an explosion in a cr 350 radius of your death location, dealing true damage equal to 25% of target's maximum health to enemies within the area. Additionally, you deploy a Jack in the Box at the location of your death that instantly fears nearby enemies for 1 second. This box does not attack but lasts for 3 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ClownCollege_small.png",
+  "tags": [
+   "summoner",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 1018,
+  "key": "ARAM_CourageoftheColossus",
+  "name": "Courage of the Colossus",
+  "name_zh": "巨像之勇氣",
+  "tier": "Prismatic",
+  "description": "Immobilizing or grounding an enemy champion grants a shield for 3 seconds that absorbs 150–450（依等級） (+ 4% maximum health) damage (5 second cooldown per cast instance). Shields can stack between multiple triggers of this effect, though not refreshing the duration of previous shields.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/CourageOfTheColossus_small.png",
+  "tags": [
+   "needs_cc",
+   "heal_shield",
+   "tank"
+  ]
+ },
+ {
+  "id": 1323,
+  "key": "ARAM_Cruelty",
+  "name": "Cruelty",
+  "name_zh": "殘忍",
+  "tier": "Prismatic",
+  "description": "Immobilizing or grounding an enemy champion summons a comet above them that lands at their current location after 1 second, dealing 50–150（依等級） (+ 40% AP) (+ 4% of your maximum health) magic damage to enemies within a 300 radius (6 second cooldown per cast instance).\nFor displacement effects, the comet will be summoned at the displacement's end location.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Cruelty_small.png",
+  "tags": [
+   "needs_cc",
+   "tank"
+  ]
+ },
+ {
+  "id": 1019,
+  "key": "ARAM_Dashing",
+  "name": "Dashing",
+  "name_zh": "衝鋒",
+  "tier": "Prismatic",
+  "description": "Abilities with dashes or blinks gain 175 ability haste.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Dashing_small.png",
+  "notes": "* On Kalista, this augment instead grants her 125% bonus attack speed.[https://www.bilibili.com/video/BV1Tnm4B6E5a]",
+  "tags": [
+   "needs_dash",
+   "haste"
+  ]
+ },
+ {
+  "id": 2007,
+  "key": "ARAM_LittleDevil",
+  "name": "Devil on Your Shoulder",
+  "name_zh": "小惡魔在低語",
+  "tier": "Prismatic",
+  "description": "Forge a pact with Teemo, who drains 0.5% of your current health every second, increased to 5% if there are enemy champions within 1000 units. In return, you deal 20% bonus true damage and your basic attacks and abilities summon a Life Remnant nearby for 5 seconds (0.75-second spawn cooldown). You can absorb a Life Remnant by moving over it, healing you for 50–150（依等級） (+ 50% bonus AD) (+ 25% AP) and granting you 15% bonus movement speed.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/LittleDevil_small.png",
+  "wiki_disabled": true,
+  "tags": [
+   "true_damage",
+   "universal"
+  ]
+ },
+ {
+  "id": 2063,
+  "key": "DimensionShift_Active",
+  "name": "Dimension Shift",
+  "name_zh": "次元轉移",
+  "tier": "Prismatic",
+  "description": "Replace a summoner spell with When the Darkness Comes.\n20px|link= When the Darkness Comes: geteffect\nThe Dark Realm is a battlefield that exists outside of the normal realm in an alternate dimension. It exists only for units hit by the cosmic light. The realm includes any terrain features that would exist in the map of the normal realm, including structures, walls, and brushes.\nUnits between realms see each other as glowing stars, considering each other dead and negating any interactions between each other. Only units that were hit by the light will enter the realm; other units cannot follow them. Everything that occurs inside the Dark Realm is hidden to units outside of it, and vice versa.\nStructures exist in all realms at the same time, but champions in the Dark Realm can only deal 1 damage to them per damage instance. Turrets will behave normally as if all units were in the same realm. Pets still inside the Dark Realm are killed at its end.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/WhenTheDarknessComes_small.png",
+  "tags": [
+   "summoner",
+   "unknown"
+  ]
+ },
+ {
+  "id": 2010,
+  "key": "ARAM_DoubleTap",
+  "name": "Double Tap",
+  "name_zh": "雙重命中",
+  "tier": "Prismatic",
+  "description": "Basic attacks that critically strike apply on-hit effects an additional time. Additionally, gain 25% critical strike chance.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DualWield_small.png",
+  "tags": [
+   "crit",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 1134,
+  "key": "ARAM_DrawYourSword",
+  "name": "Draw Your Sword",
+  "name_zh": "拔劍吧",
+  "tier": "Prismatic",
+  "description": "Become melee, modifying your attack range to 200 (+ 100% bonus attack range from augments) units. Additionally, gain 24% bonus attack damage, 20% bonus attack speed, 24% bonus health, 20% bonus movement speed, and 20% life steal. These bonuses are increased by 0–100 for 11（依等級）.\nThis augment is only available for ranged champions.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DrawYourSword_small.png",
+  "notes": "* This augment is not offered if the champion has built Runaan's Hurricane.",
+  "tags": [
+   "ranged_only",
+   "ad",
+   "tank",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 2031,
+  "key": "ARAM_DropBear",
+  "name": "DropBear",
+  "name_zh": "天降戰熊",
+  "tier": "Prismatic",
+  "description": "Upon death, you summon Tibbers who drops from above and lands onto the location of your death over 0.5 seconds. Upon landing, he deals 250–750（依等級） (+ 100% AP) (+ 2 per 1 flat magic penetration) (+ 5 per 1% magic penetration) magic damage to nearby enemies and stuns them for 1.5 seconds. Tibbers then chases after and targets the enemy champion that killed you, attacking them once he is in range.\nTibbers has all of your augments (excluding DropBear) and lasts for up to 8–20（依等級） seconds. He gains 80–100（依等級） bonus attack speed and deals 25–150（依等級） (+ 50% AP) magic damage every second to enemies within 350 units of him. His stats are:\nhealth (rapidly decays over his lifetime)20px|link= 50–300（依等級） (+ 75% AD) physical damage (basic attack damage)1 attack speedattack range attack range50 armor50 magic resistancemovement speed",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Drop_Bear_Small.png",
+  "notes": "If your killer is too far away or is dead, Tibbers will target the nearest and most wounded visible enemy champion instead, then the nearest other visible enemy unit in range.If the killer is an invalid target (such as due to being untargetable), Tibbers will stop in place and wait for them to become targetable again before chasing after them. If there are no nearby valid targets, Tibbers will stay in place until there is a target in aggro range.",
+  "tags": [
+   "death",
+   "ap"
+  ]
+ },
+ {
+  "id": 2006,
+  "key": "ARAM_Dropkick",
+  "name": "Dropkick",
+  "name_zh": "奪命飛踢",
+  "tier": "Prismatic",
+  "description": "Your basic attacks and abilities execute enemy champions below 4% (+ 5.5% per 100 base AD) (+ 1% per 1000 bonus health) of their maximum health, which causes their corpse to be sent flying away in a line. Upon collision with an enemy champion or terrain, the target's corpse explodes to deal 150–500（依等級） (+ 100% bonus armor) (+ 100% bonus magic resistance) magic damage to nearby enemies. Successful executions heal you for 100–300（依等級） (+ 25% bonus health).\nThe execution may also be triggered by the explosion and ignores shields.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Dropkick_small.png",
+  "tags": [
+   "execute",
+   "tank"
+  ]
+ },
+ {
+  "id": 1225,
+  "key": "ARAM_DualWield",
+  "name": "Dual Wield",
+  "name_zh": "雙刀流",
+  "tier": "Prismatic",
+  "description": "Your basic attacks launch a bolt at the target that fires after a 0.225-second delay on-attack, deals 40% of the triggering attack's pre-mitigation damage, and applies on-hit effects at 40% effectiveness. Additionally, increase your total attack speed by 10%.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/DualWield_small.png",
+  "tags": [
+   "on_hit",
+   "attack_speed"
+  ]
+ },
+ {
+  "id": 1027,
+  "key": "ARAM_Earthwake",
+  "name": "Earthwake",
+  "name_zh": "大地覺醒",
+  "tier": "Prismatic",
+  "description": "Dashing or blinking causes you to leave behind a trail cr from the location you moved to your destination that detonates after 0.75 seconds in a 300 radius, dealing 90–250（依等級） (+ 125% bonus AD) (+ 60% AP) physical damage per explosion to enemies hit, reduced to 70% against minions. Enemies can be affected only once every second from all cast instances, and the effect is not triggered if you move beyond 2000 units with the dash or blink.\nThis augment is only offered to up to 2 players on each team for a given game.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Earthwake_small.png",
+  "tags": [
+   "needs_dash"
+  ]
+ },
+ {
+  "id": 2062,
+  "key": "Ability_SelfAOE_DoubleCast",
+  "name": "Echo Cast",
+  "name_zh": "共鳴施放",
+  "tier": "Prismatic",
+  "description": "Upgrades one of your champion's abilities, empowering the ability's cast to summon a clone of your champion that is untargetable and moves up to 500 units towards your cursor. The clone then casts the ability it was summoned from after a 0.25-second delay, mimicking the active effects of the casted spell and disappearing after it finishes casting.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Prismatic.png",
+  "notes": "* Clone movement speed is 1000.\n * Clone has a maximum lifetime of 7 seconds.",
+  "tags": [
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 2004,
+  "key": "ARAM_EmpoweredByTheFaithful",
+  "name": "Empowered By The Faithful",
+  "name_zh": "因信得力",
+  "tier": "Prismatic",
+  "description": "Granting a heal or shield to an allied champion blesses them for 8 seconds. Whenever a blessed ally damages an enemy champion, you generate a stack of Devotion, stacking up to 50 times. Upon reaching maximum stacks, you unleash a shockwave that deals 50–300（依等級） (+ 750% heal and shield power) magic damage to nearby enemies. Enemy champions damaged below a percentage of their maximum health equal to 25% of your heal and shield power are executed.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/EmpoweredByTheFaithful_small.png",
+  "tags": [
+   "enchanter"
+  ]
+ },
+ {
+  "id": 1331,
+  "key": "EmpyreanPromise",
+  "name": "Empyrean Promise",
+  "name_zh": "幻焰之誓",
+  "tier": "Prismatic",
+  "description": "Replace a summoner spell with Empyrean Promise Vigilance active. Additionally, gain 15% heal and shield power.\nActive - Vigilance: After a 0.25-second delay, dash to the current location of the target allied champion and gain a 100–250（依等級） (+ 100% AP) (+ 10% bonus health) shield for 3 seconds. Upon arrival, grant the ally the same shield (20 second cooldown; 2000 range).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/EmpyreamPromise_small.png",
+  "tags": [
+   "enchanter",
+   "summoner"
+  ]
+ },
+ {
+  "id": 2098,
+  "key": "ARAM_EndlessHunt",
+  "name": "En Passant",
+  "name_zh": "吃過路兵",
+  "tier": "Prismatic",
+  "description": "You can now identify the Vitals of enemy champions within 2000 units, marked as an arc around them and pointing towards a specific direction. Dealing damage to a target with a basic attack or ability while you are facing in the direction of their exposed Vital will consume it, dealing bonus true damage equal to 6% (+ 1.5% per En Passant stack) of the target's maximum health, healing you for 50–200（依等級） (+ 5% missing health), and granting you 50% (+ 5% per En Passant stack) bonus movement speed that decays over 2 seconds. Consuming a target's Vital also grants you an En Passant stack for 8 seconds, refreshing on subsequent Vital triggers and stacking up a number of times. Each En Passant stack increases the consumed Vital damage and bonus movement speed.\nVitals on targets become exposed instantly once you are within range and remain exposed until you die. Once a target's Vital is consumed, you identify a new Vital on them pointing in a different direction from the previous after 4 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Dashing_small.png",
+  "tags": [
+   "true_damage",
+   "percent_hp",
+   "universal"
+  ]
+ },
+ {
+  "id": 1030,
+  "key": "ARAM_Eureka",
+  "name": "Eureka",
+  "name_zh": "靈光一閃",
+  "tier": "Prismatic",
+  "description": "Gain ability haste equal to 30% AP.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Eureka_small.png",
+  "tags": [
+   "ap",
+   "haste"
+  ]
+ },
+ {
+  "id": 1220,
+  "key": "ARAM_FanTheHammer",
+  "name": "Fan The Hammer",
+  "name_zh": "旋風鎚",
+  "tier": "Prismatic",
+  "description": "Your next basic attack against an enemy champion in each cardinal direction within attack range additionally on-attack fires 5 missiles at the target that each deal 8–51（依等級） (+ 14% bonus AD) physical damage, for a total of 40–255（依等級） (+ 70% bonus AD) physical damage (5 second cooldown per direction). Missiles' damage is increased by 0–50 for 11（依等級）. Each missile can critically strike for 200 damage and applies on-hit effects at 20% effectiveness.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/FanTheHammer_small.png",
+  "tags": [
+   "ad",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 1194,
+  "key": "ARAM_FeyMagic",
+  "name": "Fey Magic",
+  "name_zh": "妖精魔法",
+  "tier": "Prismatic",
+  "description": "Damaging enemies with your ultimate ability polymorphs them into harmless critters for 2 seconds, during which their base movement speed is reduced by 60, and disarms them for the same duration (15 second cooldown per target).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/FeyMagic_small.png",
+  "tags": [
+   "needs_ult"
+  ]
+ },
+ {
+  "id": 1344,
+  "key": "FinalForm",
+  "name": "Final Form",
+  "name_zh": "最終型態",
+  "tier": "Prismatic",
+  "description": "Casting your ultimate ability empowers you for 10 seconds, causing you to gain a shield for 50% of your maximum health, 20% omnivamp, and 30% bonus movement speed for the duration (20 second cooldown).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/FinalForm_small.png",
+  "tags": [
+   "needs_ult",
+   "heal_shield",
+   "tank"
+  ]
+ },
+ {
+  "id": 1195,
+  "key": "ARAM_GiantSlayer",
+  "name": "Giant Slayer",
+  "name_zh": "巨人殺手",
+  "tier": "Prismatic",
+  "description": "Become tiny, reducing your size by 75% and granting you 20% bonus movement speed. Additionally, deal 10;15;25;30 bonus damage against enemy champions with greater size than you.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/GiantSlayer_small.png",
+  "tags": [
+   "mobility",
+   "universal"
+  ]
+ },
+ {
+  "id": 1325,
+  "key": "GlassCannon",
+  "name": "Glass Cannon",
+  "name_zh": "玻璃大砲",
+  "tier": "Prismatic",
+  "description": "You gain a health threshold equal to 70% maximum health which cannot be modified nor exceeded by any means. In return, you deal bonus true damage equal to 25% of all of the damage you deal pre-mitigation.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GlassCannon_small.png",
+  "tags": [
+   "true_damage",
+   "universal"
+  ]
+ },
+ {
+  "id": 1335,
+  "key": "Goldrend",
+  "name": "Goldrend",
+  "name_zh": "黃金撕裂",
+  "tier": "Prismatic",
+  "description": "Damaging basic attacks or abilities against enemy champions deal 50–150（依等級） (+ 40% bonus AD) (+ 20% AP) bonus magic damage, and grant you 30 gold and 25% bonus movement speed for 1.5 seconds (30 second cooldown per champion).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Goldrend_small.png",
+  "tags": [
+   "gold",
+   "universal"
+  ]
+ },
+ {
+  "id": 1041,
+  "key": "ARAM_Goliath",
+  "name": "Goliath",
+  "name_zh": "巨人",
+  "tier": "Prismatic",
+  "description": "Grants 35% bonus health, 15% adaptive force, and 50% increased size.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Goliath_small.png",
+  "tags": [
+   "tank",
+   "universal"
+  ]
+ },
+ {
+  "id": 1389,
+  "key": "HandOfBaron",
+  "name": "Hand of Baron",
+  "name_zh": "巴龍之爪",
+  "tier": "Prismatic",
+  "description": "Gain a modified Hand of Baron, which only grants 25% increased adaptive force and greatly empowers nearby allied minions.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/HandofBaron_small.png",
+  "tags": [
+   "universal"
+  ]
+ },
+ {
+  "id": 2107,
+  "key": "ARAM_Hellbent",
+  "name": "Hellbent",
+  "name_zh": "陰魂不散",
+  "tier": "Prismatic",
+  "description": "Generate a stack of Revivemaxxing for each enemy champion you hit with basic attacks or abilities, lasting for 6 seconds, refreshing on subsequent hits, and stacking up to 10 times. At maximum stacks, you become Hellbent.\nHellbent: Upon taking lethal damage, you enter resurrection for 4 seconds, during which you are invulnerable, untargetable, and unable to act. Afterwards, you revive with 35–75（依等級） of your maximum health (90 second cooldown). Additionally, you become empowered for the next 15 seconds, granting you 15–120（依等級） bonus Attack Damage or 25–200（依等級） Ability Power (Adaptive), 20–40（依等級） bonus movement speed while facing toward nearby enemy champions, and 15–30（依等級） omnivamp for the duration.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Hellbent_small.png",
+  "tags": [
+   "tank",
+   "universal"
+  ]
+ },
+ {
+  "id": 2095,
+  "key": "ARAM_HighRoller",
+  "name": "High Roller",
+  "name_zh": "土豪賭客",
+  "tier": "Prismatic",
+  "description": "Nearby enemies that die have a 0.5% chance to drop a Stat Bonus at the location of their death, reduced to a 0.25% chance for minions. You can pick up dropped anvils by moving over them. The obtained Stat Bonus will be consumed once the shop is enabled again (after your death).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/HighRoller_small.png",
+  "tags": [
+   "random",
+   "stats"
+  ]
+ },
+ {
+  "id": 1392,
+  "key": "GoldenSnowball",
+  "name": "Holy Snowball",
+  "name_zh": "神聖雪球",
+  "tier": "Prismatic",
+  "description": "After using the Dash spell from Mark, you become invulnerable for 1.5 seconds upon arrival. Additionally, your Mark cooldown is reduced equivalent to 100 ability haste.\nIf Mark is not equipped, you will be prompted to replace one of your summoner spells with Mark.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GoldenSnowball_small.png",
+  "tags": [
+   "summoner_mark",
+   "tank"
+  ]
+ },
+ {
+  "id": 1361,
+  "key": "ARAM_Quest_VoidImmolation",
+  "name": "Icathia's Fall",
+  "name_zh": "伊卡西亞殞落",
+  "tier": "Prismatic",
+  "description": "Gain Bami's Cinder. You can now purchase Hollow Radiance and Sunfire Aegis in spite of the item limit imposed by Immolate.\nQuest: Obtain Hollow Radiance and Sunfire Aegis.\nReward: Upon completing your Quest, convert the items you obtained for the quest into Void Immolation.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Quest_VoidImmolation_small.png",
+  "notes": "* While you have Void Immolation, you will be imposed with Immolate's item limit.\n * When gaining Bami's Cinder, you will lose an Ruby Crystal or a Glowing Mote in your inventory as it will get upgraded with no gold returned back to you.",
+  "tags": [
+   "quest",
+   "tank",
+   "item_upgrade"
+  ]
+ },
+ {
+  "id": 1045,
+  "key": "ARAM_InfernalConduit",
+  "name": "Infernal Conduit",
+  "name_zh": "煉獄使者",
+  "tier": "Prismatic",
+  "description": "Your ability hits against champions apply a Burn for 3 seconds that deals 2–20（依等級） (+ 4% bonus AD) (+ 2% AP) bonus magic damage per second (1 second cooldown per cast instance). This Burn stacks infinitely and refreshes with each application.\nAdditionally, all of your Burn effects reduce the cooldowns of all your basic abilities by 0.08 seconds for each tick of damage they deal to a target.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/InfernalConduit_small.png",
+  "notes": "* Damage over time effects from all sources except items count as Burn sources for triggering the cooldown reduction.\n * Eligible Augments for Burn: 24px|link= Firebrand, 24px|link= Infernal Conduit, 24px|link= Pressure Cooker",
+  "tags": [
+   "ability_spam",
+   "dot",
+   "haste"
+  ]
+ },
+ {
+  "id": 1388,
+  "key": "InfiniteRecursion",
+  "name": "Infinite Recursion",
+  "name_zh": "無限循環",
+  "tier": "Prismatic",
+  "description": "Gain 60 ability haste, increased by 3 each time you score a champion takedown.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/InfiniteRecursion_small.png",
+  "tags": [
+   "haste",
+   "takedown",
+   "scaling"
+  ]
+ },
+ {
+  "id": 1048,
+  "key": "ARAM_JeweledGauntlet",
+  "name": "Jeweled Gauntlet",
+  "name_zh": "寶石手套",
+  "tier": "Prismatic",
+  "description": "Your abilities can now critically strike for (145% + bonus critical damage) damage. Additionally, gain 25% (+ 4.5% per 100 AP) critical strike chance.\nIf both Jeweled Gauntlet and 20px|link=|An icon for the ARAM: Mayhem augment Vulnerability Vulnerability are equipped, only rolls the critical strike chance of the augment that has the higher critical damage (or either if equal).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/JeweledGauntlet_small.png",
+  "notes": "* The interaction between Jeweled Gauntlet and Vulnerability may behave incorrectly with persistent area damage effects.",
+  "tags": [
+   "ap",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 1337,
+  "key": "KingMe",
+  "name": "King Me",
+  "name_zh": "封我為王",
+  "tier": "Prismatic",
+  "description": "Upon entering the enemy team's gate or Catapult for the first time, either of which are located near their spawn, you become 20px|link= Kinged, causing you to gain one random Prismatic-tier augment and the first eligible Legendary item in your inventory to be upgraded with improved stats. The gold value of all upgradeable stats on the item is increased by exactly 1000 gold.\nKing Me prioritize upgrading the first Legendary item eligible for a upgrade based on its position in the inventory, detecting each slot until an eligible item is found.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/KingMe_small.png",
+  "tags": [
+   "random",
+   "item_upgrade"
+  ]
+ },
+ {
+  "id": 1053,
+  "key": "ARAM_MadScientist",
+  "name": "Mad Scientist",
+  "name_zh": "瘋狂科學家",
+  "tier": "Prismatic",
+  "description": "Upon acquiring this augment and each time you respawn, gain either 30% adaptive force, 20% bonus health, and 40% increased size or 70 ability haste, 40% bonus movement speed, and 40% reduced size.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MadScientist_small.png",
+  "tags": [
+   "random",
+   "universal"
+  ]
+ },
+ {
+  "id": 1054,
+  "key": "ARAM_MasterofDuality",
+  "name": "Master of Duality",
+  "name_zh": "雙修大師",
+  "tier": "Prismatic",
+  "description": "Basic attacks on-hit grant 6–18（依等級） ability power and damaging abilities once per cast instance grant 3–9（依等級） bonus attack damage, lasting for 5 seconds, with the duration of both refreshing on subsequent hits, and stacking infinitely.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MasterOfDuality_small.png",
+  "tags": [
+   "on_hit",
+   "ability_spam"
+  ]
+ },
+ {
+  "id": 2055,
+  "key": "ARAM_Multishot",
+  "name": "Multishot",
+  "name_zh": "多重射擊",
+  "tier": "Prismatic",
+  "description": "Assigns quests that require you to hit enemy champions with a specific ability's missile a number of times (counts up to 1 hit per champion per cast instance). There are six quest tiers, and each completed tier rewards you with an additional missile fired on the ability's cast. The reward effect also modifies the ability to fire all of its missiles in a cone. Subsequent missile hits from the same cast against the same enemy deal 30% damage.\nHit requirements as denoted below are rounded down to whole numbers, with a minimum value of 1.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Prismatic.png",
+  "tags": [
+   "quest",
+   "champion_specific"
+  ]
+ },
+ {
+  "id": 1058,
+  "key": "ARAM_MysticPunch",
+  "name": "Mystic Punch",
+  "name_zh": "祕術拳擊",
+  "tier": "Prismatic",
+  "description": "Basic attacks on-hit reduce the remaining cooldowns of your abilities by 1.25 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MysticPunch_small.png",
+  "tags": [
+   "on_hit",
+   "haste"
+  ]
+ },
+ {
+  "id": 1332,
+  "key": "OminousPact",
+  "name": "Ominous Pact",
+  "name_zh": "不祥契約",
+  "tier": "Prismatic",
+  "description": "Your abilities now have a health cost of 5% current health to cast them. In return, you gain ability power based on your missing health, up to 75–150（依等級） at 70% missing health, 0–50 for 11（依等級） bonus movement speed, and 0–20 for 11（依等級） omnivamp.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/WisdomOfAges_small.png",
+  "tags": [
+   "ap",
+   "heal_shield"
+  ]
+ },
+ {
+  "id": 1062,
+  "key": "ARAM_OmniSoul",
+  "name": "Omni Soul",
+  "name_zh": "全能之魂",
+  "tier": "Prismatic",
+  "description": "Grants 3 random Dragon Soul.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/OmniSoul_small.png",
+  "tags": [
+   "dragon_soul",
+   "universal"
+  ]
+ },
+ {
+  "id": 2123,
+  "key": "Overloaded",
+  "name": "Overloaded",
+  "name_zh": "輸出超負荷",
+  "tier": "Prismatic",
+  "description": "Upgrades one of your champion's abilities, empowering the ability to have its cooldown reset whenever you cast a different ability.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Prismatic.png",
+  "tags": [
+   "ability_upgrade",
+   "haste"
+  ]
+ },
+ {
+  "id": 12317,
+  "key": "ARAM_PandorasBox",
+  "name": "Pandora's Box",
+  "name_zh": "潘朵拉的寶盒",
+  "tier": "Prismatic",
+  "description": "Gain one random Prismatic-tier augment. Additionally, your current augments transform into an equal number of completely random Prismatic-tier ones.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Pandoras_Box_Small.png",
+  "tags": [
+   "random"
+  ]
+ },
+ {
+  "id": 2135,
+  "key": "Overkill",
+  "name": "Pin Cushion",
+  "name_zh": "針插",
+  "tier": "Prismatic",
+  "description": "Upgrades one of your champion's abilities that has a duration-based effect, empowering it to cause basic attacks during the ability's effect to apply Nail stacks against enemy champions. At the end of the ability's duration, or if you die, the stacks on all targets are consumed, dealing 20–60（依等級） physical damage per Nail stack on the target. If this effect would deal lethal damage to the target, the stacks are consumed immediately. Additionally, once a target's stacks are consumed, you gain 10 bonus movement speed per consumed stack for 3 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SymphonyOfWar_small.png",
+  "tags": [
+   "ability_upgrade",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 2046,
+  "key": "PoroCharge_Active",
+  "name": "Poro Stampede",
+  "name_zh": "普羅衝鋒",
+  "tier": "Prismatic",
+  "description": "20px|link= Poro-Snaxes will now randomly appear around you every 25–15（依等級） seconds. You can pick up a Poro-Snax by moving over it, granting you a Poro-Snax charge. Poro-Snaxes will not spawn while you are at the maximum number of Poro-Snax charges (2). Feeding a 20px|link= Poro with a Poro-Snax generates a stack of 20px|link= Poro Love. At 5 stacks, you are granted the Poro Charge summoner spell and are prompted to replace one of your summoner spells with it. You are then assigned with quests that require you to reach a certain amount of 20px|link= Poro Love stacks. There are nine quest tiers, and each completed tier rewards you with an additional Poro wave for Poro Charge. \n20px|link= Poro Charge: geteffect",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/QuestPoroCharge_small.png",
+  "tags": [
+   "random",
+   "unknown"
+  ]
+ },
+ {
+  "id": 1421,
+  "key": "PromQueen",
+  "name": "Prom Queen",
+  "name_zh": "舞會皇后",
+  "tier": "Prismatic",
+  "description": "Automatically cast a modified version of The Quickness, empowering you to break into a captivating sprint for 6 seconds. While empowered, you gain ghosting and 50% bonus movement speed, and enemies you collide with are knocked down and become charmed for 1.5 seconds (35 second cooldown).\nA sparkly tiara will descend upon you 2.5 seconds before the effect activates.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/PromQueen_small.png",
+  "tags": [
+   "auto_cast",
+   "mobility",
+   "universal"
+  ]
+ },
+ {
+  "id": 1324,
+  "key": "ARAM_ProteinShake",
+  "name": "Protein Shake",
+  "name_zh": "蛋白飲",
+  "tier": "Prismatic",
+  "description": "Gain 25% (+ 35% per 100 bonus armor) (+ 35% per 100 bonus magic resistance) heal and shield power.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/ProteinShake_small.png",
+  "tags": [
+   "tank",
+   "heal_shield",
+   "enchanter"
+  ]
+ },
+ {
+  "id": 1066,
+  "key": "ARAM_QuantumComputing",
+  "name": "Quantum Computing",
+  "name_zh": "量子計算",
+  "tier": "Prismatic",
+  "description": "Automatically cast an improved version of Tactical Sweep when an enemy champion is within 650 units of you, winding up over 0.75 seconds to slash in a 650 radius around you. The slash deals 200–350（依等級） (+ 75% bonus AD) (+ 45% AP) physical damage to enemies within the area (30 second cooldown). Enemies hit by the outer edge of the circle take bonus physical damage equal to 10% (+ 2.5% per 100 bonus AD) (+ 1.6% per 100 AP) (+ 0.1% per 100 bonus health) of their maximum health and are slowed by 80% decaying over 2 seconds. Additionally, you are healed for 80% of the bonus post-mitigation damage against enemy champions hit by the outer edge.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/QuantumComputing_small.png",
+  "wiki_disabled": true,
+  "tags": [
+   "auto_cast",
+   "universal"
+  ]
+ },
+ {
+  "id": 2099,
+  "key": "ARAM_DivineDomain",
+  "name": "Rite of Ascension",
+  "name_zh": "昇華儀式",
+  "tier": "Prismatic",
+  "description": "Scoring a takedown against an enemy champion within 3 seconds of damaging them causes them to leave behind their Essence for 8 seconds. You can basic attack the Essence within 400 units to consume it: causing you to blink to its location after winding up for 1.25 seconds, during which you are untargetable (except to turrets), displacement immune, and unable to act. Upon consumption of the Essence, you gain 100% bonus movement speed decaying over 2 seconds, heal yourself for 75–300（依等級） (+ 50% bonus AD) (+ 25% AP), and reset the cooldowns of your basic abilities. The heal is increased by 0–100 for 11（依等級）, for a maximum heal of 150–600（依等級） (+ 100% bonus AD) (+ 50% AP).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GlassCannon_small.png",
+  "tags": [
+   "takedown",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1115,
+  "key": "ARAM_ScopiestWeapons",
+  "name": "Scopiest Weapons",
+  "name_zh": "頂狙武器",
+  "tier": "Prismatic",
+  "description": "Gain 250 bonus attack range.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/ScopiestWeapons_small.png",
+  "tags": [
+   "attack_range",
+   "on_hit"
+  ]
+ },
+ {
+  "id": 1343,
+  "key": "Quest_Sneakerhead",
+  "name": "Sneakerhead",
+  "name_zh": "球鞋收藏家",
+  "tier": "Prismatic",
+  "description": "Assigns quests that require you to perform specific tasks while equipped with a particular [https://wiki.leagueoflegends.com/en-us/Category:Boots_items Boots item], which is granted to you for free during its respective quest. Finish the following quests, which are assigned to you in a random order:\nQuest - Berserker's Greaves: Basic attack 25 times.Quest - Boots of Swiftness: Run 300 steps.Quest - Ionian Boots of Lucidity: Cast 20 abilities.Quest - Mercury's Treads: Become afflicted by crowd control 5 times.Quest - Plated Steelcaps: Reduce a total of 200 damage with Plating.Quest - Sorcerer's Shoes: Deal a total of 1500 damage with abilities.\nReward: Upon completing all of the above quests, you receive Jarvan I's.\nYou cannot purchase any Boots items while equipped with this augment. If you already have a Boots item, it is replaced by the Boots granted by this effect. Boots items gained from this effect cannot be sold.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Sneakerhead_small.png",
+  "wiki_disabled": true,
+  "tags": [
+   "quest"
+  ]
+ },
+ {
+  "id": 2072,
+  "key": "Missile_Split",
+  "name": "Spell Split",
+  "name_zh": "法術逬裂",
+  "tier": "Prismatic",
+  "description": "Upgrades one of your champion's abilities that has a missile, empowering the ability's missile to split in two over 0.25 seconds upon reaching maximum range, or when recast. Each of the split missiles fire perpendicularly in opposite directions and apply the same effects to enemies they hit. Subsequent missile hits from the same cast against the same enemy deal 30% damage.\nRecast can be used after 0.15 seconds of the initial cast.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Prismatic.png",
+  "tags": [
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 2104,
+  "key": "ARAM_SpiritBomb",
+  "name": "Spirit Bomb",
+  "name_zh": "靈魂炸彈",
+  "tier": "Prismatic",
+  "description": "Your healing and shielding on yourself or allies builds up a Spirit Bomb on top of you. Once you have healed and shielded a combined total of 200–2000（依等級）, you toss the Spirit Bomb onto the most wounded allied champion over 1.1 seconds. Upon impact, the Spirit Bomb explodes in a 475 radius to heal allied champions within the area for 5–15（依等級） (+ 3% per 100 AP) of their missing health and grants them a shield for 2 seconds that absorbs damage equal to 10–25（依等級） (+ 2% per 100 AP) of their current health.\nHealing and shielding from this effect do not count toward the Spirit Bomb's trigger condition.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SpiritBomb_small.png",
+  "notes": "* The toss range for the Spirit Bomb is global; it will target the lowest-health ally on the map.",
+  "tags": [
+   "enchanter"
+  ]
+ },
+ {
+  "id": 2115,
+  "key": "SquishySlappyGrab",
+  "name": "Squishy Slappy Grab",
+  "name_zh": "伸縮手掌黏黏樂",
+  "tier": "Prismatic",
+  "description": "When an enemy champion is within 450 units of you, after a 1.5-second delay, you send out Squishy Slappy Hands that latch onto all nearby enemy champions within 800 units, forming a tether between yourself and each target for 4 seconds (35 second cooldown). While the tethers persist (950 tether radius), your next basic attack is empowered to pull all tethered enemies toward you, dealing 30–100（依等級） (+ 10% bonus health) magic damage to affected targets and stunning them for 0.25 seconds after the pull ends. Targets are pulled over 450 units, reduced to 350 for those farther away from you. Additionally, you gain a 35–150（依等級） (+ 50% bonus armor) (+ 50% bonus magic resistance) shield for each pulled enemy.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SquishySlappyGrab_small.png",
+  "tags": [
+   "auto_cast",
+   "universal"
+  ]
+ },
+ {
+  "id": 1402,
+  "key": "ARAM_StatsOnStatsOnStats",
+  "name": "Stats on Stats on Stats!",
+  "name_zh": "能力值堆堆堆起來！",
+  "tier": "Prismatic",
+  "description": "Gain 4 Stat Bonus, with a higher chance of obtaining Gold- and Prismatic-tier anvils. Additionally, on the next round of augment selection, you gain an additional reroll per augment slot.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/StatsOnStatsOnStats_small.png",
+  "tags": [
+   "stats",
+   "universal"
+  ]
+ },
+ {
+  "id": 1413,
+  "key": "ARAM_StuckInHereWithMe",
+  "name": "Stuck In Here With Me",
+  "name_zh": "隨我同困",
+  "tier": "Prismatic",
+  "description": "Casting your ultimate ability grants you an aura for 2 seconds, growing in size over the duration to up to 500 units. After the duration, you taunt all enemies within the aura for 2 seconds and gain 50% damage reduction for the same duration (30 second cooldown). Additionally, gain 30 ultimate haste.\nAura is activated once the ultimate's effect starts or has elapsed.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/StuckInHereWithMe_small.png",
+  "notes": "* On Katarina, this augment will activate at the start of R channel.",
+  "tags": [
+   "needs_ult",
+   "tank"
+  ]
+ },
+ {
+  "id": 2134,
+  "key": "SurgeField",
+  "name": "Surge Field",
+  "name_zh": "高能量場域",
+  "tier": "Prismatic",
+  "description": "Upon casting your ultimate ability, you spawn a surge zone beneath you that has a 300 radius. While you are within the zone, you gain 50 ability haste and 40% bonus movement speed, and your damage dealt to enemy champions fires missiles at them that deal 20% of the triggering damage instance pre-mitigation as bonus magic damage. The missile effect cannot trigger from itself.\nThe zone lasts indefinitely as long as you stay within its radius. If you leave the zone's radius for the first time, it moves to your current location. Exiting the zone a second time causes it to disappear if you do not re-enter the area within 1.25 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SurgeField_small.png",
+  "tags": [
+   "needs_ult",
+   "haste",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1079,
+  "key": "ARAM_SymphonyofWar",
+  "name": "Symphony of War",
+  "name_zh": "戰爭交響曲",
+  "tier": "Prismatic",
+  "description": "Gain the Conqueror and Lethal Tempo keystone runes.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/SymphonyOfWar_small.png",
+  "notes": "* Conqueror\n ** Adaptive force per stack changed to 3 to 5.5.\n ** Healing changed to 10% of damage dealt.\n * Lethal Tempo\n ** Bonus attack speed per stack changed to 13 to 18.\n *** Maximum bonus attack speed changed to 13*6 to 18*6.\n ** Removed: No longer empowers basic attacks at maximum stacks to fire a bolt that deals bonus adaptive damage.\n ** New Effect: At maximum stacks, gain attack range and increase the attack speed cap to 10.",
+  "tags": [
+   "runes",
+   "on_hit",
+   "attack_speed"
+  ]
+ },
+ {
+  "id": 1081,
+  "key": "ARAM_TapDancer",
+  "name": "Tap Dancer",
+  "name_zh": "輕舞飛揚",
+  "tier": "Prismatic",
+  "description": "Basic attacks on-hit against enemy champions and minions grant 10 bonus movement speed, lasting for 5 seconds, refreshing on subsequent triggers, and stacking infinitely. Additionally, gain bonus attack speed equal to 10% total movement speed.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TapDancer_small.png",
+  "tags": [
+   "on_hit",
+   "attack_speed",
+   "mobility"
+  ]
+ },
+ {
+  "id": 1001,
+  "key": "ARAM_ImTheJuggernaut",
+  "name": "Titan's Resolve",
+  "name_zh": "泰坦的決意",
+  "tier": "Prismatic",
+  "description": "You generate a stack of Juggernauting for each instance of damage you deal or take (excluding damage over time), lasting for 6 seconds and refreshing on subsequent damage dealt or taken. For every 10 stacks of Juggernauting, you gain 15–45（依等級） bonus Attack Damage or 25–75（依等級） Ability Power (Adaptive), 5–10（依等級） bonus armor and bonus magic resistance, 10% increased size, and 8% tenacity.\nStacks expire one by one when the duration ends, with the decay rate being faster the more stacks you have.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/IAmTheJuggernaut_small.png",
+  "tags": [
+   "tank",
+   "universal"
+  ]
+ },
+ {
+  "id": 1243,
+  "key": "ARAM_TransmuteChaos",
+  "name": "Transmute: Chaos",
+  "name_zh": "質變：大混亂",
+  "tier": "Prismatic",
+  "description": "Gain two completely random augments, excluding the other two offerings in your current assortment.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/TransmuteChaos_small.png",
+  "tags": [
+   "random"
+  ]
+ },
+ {
+  "id": 2005,
+  "key": "ARAM_InfernoTriggered",
+  "name": "Triggered Inferno",
+  "name_zh": "觸發地獄火狂襲",
+  "tier": "Prismatic",
+  "description": "Your damaging basic attacks and abilities against at least one enemy champion unique from the previous damaging hit made against champions generate a stack of Style for 6 seconds, refreshing on subsequent unique or non-unique hits and stacking up to 7 times. For each stack, gain 4.25–5 for 4（依等級） bonus movement speed, up to a maximum of 29.75–5*7 for 4（依等級）.\nUpon reaching maximum Style stacks, you unleash a torrent of shots for 2.25, during which you rapidly shoot at nearby enemies over 2 at sporadic times in 0.2-second intervals each (up to 10 times per enemy), dealing 20–40（依等級） (+ 40% AD) (+ 25% AP) physical damage with each shot, reduced by 75% against minions. Enemies below 30% of their maximum health are critically struck for double damage (15 second cooldown). This effect ends prematurely if you become affected by cast-inhibiting crowd control.\nStyle stacks are represented by grades (20px|link=→20px|link=→20px|link=→20px|link=→20px|link=→20px|link=→20px|link=). The stacks are consumed at the end of the shooting effect. Shot damage applies life steal.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/MadScientist_small.png",
+  "notes": "* The Style stack count and corresponding symbol letter (see above) is indicated underneath your champion's model.",
+  "tags": [
+   "mobility",
+   "universal"
+  ]
+ },
+ {
+  "id": 2054,
+  "key": "SpellVolley",
+  "name": "Tripleshot",
+  "name_zh": "三連射",
+  "tier": "Prismatic",
+  "description": "Upgrades one of your champion's abilities that is unit-targeted and fires a missile, empowering the ability to fire its missiles at two additional enemies near the primary target. Subsequent hits from the same cast against the same enemy deal 30% damage.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/GenericAbilityAugmentIcon_Prismatic.png",
+  "tags": [
+   "ability_upgrade"
+  ]
+ },
+ {
+  "id": 2118,
+  "key": "SkipTheBasics",
+  "name": "Ult Bot",
+  "name_zh": "大絕電腦",
+  "tier": "Prismatic",
+  "description": "Your ability haste now only applies to the cooldown of your ultimate ability. In return, you gain 100 ability haste and your ability haste and ultimate haste are 50% more effective.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/SkipTheBasic_small.png",
+  "notes": "* The 50% increased haste effectiveness does not multiply your actual ability haste value (as seen in your champion's stats HUD panel) by 1.5. The multipler is applied when the cooldown of your ultimate's ability is calculated:\n \\pagecolor{Black}\\color{White}{\\rm New\\ Ultimate\\ Cooldown}={\\rm Base\\ Ultimate\\ Cooldown}\\times\\frac{100}{100+({\\rm Haste}\\times1.5)}",
+  "tags": [
+   "needs_ult",
+   "haste"
+  ]
+ },
+ {
+  "id": 1349,
+  "key": "UltimateAwakening",
+  "name": "Ultimate Awakening",
+  "name_zh": "大絕覺醒",
+  "tier": "Prismatic",
+  "description": "Casting your ultimate ability resets the cooldowns of all your basic abilities and grants you 300 basic ability haste for 15 seconds (20 second cooldown). Additionally, gain 30 ultimate haste.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/ZeroHour_small.png",
+  "tags": [
+   "needs_ult",
+   "haste"
+  ]
+ },
+ {
+  "id": 1088,
+  "key": "ARAM_UltimateRevolution",
+  "name": "Ultimate Revolution",
+  "name_zh": "終極革新",
+  "tier": "Prismatic",
+  "description": "Casting your ultimate ability resets its cooldown once its effect starts or has elapsed (75 second cooldown, reset upon death).",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/UltimateRevolution_small.png",
+  "tags": [
+   "needs_ult"
+  ]
+ },
+ {
+  "id": 2141,
+  "key": "Quest_UltraHydra",
+  "name": "Ultra Hydra",
+  "name_zh": "究極九頭蛇",
+  "tier": "Prismatic",
+  "description": "You can now purchase Tiamat, Profane Hydra, Ravenous Hydra, and Titanic Hydra in spite of the item limit imposed by Hydra. Purchasing a Legendary-tier Hydra item (excluding Stridebreaker) grants you a Tiamat for free.\nQuest: Obtain Profane Hydra, Ravenous Hydra, and Titanic Hydra.\nReward: Upon completing your Quest, convert the items you obtained for the quest into Ultra Hydra.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UltraHydra_small.png",
+  "notes": "* While you have Ultra Hydra, you will be imposed with Hydra's item limit.\n * Hydra items cannot be sold while equipped with this augment.",
+  "tags": [
+   "quest",
+   "ad",
+   "item_upgrade"
+  ]
+ },
+ {
+  "id": 1379,
+  "key": "Upgrade_SwordOfBlossom",
+  "name": "Upgrade Sword of Blossoming Dawn",
+  "name_zh": "升級破曉綻放之劍",
+  "tier": "Prismatic",
+  "description": "Upgrades Sword of Blossoming Dawn, empowering Peppermint to have its healing increased by 250%. Additionally, you gain 100% bonus attack speed.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/UpgradeMikaelsBlessing_small.png",
+  "tags": [
+   "item_upgrade",
+   "enchanter",
+   "attack_speed"
+  ]
+ },
+ {
+  "id": 1154,
+  "key": "ARAM_Quest_UrfsChampion",
+  "name": "Urf's Champion",
+  "name_zh": "阿福英雄",
+  "tier": "Prismatic",
+  "description": "Quest: Score 18 champion takedowns.\nReward: Upon completing your Quest, you receive The Golden Spatula.\nIf your inventory is full at the time of quest completion, the item will be granted as soon as a slot in the inventory is available.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Kiwi/Augments/Icons/Quest_UrfsChampion_small.png",
+  "notes": "* The Golden Spatula\n ** Attack damage changed to 90.\n ** Ability power changed to 110.\n ** Attack speed changed to 40%.\n ** Armor changed to 20.\n ** Magic resistance changed to 20.\n ** Movement speed changed to 10%.\n ** Critical strike chance changed to 15%.\n ** Health changed to 200.\n ** Base health regeneration changed to 50%.\n ** Mana changed to 200.\n ** Base mana regeneration changed to 100%.\n ** Life steal changed to 10%.\n ** Unique Passive - Doing Something:\n *** Burn radius changed to 400 units.\n *** Increased mana regeneration changed to 10%.\n *** Increased energy regeneration changed to 20%.\n *** Removed: No longer reduces the remaining cooldowns of your abilities by 0.2 seconds every 0.25 seconds.",
+  "tags": [
+   "quest",
+   "takedown"
+  ]
+ },
+ {
+  "id": 1095,
+  "key": "ARAM_WindspeakersBlessing",
+  "name": "Windspeaker's Blessing",
+  "name_zh": "風語者的祝福",
+  "tier": "Prismatic",
+  "description": "Your or allies' heals and shields on yourself, or your heals and shields on allies, grant the target 30–60（依等級） bonus armor and bonus magic resistance for 3 seconds.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/WindspeakersBlessing_small.png",
+  "tags": [
+   "enchanter",
+   "tank"
+  ]
+ },
+ {
+  "id": 1156,
+  "key": "ARAM_Quest_WoogletsWitchcap",
+  "name": "Wooglet's Witchcap",
+  "name_zh": "烏莉特的法帽",
+  "tier": "Prismatic",
+  "description": "Gain a Needlessly Large Rod.\nQuest: Obtain Rabadon's Deathcap and Zhonya's Hourglass.\nReward: Upon completing your Quest, convert the items you obtained for the quest into Wooglet's Witchcap.",
+  "icon": "/lol-game-data/assets/ASSETS/UX/Cherry/Augments/Icons/Quest_WoogletsWitchcap_small.png",
+  "notes": "* Wooglet's Witchcap\n ** Stasis cooldown changed to 60 seconds.",
+  "tags": [
+   "quest",
+   "ap",
+   "item_upgrade"
+  ]
+ }
+]
